@@ -1,13 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-11-20 20:30+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Indonesian <tp-id@googlegroups.com>\n"
-"Language: id\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-11-20 20:30+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Indonesian <tp-id@googlegroups.com>\nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 # tvManager translations
 # Copyright (C) 2026 Lululla Team
@@ -892,7 +884,7 @@ msgid "You have the latest version!"
 msgstr "Anda memiliki versi terbaru!"
 
 #, fuzzy
-msgid "\\\\\\\\tProvid:"
+msgid "\tProvid:"
 msgstr "Penyedia:"
 
 msgid "address:"
@@ -999,10 +991,3 @@ msgstr "menggunakan:"
 
 msgid "xLine"
 msgstr "xGaris"
-
-#, fuzzy
-#~ msgid "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\tProvid:"
-#~ msgstr "Penyedia:"
-
-#~ msgid "\\\\\\\\\\\\\\\\tProvid:"
-#~ msgstr "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\tMenyediakan:"

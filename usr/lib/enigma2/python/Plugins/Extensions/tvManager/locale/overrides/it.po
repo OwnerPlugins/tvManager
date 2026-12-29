@@ -1,0 +1,74 @@
+# Reviewed translations for "it": applied at every run of update_translations.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: it\n"
+
+msgid "About"
+msgstr "Informazioni"
+
+msgid "Active clients"
+msgstr "Client attivi"
+
+msgid "Cancel"
+msgstr "Annulla"
+
+msgid "Clients"
+msgstr "Client"
+
+msgid "Close"
+msgstr "Chiudi"
+
+msgid "Delete Peer"
+msgstr "Elimina peer"
+
+msgid "Emm Info"
+msgstr "Info EMM"
+
+msgid "Exit"
+msgstr "Esci"
+
+msgid "Extended Shares"
+msgstr "Condivisioni estese"
+
+msgid "Get Link"
+msgstr "Ottieni link"
+
+msgid "Hops"
+msgstr "Hop"
+
+msgid "Hops:"
+msgstr "Hop:"
+
+msgid "Local box"
+msgstr "Box locale"
+
+msgid "Log"
+msgstr "Log"
+
+msgid "NewCamd"
+msgstr "NewCamd"
+
+msgid "Remote box"
+msgstr "Box remoto"
+
+msgid "Restart"
+msgstr "Riavvia"
+
+msgid "Running cams"
+msgstr "Cam in esecuzione"
+
+msgid "Setup"
+msgstr "Impostazioni"
+
+msgid "Shares"
+msgstr "Condivisioni"
+
+msgid "Show Clients"
+msgstr "Mostra client"
+
+msgid "hops:"
+msgstr "hop:"
+
+msgid "provid:"
+msgstr "provid:"
