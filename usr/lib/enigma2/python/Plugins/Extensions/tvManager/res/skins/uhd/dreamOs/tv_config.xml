@@ -3,7 +3,7 @@
 	<widget name="title" position="242,141" size="1372,54" font="Regular;34" halign="left" valign="center" foregroundColor="#002a79b8" backgroundColor="black" transparent="1" zPosition="5"/>
 	<widget name="info" position="242,1088" size="1363,127" font="Regular;36" halign="center" foregroundColor="yellow" backgroundColor="#20000000" transparent="1" zPosition="5"/>
 	<widget name="description" position="240,200" size="1372,70" font="Regular;36" halign="center" valign="center" foregroundColor="yellow" backgroundColor="#202020" transparent="0" zPosition="5"/>
-	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/tvManager/res/pics/main2.png" position="0,2" size="2560,1440" scale="stretch" zPosition="1"/>
+	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/tvManager/res/pics/main2_2560x1440.png" position="0,2" size="2560,1440" scale="stretch" zPosition="1"/>
 	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/tvManager/res/pics/tvs.png" position="238,54" size="290,80" alphatest="blend" zPosition="5"/>
 	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/tvManager/res/pics/sep.png" position="240,275" size="1372,13" alphatest="blend" zPosition="5"/>
 	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/tvManager/res/pics/sep.png" position="242,1230" size="1372,13" alphatest="blend" zPosition="5"/>

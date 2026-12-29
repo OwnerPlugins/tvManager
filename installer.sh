@@ -1,8 +1,8 @@
 #!/bin/sh
 # tvManager installer - runs with busybox sh (the plugin starts it with /bin/sh)
 
-version='3.7'
-changelog='\nFix: data/camscripts.py, camwebif.py, OScamStatus.py were missing (plugin did not open)\nInstaller stops if the download is incomplete (installed version kept)'
+version='3.8'
+changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
 
 TMPPATH=/tmp/tvManager-install
 FILEPATH=/tmp/tvManager-main.tar.gz
