@@ -110,7 +110,7 @@ msgid "Available shares:"
 msgstr "Beschikbare aandelen:"
 
 msgid "Back"
-msgstr "Rug"
+msgstr "Terug"
 
 msgid "Backup failed!"
 msgstr "Back-up mislukt!"
@@ -257,7 +257,7 @@ msgid "Clients"
 msgstr "Klanten"
 
 msgid "Close"
-msgstr "Dichtbij"
+msgstr "Sluiten"
 
 msgid "close share view"
 msgstr "weergave delen sluiten"
@@ -395,7 +395,7 @@ msgid "Error:\n%s"
 msgstr "Fout: \n%s"
 
 msgid "Exit"
-msgstr "Uitgang"
+msgstr "Afsluiten"
 
 msgid "Extended Shares"
 msgstr "Uitgebreide aandelen"
@@ -755,7 +755,7 @@ msgid "Running cams"
 msgstr "Lopende camera's"
 
 msgid "Save"
-msgstr "Redden"
+msgstr "Opslaan"
 
 msgid "Scanning and retrieval list softcam ..."
 msgstr "Lijst softcam scannen en ophalen ..."
@@ -836,7 +836,7 @@ msgid "Set as UNIQUE PEER"
 msgstr "Instellen als UNIEKE PEER"
 
 msgid "Setup"
-msgstr "Installatie"
+msgstr "Instellingen"
 
 msgid "Setup (manual IP / user)"
 msgstr "Instelling (handmatig IP/gebruiker)"
@@ -1038,4 +1038,3 @@ msgstr "xLijn"
 
 msgid "You have the latest version!"
 msgstr "Je hebt de nieuwste versie!"
-

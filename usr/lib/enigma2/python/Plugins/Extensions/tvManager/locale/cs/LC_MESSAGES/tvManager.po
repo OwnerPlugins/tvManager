@@ -56,7 +56,7 @@ msgid "<no log found>"
 msgstr "<no log found>"
 
 msgid "About"
-msgstr "O"
+msgstr "O aplikaci"
 
 msgid "Activate"
 msgstr "Aktivovat"
@@ -1038,4 +1038,3 @@ msgstr "xLine"
 
 msgid "You have the latest version!"
 msgstr "Máte nejnovější verzi!"
-
