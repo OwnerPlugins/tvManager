@@ -1,32 +1,86 @@
-msgid ""
-msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-11-20 20:41+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Russian <gnu@d07.ru>\nLanguage: ru\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
-
 # tvManager translations
-# Copyright (C) 2026 Lululla Team
-#
-msgid "%s ( %s Cards )"
-msgstr "%s (карточек %s)"
+msgid ""
+msgstr ""
+"Project-Id-Version: tvManager\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 
-msgid "%s Info - Configuration"
-msgstr "%s Информация — Конфигурация"
+msgid "\tProvid:"
+msgstr "\tПредоставление:"
 
-msgid "%s Info - Main Menu"
-msgstr "Информация %s – главное меню"
+msgid "\n All Caid:"
+msgstr ""
+
+msgid "\nSTOPPED FINDING FAKES \n\nREVERTED BACK TO INITIAL STATUS"
+msgstr ""
+
+msgid " and"
+msgstr ""
+
+msgid "%s\n\n%s\n%s\n\nPrio entry\n%s"
+msgstr ""
+
+msgid "%s did not start: look at its script and its configuration"
+msgstr ""
+
+msgid "%s does not exist"
+msgstr ""
+
+msgid "%s is as new, the old one is in .bak"
+msgstr ""
+
+msgid "%s is running"
+msgstr ""
+
+msgid "%s is still running"
+msgstr ""
+
+msgid "%s is stopped"
+msgstr ""
+
+msgid "%s not available:\n%s"
+msgstr ""
 
 msgid "%s restarted successfully!"
 msgstr "%s успешно перезапущен!"
 
+msgid "%s: IP address"
+msgstr ""
+
+msgid "%s: address from its own configuration"
+msgstr ""
+
+msgid "%s: password"
+msgstr ""
+
+msgid "%s: port"
+msgstr ""
+
+msgid "%s: refresh (seconds)"
+msgstr ""
+
+msgid "%s: user"
+msgstr ""
+
 msgid "(Active)"
 msgstr "(Активный)"
-
-msgid "(All readers)"
-msgstr "(Все читатели)"
 
 msgid "(Not running)"
 msgstr "(Не работает)"
 
-msgid "(Show only reader) (%s)"
-msgstr "(Показать только читателя) (%s)"
+msgid "0-9, CH+ / CH-: hops    OK: servers"
+msgstr ""
+
+msgid "0: softcam keys\n1: CCcam info\n2: OSCam info\n3: NCam info\n4: create a backup\n5: restore a backup\n6: cleanup\n7: OSCam Tivusat codes\n8: this guide\n9: restart the GUI"
+msgstr ""
+
+msgid "<no capabilities found>"
+msgstr ""
+
+msgid "<no log found>"
+msgstr ""
 
 msgid "About"
 msgstr "О"
@@ -36,6 +90,15 @@ msgstr "Активировать"
 
 msgid "Activate Insert line in Config File:"
 msgstr "Активируйте «Вставить строку в файл конфигурации»:"
+
+msgid "Active"
+msgstr ""
+
+msgid "Active (image)"
+msgstr ""
+
+msgid "Active (other)"
+msgstr ""
 
 msgid "Active clients"
 msgstr "Активные клиенты"
@@ -49,11 +112,26 @@ msgstr "Добавить новую линию CCcam"
 msgid "Add new NewCamd line"
 msgstr "Добавить новую строку NewCamd"
 
+msgid "Added to %s: restart the cam"
+msgstr ""
+
 msgid "Address"
 msgstr "Адрес"
 
+msgid "Address, port and password are read from the configuration of the cam. In the settings you can write them by hand, for a cam on another receiver too."
+msgstr ""
+
+msgid "Adds your server to the file of the cam"
+msgstr ""
+
+msgid "After a restore, restart the cam to use the files."
+msgstr ""
+
 msgid "All"
 msgstr "Все"
+
+msgid "An error about libssl or libcrypto means that the cam wants another version of OpenSSL than the one of the image."
+msgstr ""
 
 msgid "An error occurred in the green function."
 msgstr "Произошла ошибка в зеленой функции."
@@ -61,14 +139,14 @@ msgstr "Произошла ошибка в зеленой функции."
 msgid "An unexpected error occurred: %s"
 msgstr "Произошла непредвиденная ошибка: %s"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask all caid"
 msgstr ""
 
 msgid "Ask for the selection caid"
 msgstr "Спросите помощника по подбору"
-
-msgid "Automatically update Client/Server View?"
-msgstr "Автоматически обновлять представление клиента/сервера?"
 
 msgid "Available shares:"
 msgstr "Доступные акции:"
@@ -76,11 +154,17 @@ msgstr "Доступные акции:"
 msgid "Back"
 msgstr "Назад"
 
+msgid "Backup"
+msgstr ""
+
 msgid "Backup failed!"
 msgstr "Резервное копирование не удалось!"
 
 msgid "Backup restoration failed!"
 msgstr "Восстановление резервной копии не удалось!"
+
+msgid "Backup restored successfully!\nRestored files:\n- %s"
+msgstr ""
 
 msgid "CCPrioMaker Settings"
 msgstr "Настройки CCPrioMaker"
@@ -105,6 +189,9 @@ msgstr "Информация о CC-камере"
 
 msgid "CCcam Info %s"
 msgstr "Информация о CCcam %s"
+
+msgid "CCcam Info %s\nby AliAbdul %s\n\nrecoded from Lululla\n\nThis screen shows you the status of CCcam."
+msgstr ""
 
 msgid "CCcam Info Config"
 msgstr "Конфигурация информации CCcam"
@@ -136,20 +223,17 @@ msgstr "CCcam Поделиться информацией"
 msgid "CCcam Shares Info"
 msgstr "CCcam делится информацией"
 
+msgid "CCcam lines"
+msgstr ""
+
 msgid "CCcam.cfg Basic Line Editor"
 msgstr "CCcam.cfg Редактор базовых строк"
 
-msgid "CaID:"
-msgstr "CAID:"
-
-msgid "Caid"
-msgstr "Кэйд"
+msgid "CaID: "
+msgstr ""
 
 msgid "Caid:"
 msgstr "Кэйд:"
-
-msgid "Caid:Srvid"
-msgstr "Кэйд: Срвид"
 
 msgid "Cam Download"
 msgstr "Загрузка камеры"
@@ -157,11 +241,11 @@ msgstr "Загрузка камеры"
 msgid "Cancel"
 msgstr "Отмена"
 
-msgid "Card info (CCcam-Reader)"
-msgstr "Информация о карте (CCcam-Reader)"
+msgid "Capabilities"
+msgstr ""
 
-msgid "Cards:"
-msgstr "Карты:"
+msgid "Cards: "
+msgstr ""
 
 msgid "Cards: 0"
 msgstr "Карты: 0"
@@ -172,29 +256,23 @@ msgstr "Серийный номер карты"
 msgid "Channel"
 msgstr "Канал"
 
-msgid "Channel Name"
-msgstr "Название канала"
-
 msgid "Check Emm Send"
 msgstr "Проверить отправку EMM"
 
-msgid "Choose CCcam-Reader"
-msgstr "Выберите CCcam-Reader"
-
-msgid "Choose reader"
-msgstr "Выберите читалку"
+msgid "Chosen cam"
+msgstr ""
 
 msgid "Cleanup error: %s"
 msgstr "Ошибка очистки: %s"
 
-msgid "Client %s-%s"
-msgstr "Клиент %s-%s"
+msgid "Cleanup system"
+msgstr ""
 
 msgid "Clients"
 msgstr "Клиенты"
 
-msgid "Close"
-msgstr "Закрывать"
+msgid "Colours of the list"
+msgstr ""
 
 msgid "Configfile %s saved."
 msgstr "Файл конфигурации %s сохранен."
@@ -202,8 +280,11 @@ msgstr "Файл конфигурации %s сохранен."
 msgid "Connected clients"
 msgstr "Подключенные клиенты"
 
-msgid "Connected:"
-msgstr "Подключено:"
+msgid "Connected: "
+msgstr ""
+
+msgid "Connecting..."
+msgstr ""
 
 msgid "Content"
 msgstr "Содержание"
@@ -219,6 +300,9 @@ msgstr "Не удалось сохранить файл конфигурации
 
 msgid "Could not save the config file! Error: %s"
 msgstr "Не удалось сохранить файл конфигурации! Ошибка: %s"
+
+msgid "Create backup"
+msgstr ""
 
 msgid "Current time"
 msgstr "Текущее время"
@@ -241,6 +325,15 @@ msgstr "Удаление не удалось!"
 msgid "Deleted %s!"
 msgstr "Удален %s!"
 
+msgid "Disable"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Distance from the edge"
+msgstr ""
+
 msgid "Do you install this plugin ?"
 msgstr "Вы устанавливаете этот плагин?"
 
@@ -250,26 +343,26 @@ msgstr "Вы хотите удалить?"
 msgid "Do you want to restart Gui Interface?"
 msgstr "Вы хотите перезапустить интерфейс Gui?"
 
+msgid "Done"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid "ECM / load balancing"
+msgstr ""
+
 msgid "ECM file empty"
 msgstr "Файл ECM пуст"
+
+msgid "ECM info"
+msgstr ""
 
 msgid "ECM read error"
 msgstr "Ошибка чтения ECM"
 
-msgid "Ecm Info"
-msgstr "Информация об ЕСМ"
-
-msgid "Ecm Statistics"
-msgstr "Статистика ЕСМ"
-
-msgid "Ecm Time"
-msgstr "Время ЕСМ"
-
-msgid "Ecm avg"
-msgstr "Среднее значение ECM"
-
-msgid "Ecm last"
-msgstr "ЕСМ последний"
+msgid "ECM time"
+msgstr ""
 
 msgid "Edit"
 msgstr "Редактировать"
@@ -280,23 +373,20 @@ msgstr "Редактирование одной служанки"
 msgid "Emm Info"
 msgstr "Эм Инфо"
 
+msgid "Enable"
+msgstr ""
+
 msgid "Entitlements"
 msgstr "Права"
+
+msgid "Entitlements for '%s'"
+msgstr ""
 
 msgid "Error"
 msgstr "Ошибка"
 
 msgid "Error getting resource information"
 msgstr "Ошибка получения информации о ресурсе"
-
-msgid "Error loading system info:"
-msgstr "Ошибка загрузки информации о системе:"
-
-msgid "Error loading system information:"
-msgstr "Ошибка загрузки системной информации:"
-
-msgid "Error opening cam info: %s"
-msgstr "Ошибка при открытии информации о камере: %s"
 
 msgid "Error processing HTML!"
 msgstr "Ошибка обработки HTML!"
@@ -313,6 +403,9 @@ msgstr "Ошибка остановки %s!"
 msgid "Error while editing configuration: %s"
 msgstr "Ошибка при редактировании конфигурации: %s"
 
+msgid "Error: read the text"
+msgstr ""
+
 msgid "Exit"
 msgstr "Выход"
 
@@ -322,8 +415,20 @@ msgstr "Расширенные акции"
 msgid "Failed to revert file: %s"
 msgstr "Не удалось восстановить файл: %s."
 
+msgid "File of"
+msgstr ""
+
+msgid "Fill in all the fields, without spaces"
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
 msgid "Find Fakes"
 msgstr "Найдите подделки"
+
+msgid "First steps"
+msgstr ""
 
 msgid "Force Update"
 msgstr "Принудительное обновление"
@@ -334,8 +439,14 @@ msgstr "Свободная память"
 msgid "Free memory:"
 msgstr "Свободная память:"
 
+msgid "Free space"
+msgstr ""
+
 msgid "Free:"
 msgstr "Бесплатно:"
+
+msgid "GREEN: start %s"
+msgstr ""
 
 msgid "General"
 msgstr "Общий"
@@ -346,32 +457,62 @@ msgstr "Получить ссылку"
 msgid "Getting the list, please wait ..."
 msgstr "Получение списка, пожалуйста, подождите..."
 
+msgid "GitHub cannot be reached"
+msgstr ""
+
+msgid "Green: started by tvManager and running."
+msgstr ""
+
+msgid "Grey: installed, not running."
+msgstr ""
+
+msgid "Guide"
+msgstr ""
+
 msgid "Help"
 msgstr "Помощь"
 
-msgid "Hops"
-msgstr "Хмель"
+msgid "Hide"
+msgstr ""
 
 msgid "Hops:"
 msgstr "Хмель:"
 
-msgid "Hostname:"
-msgstr "Имя хоста:"
-
-msgid "IP Address"
-msgstr "IP-адрес"
-
-msgid "IP address"
-msgstr "IP-адрес"
+msgid "Hostname: "
+msgstr ""
 
 msgid "IP address / host"
 msgstr "IP-адрес/хост"
 
-msgid "Idle Time:"
-msgstr "Время простоя:"
+msgid "Idle Time: "
+msgstr ""
 
 msgid "If Active: Download/Reset Server Config"
 msgstr "Если активно: загрузить/сбросить конфигурацию сервера."
+
+msgid "If a cam does not start"
+msgstr ""
+
+msgid "If it does not connect: check that [webif] has httpport, and 127.0.0.1 in httpallowed."
+msgstr ""
+
+msgid "If there is no cam, press YELLOW to download one."
+msgstr ""
+
+msgid "If you need only one, switch off the one of the image in its softcam manager."
+msgstr ""
+
+msgid "Image"
+msgstr ""
+
+msgid "Information"
+msgstr ""
+
+msgid "Information and updates"
+msgstr ""
+
+msgid "Install %s?"
+msgstr ""
 
 msgid "Install Cam first!!!"
 msgstr "Сначала установите камеру!!!"
@@ -379,17 +520,32 @@ msgstr "Сначала установите камеру!!!"
 msgid "Install developer update (%s)?"
 msgstr "Установить обновление для разработчиков (%s)?"
 
+msgid "Install the version of GitHub (%s) again?"
+msgstr ""
+
+msgid "Installing %s\nPlease Wait..."
+msgstr ""
+
+msgid "Installing Softcam Keys\nPlease Wait..."
+msgstr ""
+
 msgid "Invalid HTML content!"
 msgstr "Недопустимый HTML-контент!"
 
 msgid "Invalid URL!"
 msgstr "Неверный URL!"
 
-msgid "Last Req."
-msgstr "Последний запрос."
+msgid "Invalid download URL:\n%s"
+msgstr ""
 
-msgid "Last used share:"
-msgstr "Последняя использованная доля:"
+msgid "It saves the configuration of CCcam, OSCam and NCam, SoftCam.Key and the chosen cam in /etc/tvManager/backup. The last 10 are kept."
+msgstr ""
+
+msgid "Keys"
+msgstr ""
+
+msgid "Last used share: "
+msgstr ""
 
 msgid "Load"
 msgstr "Нагрузка"
@@ -397,14 +553,29 @@ msgstr "Нагрузка"
 msgid "Local box"
 msgstr "Локальный ящик"
 
+msgid "Local list"
+msgstr ""
+
 msgid "Location"
 msgstr "Расположение"
 
 msgid "Log"
 msgstr "Бревно"
 
-msgid "Log %s-%s"
-msgstr "Записать %s-%s"
+msgid "Log of %s"
+msgstr ""
+
+msgid "Login / idle"
+msgstr ""
+
+msgid "Look at the version: the cam must be built for the processor of this receiver. INFO shows the architecture."
+msgstr ""
+
+msgid "Look for updates when it opens"
+msgstr ""
+
+msgid "Looking for updates..."
+msgstr ""
 
 msgid "MENU EMM / SERVER CLINE"
 msgstr "МЕНЮ EMM / СЕРВЕР CLINE"
@@ -415,26 +586,35 @@ msgstr "Максдаун +"
 msgid "Maxdown -"
 msgstr "Максдаун -"
 
-msgid "Maxdown:"
-msgstr "Максдаун:"
+msgid "Maxdown: "
+msgstr ""
 
 msgid "Menu config"
 msgstr "Конфигурация меню"
 
+msgid "My server and EMM"
+msgstr ""
+
 msgid "Name"
 msgstr "Имя"
-
-msgid "Ncam not running - start Cam to obtain information."
-msgstr "Ncam не работает – запустите Cam для получения информации."
 
 msgid "New"
 msgstr "Новый"
 
-msgid "New profile:"
-msgstr "Новый профиль:"
+msgid "New profile: "
+msgstr ""
+
+msgid "New version %s available"
+msgstr ""
 
 msgid "New version %s available - press INFO to update"
 msgstr "Доступна новая версия %s – нажмите INFO, чтобы обновить"
+
+msgid "New version %s is available\n\nChangelog: %s\n\nPress yellow button to update."
+msgstr ""
+
+msgid "New version %s is available.\n\nChangelog: %s \n\nInstall now?"
+msgstr ""
 
 msgid "NewCamd"
 msgstr "НоваяКамд"
@@ -445,8 +625,8 @@ msgstr "Нет ECM (чистый канал или кулачок не деко�
 msgid "No ECM data"
 msgstr "Нет данных ЕСМ"
 
-msgid "No ECM info is currently available. This is only available while decrypting."
-msgstr "Информация ECM в настоящее время недоступна. Это доступно только во время расшифровки."
+msgid "No ECM info is currently available."
+msgstr ""
 
 msgid "No active cam to restart!"
 msgstr "Нет активной камеры для перезапуска!"
@@ -454,14 +634,29 @@ msgstr "Нет активной камеры для перезапуска!"
 msgid "No backups available!"
 msgstr "Резервные копии отсутствуют!"
 
+msgid "No cam installed: press YELLOW to download one"
+msgstr ""
+
 msgid "No card inserted!"
 msgstr "Карта не вставлена!"
 
 msgid "No default file for %s"
 msgstr "Нет файла по умолчанию для %s"
 
+msgid "No ecm.info file found. The softcam only creates it while an encrypted channel is decoded."
+msgstr ""
+
+msgid "No entitlements for '%s'"
+msgstr ""
+
 msgid "No softcams available!"
 msgstr "Нет доступных программных камер!"
+
+msgid "No statistics yet"
+msgstr ""
+
+msgid "No tvManager camscript for the current cam."
+msgstr ""
 
 msgid "No valid backups found!"
 msgstr "Действительные резервные копии не найдены!"
@@ -469,29 +664,56 @@ msgstr "Действительные резервные копии не найд
 msgid "NodeID"
 msgstr "идентификатор узла"
 
-msgid "NodeID:"
-msgstr "Идентификатор узла:"
+msgid "NodeID: "
+msgstr ""
+
+msgid "Not running"
+msgstr ""
 
 msgid "Nothing to show"
 msgstr "Нечего показывать"
 
+msgid "Number Key Shortcuts:\n            0 - Update Softcam Keys\n            1 - CCcam Info\n            2 - OSCam Info\n            3 - NCam Info\n            4 - Create Backup\n            5 - Restore Backup\n            6 - Cleanup System\n            7 - Update OSCam Codes\n            8 - This Help\n            Press OK to close"
+msgstr ""
+
 msgid "OK"
 msgstr "ХОРОШО"
 
-msgid "Oscam not running - start Cam to obtain information."
-msgstr "Oscam не запущен – запустите Cam для получения информации."
+msgid "OK or GREEN starts the cam under the cursor. If another cam of tvManager is running it is stopped first. If the cam is already running it is restarted."
+msgstr ""
+
+msgid "OK: Entitlements   MENU: more"
+msgstr ""
+
+msgid "OK: cards of the server"
+msgstr ""
+
+msgid "OK: details"
+msgstr ""
+
+msgid "OK: details    MENU: ECM, statistics, settings"
+msgstr ""
+
+msgid "OK: download and install"
+msgstr ""
+
+msgid "OK: start    MENU: backup, keys, settings    INFO"
+msgstr ""
+
+msgid "OK: start or restart\nRED: stop\nGREEN: start or restart\nYELLOW: download\nBLUE: information about the running cam\nMENU: all the commands\nINFO: this receiver and updates"
+msgstr ""
+
+msgid "OSCam and NCam information"
+msgstr ""
 
 msgid "Password"
 msgstr "Пароль"
 
-msgid "Password (httpwd)"
-msgstr "Пароль (httpwd)"
+msgid "Pause"
+msgstr ""
 
 msgid "Peak load (max queued requests per workerthread)"
 msgstr "Пиковая нагрузка (максимальное количество запросов в очереди на рабочий поток)"
-
-msgid "Pid"
-msgstr "Пид"
 
 msgid "Please Reset - No File CFG"
 msgstr "Пожалуйста, выполните сброс – нет файла CFG"
@@ -501,6 +723,21 @@ msgstr "Пожалуйста, выберите..."
 
 msgid "Please select a line to edit or select add to create new line."
 msgstr "Пожалуйста, выберите строку для редактирования или выберите «Добавить», чтобы создать новую строку."
+
+msgid "Please wait..\nRESTART CAM"
+msgstr ""
+
+msgid "Please wait..\nSTART UP CAM"
+msgstr ""
+
+msgid "Please wait..\nSTOP & RESTART CAM"
+msgstr ""
+
+msgid "Please wait..\nSTOP CAM"
+msgstr ""
+
+msgid "Please wait..."
+msgstr ""
 
 msgid "Port"
 msgstr "Порт"
@@ -517,11 +754,11 @@ msgstr "Протокол"
 msgid "Provider"
 msgstr "Поставщик"
 
-msgid "Provider Name:"
-msgstr "Имя поставщика:"
+msgid "Provider Name: "
+msgstr ""
 
-msgid "Provider:"
-msgstr "Провайдер:"
+msgid "Provider: "
+msgstr ""
 
 msgid "Providers"
 msgstr "Провайдеры"
@@ -529,23 +766,32 @@ msgstr "Провайдеры"
 msgid "Providers:"
 msgstr "Провайдеры:"
 
+msgid "QUICK HELP - SOFTCOM MANAGER\n            SHORTCUT KEYS:\n            0-Keys Update  1-CCcam Info\n            2-OSCam Info   3-NCam Info\n            4-Create Bkp   5-Restore Bkp\n            6-Cleanup      7-Update OSCam Codes\n            8-This Help    9-Restart GUI\n\n            CONFIG PATHS:\n            CCcam: /etc/CCcam.cfg\n            OScam: /etc/tuxbox/config/oscam.server\n            NCam: /etc/tuxbox/config/ncam.server\n            Keys: /usr/keys/SoftCam.Key\n\n            BLUE BUTTON: Opens active cam info\n            GREEN: Start/Restart cam\n            RED: Stop cam\n            YELLOW: Download cams"
+msgstr ""
+
 msgid "Quick restart %s?"
 msgstr "Быстрый перезапуск %s?"
 
-msgid "Read Userdata from %s.conf"
-msgstr "Чтение пользовательских данных из %s.conf"
+msgid "RED stops it. The cam you chose is started again when the receiver starts."
+msgstr ""
 
-msgid "Reader"
-msgstr "Читатель"
+msgid "Reader statistics"
+msgstr ""
 
-msgid "Reader Statistics"
-msgstr "Статистика читателей"
+msgid "Reading..."
+msgstr ""
 
-msgid "Reader/User"
-msgstr "Читатель/Пользователь"
+msgid "Receiver"
+msgstr ""
 
 msgid "Recover Peer"
 msgstr "Восстановить пир"
+
+msgid "Red: it is the chosen cam, but it is not running. Look at its script and at its configuration."
+msgstr ""
+
+msgid "Reinstall"
+msgstr ""
 
 msgid "Remote box"
 msgstr "Удаленная коробка"
@@ -568,11 +814,11 @@ msgstr "Переименуйте в:"
 msgid "Renamed %s!"
 msgstr "Переименован %s!"
 
+msgid "Replace %s with the default file?\nThe servers written in it are lost."
+msgstr ""
+
 msgid "Reset"
 msgstr "Перезагрузить"
-
-msgid "Reshare"
-msgstr "Поделиться"
 
 msgid "Reshare:"
 msgstr "Делиться:"
@@ -583,6 +829,15 @@ msgstr "Ресурсы"
 msgid "Restart"
 msgstr "Перезапуск"
 
+msgid "Restart %s"
+msgstr ""
+
+msgid "Restart %s?"
+msgstr ""
+
+msgid "Restart GUI"
+msgstr ""
+
 msgid "Restart GUI?"
 msgstr "Перезапустить графический интерфейс?"
 
@@ -592,8 +847,26 @@ msgstr "Ошибка перезапуска: %s"
 msgid "Restart softcam to apply restored configuration?"
 msgstr "Перезапустить Softcam, чтобы применить восстановленную конфигурацию?"
 
+msgid "Restarting %s..."
+msgstr ""
+
+msgid "Restore backup"
+msgstr ""
+
+msgid "Restore backup '%s'?\nThis will overwrite current configurations."
+msgstr ""
+
+msgid "Resume"
+msgstr ""
+
 msgid "Running cams"
 msgstr "Запуск камер"
+
+msgid "SYSTEM INFORMATION\n                CPU Arch: %s\n                Platform: %s\n                Python: %s\n                LibSSL: %s\n                Image: %s"
+msgstr ""
+
+msgid "SYSTEM RESOURCES\n                Architecture: %s\n                Python: %s\n                Memory: %s\n                Disk: %s\n                ACTIVE CAM: %s"
+msgstr ""
 
 msgid "Save"
 msgstr "Сохранять"
@@ -628,17 +901,17 @@ msgstr "Выберите резервную копию для восстанов
 msgid "Send EMM to Tivusat card"
 msgstr "Отправить EMM на карту Tivusat"
 
+msgid "Send the Tivusat EMM to your card through OSCam?\n(OSCam with webif must be running)"
+msgstr ""
+
 msgid "Server"
 msgstr "Сервер"
-
-msgid "Server %s-%s"
-msgstr "Сервер %s-%s"
 
 msgid "Server Config"
 msgstr "Конфигурация сервера"
 
-msgid "Server Copy in"
-msgstr "Копирование сервера"
+msgid "Server Copy in "
+msgstr ""
 
 msgid "Server Link"
 msgstr "Ссылка на сервер"
@@ -658,9 +931,6 @@ msgstr "URL-адрес сервера, т.е. 012.345.678.900."
 msgid "Server Username"
 msgstr "Имя пользователя сервера"
 
-msgid "Server:"
-msgstr "Сервер:"
-
 msgid "Servers"
 msgstr "Серверы"
 
@@ -673,8 +943,11 @@ msgstr "Услуга"
 msgid "Set as UNIQUE PEER"
 msgstr "Установить как УНИКАЛЬНЫЙ PEER"
 
-msgid "Setup"
-msgstr "Настраивать"
+msgid "Settings"
+msgstr ""
+
+msgid "Setup (manual IP / user)"
+msgstr ""
 
 msgid "Share View"
 msgstr "Поделиться просмотром"
@@ -682,20 +955,26 @@ msgstr "Поделиться просмотром"
 msgid "Shares"
 msgstr "Акции"
 
-msgid "Show Clients"
-msgstr "Показать клиентов"
-
-msgid "Show Ecm info"
-msgstr "Показать информацию ECM"
+msgid "Show %s"
+msgstr ""
 
 msgid "Show Log"
 msgstr "Показать журнал"
 
-msgid "Show Readers/Proxies"
-msgstr "Показать читателей/прокси"
+msgid "Show all"
+msgstr ""
+
+msgid "Show only the lines with this text"
+msgstr ""
+
+msgid "Side of the panel"
+msgstr ""
 
 msgid "Softcam Manager"
 msgstr "Менеджер программной камеры"
+
+msgid "Softcam Manager by Lululla\nV.%s\nInstall Cam Software\nForum Support www.corvoboys.org\n"
+msgstr ""
 
 msgid "Softcam restarted with new configuration!"
 msgstr "Softcam перезапущен с новой конфигурацией!"
@@ -703,14 +982,35 @@ msgstr "Softcam перезапущен с новой конфигурацией!
 msgid "Start"
 msgstr "Начинать"
 
+msgid "Start %s"
+msgstr ""
+
+msgid "Start its script from telnet to read the error, for example:\n/usr/camscript/NAME.sh cam_up"
+msgstr ""
+
+msgid "Starting %s..."
+msgstr ""
+
+msgid "Statistics"
+msgstr ""
+
 msgid "Status"
 msgstr "Статус"
 
 msgid "Stop"
 msgstr "Останавливаться"
 
+msgid "Stop %s"
+msgstr ""
+
+msgid "Stop %s?"
+msgstr ""
+
 msgid "Stop Finding Fakes"
 msgstr "Хватит искать подделки"
+
+msgid "Stopping %s..."
+msgstr ""
 
 msgid "Switch config"
 msgstr "Переключить конфигурацию"
@@ -718,11 +1018,14 @@ msgstr "Переключить конфигурацию"
 msgid "System"
 msgstr "Система"
 
+msgid "System Resources:\n                Memory Used: %s\n                CPU Load: %s\n                Disk: %s\n                Cam Resources: %s\n                Press OK to close"
+msgstr ""
+
 msgid "System cleanup completed!"
 msgstr "Очистка системы завершена!"
 
-msgid "System:"
-msgstr "Система:"
+msgid "System: "
+msgstr ""
 
 msgid "Temporarily DELETED"
 msgstr "Временно УДАЛЕНО"
@@ -730,11 +1033,23 @@ msgstr "Временно УДАЛЕНО"
 msgid "The DES key must have 28 hex digits."
 msgstr "Ключ DES должен состоять из 28 шестнадцатеричных цифр."
 
+msgid "The image and tvManager can each start a cam. Two OSCam work together only if they have different folders and different ports: httpport, and the ports of the protocols."
+msgstr ""
+
+msgid "The list shows the cams found in /usr/camscript, one script for each cam."
+msgstr ""
+
+msgid "The numbers work also in the main screen"
+msgstr ""
+
+msgid "The same screen for both: readers, clients, log and memory. OK on a reader shows its entitlements, BLUE the whole log, MENU the ECM, the statistics and the settings."
+msgstr ""
+
+msgid "This cam is managed by the image, not by tvManager"
+msgstr ""
+
 msgid "This plugin shows you the status of your CCcam"
 msgstr "Этот плагин показывает вам статус вашей CCcam."
-
-msgid "Total"
-msgstr "Общий"
 
 msgid "Total cards:"
 msgstr "Всего карт:"
@@ -748,17 +1063,26 @@ msgstr "Всего обработано emm клиентов"
 msgid "Total:"
 msgstr "Общий:"
 
+msgid "Try again"
+msgstr ""
+
 msgid "Try again later ..."
 msgstr "Попробуйте позже..."
 
-msgid "Type:"
-msgstr "Тип:"
+msgid "Two cams together"
+msgstr ""
+
+msgid "Type: "
+msgstr ""
 
 msgid "UNDELETED"
 msgstr "НЕ УДАЛЕНО"
 
 msgid "Unknow Image!"
 msgstr "Неизвестное изображение!"
+
+msgid "Unknown package type:\n%s"
+msgstr ""
 
 msgid "Update"
 msgstr "Обновлять"
@@ -769,8 +1093,11 @@ msgstr "Обновление прервано!"
 msgid "Update OSCam Tivusat codes"
 msgstr "Обновление кодов OSCam Tivusat"
 
-msgid "Update interval (in seconds)"
-msgstr "Интервал обновления (в секундах)"
+msgid "Update Softcam Keys"
+msgstr ""
+
+msgid "Update script not found!\nPath: %s"
+msgstr ""
 
 msgid "Upgrading..."
 msgstr "Обновление..."
@@ -781,8 +1108,8 @@ msgstr "Упс +"
 msgid "Uphops -"
 msgstr "Упс -"
 
-msgid "Uphops:"
-msgstr "Упсы:"
+msgid "Uphops: "
+msgstr ""
 
 msgid "Uptime"
 msgstr "Время работы"
@@ -790,17 +1117,17 @@ msgstr "Время работы"
 msgid "Used:"
 msgstr "Использовал:"
 
+msgid "User"
+msgstr ""
+
 msgid "Username"
 msgstr "Имя пользователя"
 
-msgid "Username (httpuser)"
-msgstr "Имя пользователя (httpuser)"
+msgid "Using old profile: "
+msgstr ""
 
-msgid "Using old profile:"
-msgstr "Используя старый профиль:"
-
-msgid "Version:"
-msgstr "Версия:"
+msgid "Version: "
+msgstr ""
 
 msgid "Wait please..."
 msgstr "Подождите, пожалуйста..."
@@ -811,26 +1138,32 @@ msgstr "Писать"
 msgid "Write-Debug"
 msgstr "Запись-отладка"
 
+msgid "Yellow: running, but started by the softcam manager of the image. tvManager shows it and does not touch it."
+msgstr ""
+
 msgid "You have the latest version!"
 msgstr "У вас последняя версия!"
-
-msgid "\tProvid:"
-msgstr "\tПредоставление:"
 
 msgid "address:"
 msgstr "адрес:"
 
-msgid "and"
-msgstr "и"
+msgid "blue"
+msgstr ""
 
 msgid "caid:"
 msgstr "служанка:"
+
+msgid "camscript exit code %s"
+msgstr ""
 
 msgid "card"
 msgstr "карта"
 
 msgid "card reader"
 msgstr "картридер"
+
+msgid "clients"
+msgstr ""
 
 msgid "close share view"
 msgstr "закрыть общий вид"
@@ -850,8 +1183,14 @@ msgstr "emm_sender.sh не найден"
 msgid "get the cards' server"
 msgstr "получить сервер карточек"
 
+msgid "green"
+msgstr ""
+
 msgid "handled"
 msgstr "обработанный"
+
+msgid "hidden"
+msgstr ""
 
 msgid "hops:"
 msgstr "хмель:"
@@ -862,17 +1201,65 @@ msgstr "увеличить uphop на 1"
 msgid "info"
 msgstr "информация"
 
+msgid "left"
+msgstr ""
+
+msgid "left / right: change    OK: keyboard"
+msgstr ""
+
+msgid "left / right: page   up / down: topic"
+msgstr ""
+
+msgid "memory"
+msgstr ""
+
+msgid "no card"
+msgstr ""
+
 msgid "no or unknown card inserted"
 msgstr "карта не вставлена ​​или неизвестна"
 
+msgid "none"
+msgstr ""
+
+msgid "offline"
+msgstr ""
+
+msgid "online"
+msgstr ""
+
 msgid "pid:"
 msgstr "идентификатор:"
+
+msgid "please wait"
+msgstr ""
 
 msgid "provid:"
 msgstr "предоставить:"
 
 msgid "provider:"
 msgstr "поставщик:"
+
+msgid "readers"
+msgstr ""
+
+msgid "red"
+msgstr ""
+
+msgid "reshare %s"
+msgstr ""
+
+msgid "right"
+msgstr ""
+
+msgid "running"
+msgstr ""
+
+msgid "running cams"
+msgstr ""
+
+msgid "running for"
+msgstr ""
 
 msgid "share:"
 msgstr "делиться:"
@@ -910,11 +1297,30 @@ msgstr "покажи карты с uphop 8"
 msgid "show cards with uphop 9"
 msgstr "покажи карты с uphop 9"
 
+msgid "shown"
+msgstr ""
+
+msgid "stopped"
+msgstr ""
+
 msgid "system:"
 msgstr "система:"
+
+msgid "tvManager %s is available (installed: %s).\n\n%s\n\nInstall now?"
+msgstr ""
+
+msgid "tvManager by Lululla. First skin by MMark. Cams of the online list by Levi45."
+msgstr ""
+
+msgid "up / down: topic"
+msgstr ""
 
 msgid "using:"
 msgstr "с использованием:"
 
 msgid "xLine"
 msgstr "хЛайн"
+
+msgid "yellow"
+msgstr ""
+

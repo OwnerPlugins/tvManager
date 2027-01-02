@@ -1,32 +1,86 @@
-msgid ""
-msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-11-20 20:43+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Thai <(nothing)>\nLanguage: th\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
-
 # tvManager translations
-# Copyright (C) 2026 Lululla Team
-#
-msgid "%s ( %s Cards )"
-msgstr "%s ( %s การ์ด )"
+msgid ""
+msgstr ""
+"Project-Id-Version: tvManager\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 
-msgid "%s Info - Configuration"
-msgstr "ข้อมูล %s - การกำหนดค่า"
+msgid "\tProvid:"
+msgstr "\tให้ไว้:"
 
-msgid "%s Info - Main Menu"
-msgstr "ข้อมูล %s - เมนูหลัก"
+msgid "\n All Caid:"
+msgstr ""
+
+msgid "\nSTOPPED FINDING FAKES \n\nREVERTED BACK TO INITIAL STATUS"
+msgstr ""
+
+msgid " and"
+msgstr ""
+
+msgid "%s\n\n%s\n%s\n\nPrio entry\n%s"
+msgstr ""
+
+msgid "%s did not start: look at its script and its configuration"
+msgstr ""
+
+msgid "%s does not exist"
+msgstr ""
+
+msgid "%s is as new, the old one is in .bak"
+msgstr ""
+
+msgid "%s is running"
+msgstr ""
+
+msgid "%s is still running"
+msgstr ""
+
+msgid "%s is stopped"
+msgstr ""
+
+msgid "%s not available:\n%s"
+msgstr ""
 
 msgid "%s restarted successfully!"
 msgstr "%s เริ่มต้นใหม่สำเร็จแล้ว!"
 
+msgid "%s: IP address"
+msgstr ""
+
+msgid "%s: address from its own configuration"
+msgstr ""
+
+msgid "%s: password"
+msgstr ""
+
+msgid "%s: port"
+msgstr ""
+
+msgid "%s: refresh (seconds)"
+msgstr ""
+
+msgid "%s: user"
+msgstr ""
+
 msgid "(Active)"
 msgstr "(คล่องแคล่ว)"
-
-msgid "(All readers)"
-msgstr "(นักอ่านทุกท่าน)"
 
 msgid "(Not running)"
 msgstr "(ไม่ได้วิ่ง)"
 
-msgid "(Show only reader) (%s)"
-msgstr "(แสดงเฉพาะผู้อ่าน) (%s)"
+msgid "0-9, CH+ / CH-: hops    OK: servers"
+msgstr ""
+
+msgid "0: softcam keys\n1: CCcam info\n2: OSCam info\n3: NCam info\n4: create a backup\n5: restore a backup\n6: cleanup\n7: OSCam Tivusat codes\n8: this guide\n9: restart the GUI"
+msgstr ""
+
+msgid "<no capabilities found>"
+msgstr ""
+
+msgid "<no log found>"
+msgstr ""
 
 msgid "About"
 msgstr "เกี่ยวกับ"
@@ -36,6 +90,15 @@ msgstr "เปิดใช้งาน"
 
 msgid "Activate Insert line in Config File:"
 msgstr "เปิดใช้งานบรรทัดแทรกในไฟล์กำหนดค่า:"
+
+msgid "Active"
+msgstr ""
+
+msgid "Active (image)"
+msgstr ""
+
+msgid "Active (other)"
+msgstr ""
 
 msgid "Active clients"
 msgstr "ลูกค้าที่ใช้งานอยู่"
@@ -49,11 +112,26 @@ msgstr "เพิ่มบรรทัด CCcam ใหม่"
 msgid "Add new NewCamd line"
 msgstr "เพิ่มบรรทัด NewCamd ใหม่"
 
+msgid "Added to %s: restart the cam"
+msgstr ""
+
 msgid "Address"
 msgstr "ที่อยู่"
 
+msgid "Address, port and password are read from the configuration of the cam. In the settings you can write them by hand, for a cam on another receiver too."
+msgstr ""
+
+msgid "Adds your server to the file of the cam"
+msgstr ""
+
+msgid "After a restore, restart the cam to use the files."
+msgstr ""
+
 msgid "All"
 msgstr "ทั้งหมด"
+
+msgid "An error about libssl or libcrypto means that the cam wants another version of OpenSSL than the one of the image."
+msgstr ""
 
 msgid "An error occurred in the green function."
 msgstr "เกิดข้อผิดพลาดในฟังก์ชันสีเขียว"
@@ -61,14 +139,14 @@ msgstr "เกิดข้อผิดพลาดในฟังก์ชัน
 msgid "An unexpected error occurred: %s"
 msgstr "เกิดข้อผิดพลาดที่ไม่คาดคิด: %s"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask all caid"
 msgstr "ถามเคดทั้งหมดสิ"
 
 msgid "Ask for the selection caid"
 msgstr "สอบถามการเลือกเคด"
-
-msgid "Automatically update Client/Server View?"
-msgstr "อัปเดตมุมมองไคลเอ็นต์/เซิร์ฟเวอร์โดยอัตโนมัติหรือไม่"
 
 msgid "Available shares:"
 msgstr "จำนวนหุ้นที่มีอยู่:"
@@ -76,11 +154,17 @@ msgstr "จำนวนหุ้นที่มีอยู่:"
 msgid "Back"
 msgstr "กลับ"
 
+msgid "Backup"
+msgstr ""
+
 msgid "Backup failed!"
 msgstr "การสำรองข้อมูลล้มเหลว!"
 
 msgid "Backup restoration failed!"
 msgstr "การกู้คืนข้อมูลสำรองล้มเหลว!"
+
+msgid "Backup restored successfully!\nRestored files:\n- %s"
+msgstr ""
 
 msgid "CCPrioMaker Settings"
 msgstr "การตั้งค่า CCPrioMaker"
@@ -105,6 +189,9 @@ msgstr "ข้อมูล CCcam"
 
 msgid "CCcam Info %s"
 msgstr "ข้อมูล CCcam %s"
+
+msgid "CCcam Info %s\nby AliAbdul %s\n\nrecoded from Lululla\n\nThis screen shows you the status of CCcam."
+msgstr ""
 
 msgid "CCcam Info Config"
 msgstr "การกำหนดค่าข้อมูล CCcam"
@@ -136,20 +223,17 @@ msgstr "CCcam แบ่งปันข้อมูล"
 msgid "CCcam Shares Info"
 msgstr "ข้อมูลหุ้น CCcam"
 
+msgid "CCcam lines"
+msgstr ""
+
 msgid "CCcam.cfg Basic Line Editor"
 msgstr "CCcam.cfg โปรแกรมแก้ไขบรรทัดพื้นฐาน"
 
-msgid "CaID:"
+msgid "CaID: "
 msgstr ""
-
-msgid "Caid"
-msgstr "เคด"
 
 msgid "Caid:"
 msgstr "เคด:"
-
-msgid "Caid:Srvid"
-msgstr "เคด: เซอร์วิด"
 
 msgid "Cam Download"
 msgstr "ดาวน์โหลดแคม"
@@ -157,11 +241,11 @@ msgstr "ดาวน์โหลดแคม"
 msgid "Cancel"
 msgstr "ยกเลิก"
 
-msgid "Card info (CCcam-Reader)"
-msgstr "ข้อมูลการ์ด (CCcam-Reader)"
+msgid "Capabilities"
+msgstr ""
 
-msgid "Cards:"
-msgstr "การ์ด:"
+msgid "Cards: "
+msgstr ""
 
 msgid "Cards: 0"
 msgstr "การ์ด: 0"
@@ -172,29 +256,23 @@ msgstr "การ์ดซีเรียล"
 msgid "Channel"
 msgstr "ช่อง"
 
-msgid "Channel Name"
-msgstr "ชื่อช่อง"
-
 msgid "Check Emm Send"
 msgstr "ตรวจสอบเอ็มเอ็มส่ง"
 
-msgid "Choose CCcam-Reader"
-msgstr "เลือก CCcam-Reader"
-
-msgid "Choose reader"
-msgstr "เลือกผู้อ่าน"
+msgid "Chosen cam"
+msgstr ""
 
 msgid "Cleanup error: %s"
 msgstr "ข้อผิดพลาดในการล้างข้อมูล: %s"
 
-msgid "Client %s-%s"
-msgstr "ลูกค้า %s-%s"
+msgid "Cleanup system"
+msgstr ""
 
 msgid "Clients"
 msgstr "ลูกค้า"
 
-msgid "Close"
-msgstr "ปิด"
+msgid "Colours of the list"
+msgstr ""
 
 msgid "Configfile %s saved."
 msgstr "บันทึกไฟล์กำหนดค่า %s แล้ว"
@@ -202,8 +280,11 @@ msgstr "บันทึกไฟล์กำหนดค่า %s แล้ว"
 msgid "Connected clients"
 msgstr "ลูกค้าที่เชื่อมต่อ"
 
-msgid "Connected:"
-msgstr "เชื่อมต่อแล้ว:"
+msgid "Connected: "
+msgstr ""
+
+msgid "Connecting..."
+msgstr ""
 
 msgid "Content"
 msgstr "เนื้อหา"
@@ -219,6 +300,9 @@ msgstr "ไม่สามารถบันทึกไฟล์ configfile %s 
 
 msgid "Could not save the config file! Error: %s"
 msgstr "ไม่สามารถบันทึกไฟล์กำหนดค่าได้! ข้อผิดพลาด: %s"
+
+msgid "Create backup"
+msgstr ""
 
 msgid "Current time"
 msgstr "เวลาปัจจุบัน"
@@ -241,6 +325,15 @@ msgstr "ลบไม่สำเร็จ!"
 msgid "Deleted %s!"
 msgstr "ลบ %s แล้ว!"
 
+msgid "Disable"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Distance from the edge"
+msgstr ""
+
 msgid "Do you install this plugin ?"
 msgstr "คุณติดตั้งปลั๊กอินนี้หรือไม่?"
 
@@ -250,26 +343,26 @@ msgstr "คุณต้องการลบออกหรือไม่?"
 msgid "Do you want to restart Gui Interface?"
 msgstr "คุณต้องการรีสตาร์ทอินเทอร์เฟซ Gui หรือไม่"
 
+msgid "Done"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid "ECM / load balancing"
+msgstr ""
+
 msgid "ECM file empty"
 msgstr "ไฟล์ ECM ว่างเปล่า"
+
+msgid "ECM info"
+msgstr ""
 
 msgid "ECM read error"
 msgstr "ข้อผิดพลาดในการอ่าน ECM"
 
-msgid "Ecm Info"
-msgstr "ข้อมูลอีซีเอ็ม"
-
-msgid "Ecm Statistics"
-msgstr "สถิติอีซีเอ็ม"
-
-msgid "Ecm Time"
-msgstr "เอมไทม์"
-
-msgid "Ecm avg"
-msgstr "ค่าเฉลี่ย ECM"
-
-msgid "Ecm last"
-msgstr "เอิ่ม สุดท้าย"
+msgid "ECM time"
+msgstr ""
 
 msgid "Edit"
 msgstr "แก้ไข"
@@ -280,23 +373,20 @@ msgstr "แก้ไขหนึ่ง caid"
 msgid "Emm Info"
 msgstr "เอิ่ม ข้อมูล"
 
+msgid "Enable"
+msgstr ""
+
 msgid "Entitlements"
 msgstr "สิทธิ"
+
+msgid "Entitlements for '%s'"
+msgstr ""
 
 msgid "Error"
 msgstr "ข้อผิดพลาด"
 
 msgid "Error getting resource information"
 msgstr "เกิดข้อผิดพลาดในการรับข้อมูลทรัพยากร"
-
-msgid "Error loading system info:"
-msgstr "เกิดข้อผิดพลาดในการโหลดข้อมูลระบบ:"
-
-msgid "Error loading system information:"
-msgstr "เกิดข้อผิดพลาดในการโหลดข้อมูลระบบ:"
-
-msgid "Error opening cam info: %s"
-msgstr "เกิดข้อผิดพลาดในการเปิดข้อมูลลูกเบี้ยว: %s"
 
 msgid "Error processing HTML!"
 msgstr "เกิดข้อผิดพลาดในการประมวลผล HTML!"
@@ -313,6 +403,9 @@ msgstr "เกิดข้อผิดพลาดในการหยุด %s
 msgid "Error while editing configuration: %s"
 msgstr "เกิดข้อผิดพลาดขณะแก้ไขการกำหนดค่า: %s"
 
+msgid "Error: read the text"
+msgstr ""
+
 msgid "Exit"
 msgstr "ออก"
 
@@ -322,8 +415,20 @@ msgstr "หุ้นขยาย"
 msgid "Failed to revert file: %s"
 msgstr "ไม่สามารถแปลงไฟล์กลับ: %s"
 
+msgid "File of"
+msgstr ""
+
+msgid "Fill in all the fields, without spaces"
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
 msgid "Find Fakes"
 msgstr "ค้นหาของปลอม"
+
+msgid "First steps"
+msgstr ""
 
 msgid "Force Update"
 msgstr "บังคับให้อัปเดต"
@@ -334,8 +439,14 @@ msgstr "หน่วยความจำฟรี"
 msgid "Free memory:"
 msgstr "หน่วยความจำว่าง:"
 
+msgid "Free space"
+msgstr ""
+
 msgid "Free:"
 msgstr "ฟรี:"
+
+msgid "GREEN: start %s"
+msgstr ""
 
 msgid "General"
 msgstr "ทั่วไป"
@@ -346,32 +457,62 @@ msgstr "รับลิงค์"
 msgid "Getting the list, please wait ..."
 msgstr "กำลังรับรายชื่อ กรุณารอสักครู่..."
 
+msgid "GitHub cannot be reached"
+msgstr ""
+
+msgid "Green: started by tvManager and running."
+msgstr ""
+
+msgid "Grey: installed, not running."
+msgstr ""
+
+msgid "Guide"
+msgstr ""
+
 msgid "Help"
 msgstr "ช่วย"
 
-msgid "Hops"
-msgstr "ฮอปส์"
+msgid "Hide"
+msgstr ""
 
 msgid "Hops:"
 msgstr "ฮอปส์:"
 
-msgid "Hostname:"
-msgstr "ชื่อโฮสต์:"
-
-msgid "IP Address"
-msgstr "ที่อยู่ IP"
-
-msgid "IP address"
-msgstr "ที่อยู่ IP"
+msgid "Hostname: "
+msgstr ""
 
 msgid "IP address / host"
 msgstr "ที่อยู่ IP / โฮสต์"
 
-msgid "Idle Time:"
-msgstr "เวลาว่าง:"
+msgid "Idle Time: "
+msgstr ""
 
 msgid "If Active: Download/Reset Server Config"
 msgstr "หากใช้งานอยู่: ดาวน์โหลด/รีเซ็ตการกำหนดค่าเซิร์ฟเวอร์"
+
+msgid "If a cam does not start"
+msgstr ""
+
+msgid "If it does not connect: check that [webif] has httpport, and 127.0.0.1 in httpallowed."
+msgstr ""
+
+msgid "If there is no cam, press YELLOW to download one."
+msgstr ""
+
+msgid "If you need only one, switch off the one of the image in its softcam manager."
+msgstr ""
+
+msgid "Image"
+msgstr ""
+
+msgid "Information"
+msgstr ""
+
+msgid "Information and updates"
+msgstr ""
+
+msgid "Install %s?"
+msgstr ""
 
 msgid "Install Cam first!!!"
 msgstr "ติดตั้ง Cam ก่อน!!!"
@@ -379,17 +520,32 @@ msgstr "ติดตั้ง Cam ก่อน!!!"
 msgid "Install developer update (%s)?"
 msgstr "ติดตั้งการอัปเดตสำหรับนักพัฒนา (%s) หรือไม่"
 
+msgid "Install the version of GitHub (%s) again?"
+msgstr ""
+
+msgid "Installing %s\nPlease Wait..."
+msgstr ""
+
+msgid "Installing Softcam Keys\nPlease Wait..."
+msgstr ""
+
 msgid "Invalid HTML content!"
 msgstr "เนื้อหา HTML ไม่ถูกต้อง!"
 
 msgid "Invalid URL!"
 msgstr "URL ไม่ถูกต้อง!"
 
-msgid "Last Req."
-msgstr "คำขอล่าสุด"
+msgid "Invalid download URL:\n%s"
+msgstr ""
 
-msgid "Last used share:"
-msgstr "แชร์ที่ใช้ล่าสุด:"
+msgid "It saves the configuration of CCcam, OSCam and NCam, SoftCam.Key and the chosen cam in /etc/tvManager/backup. The last 10 are kept."
+msgstr ""
+
+msgid "Keys"
+msgstr ""
+
+msgid "Last used share: "
+msgstr ""
 
 msgid "Load"
 msgstr "โหลด"
@@ -397,14 +553,29 @@ msgstr "โหลด"
 msgid "Local box"
 msgstr "กล่องท้องถิ่น"
 
+msgid "Local list"
+msgstr ""
+
 msgid "Location"
 msgstr "ที่ตั้ง"
 
 msgid "Log"
 msgstr "บันทึก"
 
-msgid "Log %s-%s"
-msgstr "บันทึก %s-%s"
+msgid "Log of %s"
+msgstr ""
+
+msgid "Login / idle"
+msgstr ""
+
+msgid "Look at the version: the cam must be built for the processor of this receiver. INFO shows the architecture."
+msgstr ""
+
+msgid "Look for updates when it opens"
+msgstr ""
+
+msgid "Looking for updates..."
+msgstr ""
 
 msgid "MENU EMM / SERVER CLINE"
 msgstr "เมนู EMM / เซิร์ฟเวอร์ไคลน์"
@@ -415,26 +586,35 @@ msgstr "แม็กซ์ดาวน์+"
 msgid "Maxdown -"
 msgstr "แม็กซ์ดาวน์ -"
 
-msgid "Maxdown:"
-msgstr "แม็กซ์ดาวน์:"
+msgid "Maxdown: "
+msgstr ""
 
 msgid "Menu config"
 msgstr "การกำหนดค่าเมนู"
 
+msgid "My server and EMM"
+msgstr ""
+
 msgid "Name"
 msgstr "ชื่อ"
-
-msgid "Ncam not running - start Cam to obtain information."
-msgstr "Ncam ไม่ทำงาน - เริ่ม Cam เพื่อรับข้อมูล"
 
 msgid "New"
 msgstr "ใหม่"
 
-msgid "New profile:"
-msgstr "โปรไฟล์ใหม่:"
+msgid "New profile: "
+msgstr ""
+
+msgid "New version %s available"
+msgstr ""
 
 msgid "New version %s available - press INFO to update"
 msgstr "มีเวอร์ชันใหม่ %s แล้ว - กด INFO เพื่ออัปเดต"
+
+msgid "New version %s is available\n\nChangelog: %s\n\nPress yellow button to update."
+msgstr ""
+
+msgid "New version %s is available.\n\nChangelog: %s \n\nInstall now?"
+msgstr ""
 
 msgid "NewCamd"
 msgstr "ใหม่Camd"
@@ -445,8 +625,8 @@ msgstr "ไม่มี ECM (ช่องสัญญาณที่ชัดเ
 msgid "No ECM data"
 msgstr "ไม่มีข้อมูล ECM"
 
-msgid "No ECM info is currently available. This is only available while decrypting."
-msgstr "ไม่มีข้อมูล ECM ในขณะนี้ สิ่งนี้ใช้ได้เฉพาะในขณะที่ถอดรหัสเท่านั้น"
+msgid "No ECM info is currently available."
+msgstr ""
 
 msgid "No active cam to restart!"
 msgstr "ไม่มีลูกเบี้ยวที่ใช้งานอยู่ให้รีสตาร์ท!"
@@ -454,14 +634,29 @@ msgstr "ไม่มีลูกเบี้ยวที่ใช้งานอ
 msgid "No backups available!"
 msgstr "ไม่มีข้อมูลสำรอง!"
 
+msgid "No cam installed: press YELLOW to download one"
+msgstr ""
+
 msgid "No card inserted!"
 msgstr "ไม่ได้ใส่การ์ด!"
 
 msgid "No default file for %s"
 msgstr "ไม่มีไฟล์เริ่มต้นสำหรับ %s"
 
+msgid "No ecm.info file found. The softcam only creates it while an encrypted channel is decoded."
+msgstr ""
+
+msgid "No entitlements for '%s'"
+msgstr ""
+
 msgid "No softcams available!"
 msgstr "ไม่มีซอฟท์แคม!"
+
+msgid "No statistics yet"
+msgstr ""
+
+msgid "No tvManager camscript for the current cam."
+msgstr ""
 
 msgid "No valid backups found!"
 msgstr "ไม่พบข้อมูลสำรองที่ถูกต้อง!"
@@ -469,29 +664,56 @@ msgstr "ไม่พบข้อมูลสำรองที่ถูกต้
 msgid "NodeID"
 msgstr "โหนดไอดี"
 
-msgid "NodeID:"
-msgstr "รหัสโหนด:"
+msgid "NodeID: "
+msgstr ""
+
+msgid "Not running"
+msgstr ""
 
 msgid "Nothing to show"
 msgstr "ไม่มีอะไรจะแสดง"
 
+msgid "Number Key Shortcuts:\n            0 - Update Softcam Keys\n            1 - CCcam Info\n            2 - OSCam Info\n            3 - NCam Info\n            4 - Create Backup\n            5 - Restore Backup\n            6 - Cleanup System\n            7 - Update OSCam Codes\n            8 - This Help\n            Press OK to close"
+msgstr ""
+
 msgid "OK"
 msgstr "ตกลง"
 
-msgid "Oscam not running - start Cam to obtain information."
-msgstr "Oscam ไม่ทำงาน - เริ่ม Cam เพื่อรับข้อมูล"
+msgid "OK or GREEN starts the cam under the cursor. If another cam of tvManager is running it is stopped first. If the cam is already running it is restarted."
+msgstr ""
+
+msgid "OK: Entitlements   MENU: more"
+msgstr ""
+
+msgid "OK: cards of the server"
+msgstr ""
+
+msgid "OK: details"
+msgstr ""
+
+msgid "OK: details    MENU: ECM, statistics, settings"
+msgstr ""
+
+msgid "OK: download and install"
+msgstr ""
+
+msgid "OK: start    MENU: backup, keys, settings    INFO"
+msgstr ""
+
+msgid "OK: start or restart\nRED: stop\nGREEN: start or restart\nYELLOW: download\nBLUE: information about the running cam\nMENU: all the commands\nINFO: this receiver and updates"
+msgstr ""
+
+msgid "OSCam and NCam information"
+msgstr ""
 
 msgid "Password"
 msgstr "รหัสผ่าน"
 
-msgid "Password (httpwd)"
-msgstr "รหัสผ่าน (httpwd)"
+msgid "Pause"
+msgstr ""
 
 msgid "Peak load (max queued requests per workerthread)"
 msgstr "โหลดสูงสุด (คำขอเข้าคิวสูงสุดต่อเธรดของผู้ปฏิบัติงาน)"
-
-msgid "Pid"
-msgstr "ปิ๊ด"
 
 msgid "Please Reset - No File CFG"
 msgstr "กรุณารีเซ็ต - ไม่มีไฟล์ CFG"
@@ -501,6 +723,21 @@ msgstr "กรุณาเลือก..."
 
 msgid "Please select a line to edit or select add to create new line."
 msgstr "โปรดเลือกบรรทัดที่จะแก้ไขหรือเลือกเพิ่มเพื่อสร้างบรรทัดใหม่"
+
+msgid "Please wait..\nRESTART CAM"
+msgstr ""
+
+msgid "Please wait..\nSTART UP CAM"
+msgstr ""
+
+msgid "Please wait..\nSTOP & RESTART CAM"
+msgstr ""
+
+msgid "Please wait..\nSTOP CAM"
+msgstr ""
+
+msgid "Please wait..."
+msgstr ""
 
 msgid "Port"
 msgstr "ท่าเรือ"
@@ -517,11 +754,11 @@ msgstr "โปรโตคอล"
 msgid "Provider"
 msgstr "ผู้ให้บริการ"
 
-msgid "Provider Name:"
-msgstr "ชื่อผู้ให้บริการ:"
+msgid "Provider Name: "
+msgstr ""
 
-msgid "Provider:"
-msgstr "ผู้ให้บริการ:"
+msgid "Provider: "
+msgstr ""
 
 msgid "Providers"
 msgstr "ผู้ให้บริการ"
@@ -529,23 +766,32 @@ msgstr "ผู้ให้บริการ"
 msgid "Providers:"
 msgstr "ผู้ให้บริการ:"
 
+msgid "QUICK HELP - SOFTCOM MANAGER\n            SHORTCUT KEYS:\n            0-Keys Update  1-CCcam Info\n            2-OSCam Info   3-NCam Info\n            4-Create Bkp   5-Restore Bkp\n            6-Cleanup      7-Update OSCam Codes\n            8-This Help    9-Restart GUI\n\n            CONFIG PATHS:\n            CCcam: /etc/CCcam.cfg\n            OScam: /etc/tuxbox/config/oscam.server\n            NCam: /etc/tuxbox/config/ncam.server\n            Keys: /usr/keys/SoftCam.Key\n\n            BLUE BUTTON: Opens active cam info\n            GREEN: Start/Restart cam\n            RED: Stop cam\n            YELLOW: Download cams"
+msgstr ""
+
 msgid "Quick restart %s?"
 msgstr "รีสตาร์ทด่วน %s?"
 
-msgid "Read Userdata from %s.conf"
-msgstr "อ่านข้อมูลผู้ใช้จาก %s.conf"
+msgid "RED stops it. The cam you chose is started again when the receiver starts."
+msgstr ""
 
-msgid "Reader"
-msgstr "ผู้อ่าน"
+msgid "Reader statistics"
+msgstr ""
 
-msgid "Reader Statistics"
-msgstr "สถิติผู้อ่าน"
+msgid "Reading..."
+msgstr ""
 
-msgid "Reader/User"
-msgstr "ผู้อ่าน/ผู้ใช้"
+msgid "Receiver"
+msgstr ""
 
 msgid "Recover Peer"
 msgstr "กู้คืนเพียร์"
+
+msgid "Red: it is the chosen cam, but it is not running. Look at its script and at its configuration."
+msgstr ""
+
+msgid "Reinstall"
+msgstr ""
 
 msgid "Remote box"
 msgstr "กล่องรีโมท"
@@ -568,11 +814,11 @@ msgstr "เปลี่ยนชื่อเป็น:"
 msgid "Renamed %s!"
 msgstr "เปลี่ยนชื่อ %s!"
 
+msgid "Replace %s with the default file?\nThe servers written in it are lost."
+msgstr ""
+
 msgid "Reset"
 msgstr "รีเซ็ต"
-
-msgid "Reshare"
-msgstr "แบ่งปันต่อ"
 
 msgid "Reshare:"
 msgstr "แบ่งปัน:"
@@ -583,6 +829,15 @@ msgstr "ทรัพยากร"
 msgid "Restart"
 msgstr "รีสตาร์ท"
 
+msgid "Restart %s"
+msgstr ""
+
+msgid "Restart %s?"
+msgstr ""
+
+msgid "Restart GUI"
+msgstr ""
+
 msgid "Restart GUI?"
 msgstr "รีสตาร์ท GUI หรือไม่"
 
@@ -592,8 +847,26 @@ msgstr "ข้อผิดพลาดในการรีสตาร์ท: %
 msgid "Restart softcam to apply restored configuration?"
 msgstr "รีสตาร์ทซอฟต์แคมเพื่อใช้การกำหนดค่าที่กู้คืนหรือไม่"
 
+msgid "Restarting %s..."
+msgstr ""
+
+msgid "Restore backup"
+msgstr ""
+
+msgid "Restore backup '%s'?\nThis will overwrite current configurations."
+msgstr ""
+
+msgid "Resume"
+msgstr ""
+
 msgid "Running cams"
 msgstr "กล้องวิ่ง"
+
+msgid "SYSTEM INFORMATION\n                CPU Arch: %s\n                Platform: %s\n                Python: %s\n                LibSSL: %s\n                Image: %s"
+msgstr ""
+
+msgid "SYSTEM RESOURCES\n                Architecture: %s\n                Python: %s\n                Memory: %s\n                Disk: %s\n                ACTIVE CAM: %s"
+msgstr ""
 
 msgid "Save"
 msgstr "บันทึก"
@@ -628,17 +901,17 @@ msgstr "เลือกข้อมูลสำรองที่จะกู้
 msgid "Send EMM to Tivusat card"
 msgstr ""
 
+msgid "Send the Tivusat EMM to your card through OSCam?\n(OSCam with webif must be running)"
+msgstr ""
+
 msgid "Server"
 msgstr "เซิร์ฟเวอร์"
-
-msgid "Server %s-%s"
-msgstr "เซิร์ฟเวอร์ %s-%s"
 
 msgid "Server Config"
 msgstr "การกำหนดค่าเซิร์ฟเวอร์"
 
-msgid "Server Copy in"
-msgstr "เซิร์ฟเวอร์คัดลอกเข้า"
+msgid "Server Copy in "
+msgstr ""
 
 msgid "Server Link"
 msgstr "ลิงค์เซิร์ฟเวอร์"
@@ -658,9 +931,6 @@ msgstr "URL เซิร์ฟเวอร์ เช่น 012.345.678.900"
 msgid "Server Username"
 msgstr "ชื่อผู้ใช้เซิร์ฟเวอร์"
 
-msgid "Server:"
-msgstr "เซิร์ฟเวอร์:"
-
 msgid "Servers"
 msgstr "เซิร์ฟเวอร์"
 
@@ -673,8 +943,11 @@ msgstr "บริการ"
 msgid "Set as UNIQUE PEER"
 msgstr "ตั้งเป็น PEER ที่ไม่ซ้ำใคร"
 
-msgid "Setup"
-msgstr "ตั้งค่า"
+msgid "Settings"
+msgstr ""
+
+msgid "Setup (manual IP / user)"
+msgstr ""
 
 msgid "Share View"
 msgstr "แบ่งปันมุมมอง"
@@ -682,20 +955,26 @@ msgstr "แบ่งปันมุมมอง"
 msgid "Shares"
 msgstr "หุ้น"
 
-msgid "Show Clients"
-msgstr "แสดงลูกค้า"
-
-msgid "Show Ecm info"
-msgstr "แสดงข้อมูล Ecm"
+msgid "Show %s"
+msgstr ""
 
 msgid "Show Log"
 msgstr "แสดงบันทึก"
 
-msgid "Show Readers/Proxies"
-msgstr "แสดงผู้อ่าน/ผู้รับมอบฉันทะ"
+msgid "Show all"
+msgstr ""
+
+msgid "Show only the lines with this text"
+msgstr ""
+
+msgid "Side of the panel"
+msgstr ""
 
 msgid "Softcam Manager"
 msgstr "ผู้จัดการซอฟท์แคม"
+
+msgid "Softcam Manager by Lululla\nV.%s\nInstall Cam Software\nForum Support www.corvoboys.org\n"
+msgstr ""
 
 msgid "Softcam restarted with new configuration!"
 msgstr "Softcam รีสตาร์ทด้วยการกำหนดค่าใหม่!"
@@ -703,14 +982,35 @@ msgstr "Softcam รีสตาร์ทด้วยการกำหนดค�
 msgid "Start"
 msgstr "เริ่ม"
 
+msgid "Start %s"
+msgstr ""
+
+msgid "Start its script from telnet to read the error, for example:\n/usr/camscript/NAME.sh cam_up"
+msgstr ""
+
+msgid "Starting %s..."
+msgstr ""
+
+msgid "Statistics"
+msgstr ""
+
 msgid "Status"
 msgstr "สถานะ"
 
 msgid "Stop"
 msgstr "หยุด"
 
+msgid "Stop %s"
+msgstr ""
+
+msgid "Stop %s?"
+msgstr ""
+
 msgid "Stop Finding Fakes"
 msgstr "หยุดค้นหาของปลอม"
+
+msgid "Stopping %s..."
+msgstr ""
 
 msgid "Switch config"
 msgstr "สลับการกำหนดค่า"
@@ -718,11 +1018,14 @@ msgstr "สลับการกำหนดค่า"
 msgid "System"
 msgstr "ระบบ"
 
+msgid "System Resources:\n                Memory Used: %s\n                CPU Load: %s\n                Disk: %s\n                Cam Resources: %s\n                Press OK to close"
+msgstr ""
+
 msgid "System cleanup completed!"
 msgstr "การล้างข้อมูลระบบเสร็จสมบูรณ์!"
 
-msgid "System:"
-msgstr "ระบบ:"
+msgid "System: "
+msgstr ""
 
 msgid "Temporarily DELETED"
 msgstr "ลบชั่วคราว"
@@ -730,11 +1033,23 @@ msgstr "ลบชั่วคราว"
 msgid "The DES key must have 28 hex digits."
 msgstr "คีย์ DES ต้องมีเลขฐานสิบหก 28 หลัก"
 
+msgid "The image and tvManager can each start a cam. Two OSCam work together only if they have different folders and different ports: httpport, and the ports of the protocols."
+msgstr ""
+
+msgid "The list shows the cams found in /usr/camscript, one script for each cam."
+msgstr ""
+
+msgid "The numbers work also in the main screen"
+msgstr ""
+
+msgid "The same screen for both: readers, clients, log and memory. OK on a reader shows its entitlements, BLUE the whole log, MENU the ECM, the statistics and the settings."
+msgstr ""
+
+msgid "This cam is managed by the image, not by tvManager"
+msgstr ""
+
 msgid "This plugin shows you the status of your CCcam"
 msgstr "ปลั๊กอินนี้จะแสดงสถานะของ CCcam ของคุณ"
-
-msgid "Total"
-msgstr "ทั้งหมด"
 
 msgid "Total cards:"
 msgstr "จำนวนบัตรทั้งหมด:"
@@ -748,16 +1063,25 @@ msgstr "Emm's ไคลเอ็นต์ที่ได้รับการจ
 msgid "Total:"
 msgstr "ทั้งหมด:"
 
+msgid "Try again"
+msgstr ""
+
 msgid "Try again later ..."
 msgstr ""
 
-msgid "Type:"
-msgstr "พิมพ์:"
+msgid "Two cams together"
+msgstr ""
+
+msgid "Type: "
+msgstr ""
 
 msgid "UNDELETED"
 msgstr "ยกเลิกการลบ"
 
 msgid "Unknow Image!"
+msgstr ""
+
+msgid "Unknown package type:\n%s"
 msgstr ""
 
 msgid "Update"
@@ -769,8 +1093,11 @@ msgstr "การอัปเดตถูกยกเลิก!"
 msgid "Update OSCam Tivusat codes"
 msgstr "อัปเดตรหัส OSCam Tivusat"
 
-msgid "Update interval (in seconds)"
-msgstr "ช่วงเวลาการอัปเดต (เป็นวินาที)"
+msgid "Update Softcam Keys"
+msgstr ""
+
+msgid "Update script not found!\nPath: %s"
+msgstr ""
 
 msgid "Upgrading..."
 msgstr "กำลังอัปเกรด..."
@@ -781,8 +1108,8 @@ msgstr "อัพชอป +"
 msgid "Uphops -"
 msgstr "อัพชอป -"
 
-msgid "Uphops:"
-msgstr "อัพชอป:"
+msgid "Uphops: "
+msgstr ""
 
 msgid "Uptime"
 msgstr "เวลาทำงาน"
@@ -790,17 +1117,17 @@ msgstr "เวลาทำงาน"
 msgid "Used:"
 msgstr "ใช้แล้ว:"
 
+msgid "User"
+msgstr ""
+
 msgid "Username"
 msgstr "ชื่อผู้ใช้"
 
-msgid "Username (httpuser)"
-msgstr "ชื่อผู้ใช้ (httpuser)"
+msgid "Using old profile: "
+msgstr ""
 
-msgid "Using old profile:"
-msgstr "ใช้โปรไฟล์เก่า:"
-
-msgid "Version:"
-msgstr "เวอร์ชัน:"
+msgid "Version: "
+msgstr ""
 
 msgid "Wait please..."
 msgstr "กรุณารอสักครู่..."
@@ -811,26 +1138,32 @@ msgstr "เขียน"
 msgid "Write-Debug"
 msgstr "เขียน-ดีบั๊ก"
 
+msgid "Yellow: running, but started by the softcam manager of the image. tvManager shows it and does not touch it."
+msgstr ""
+
 msgid "You have the latest version!"
 msgstr "คุณมีเวอร์ชันล่าสุดแล้ว!"
-
-msgid "\tProvid:"
-msgstr "\tให้ไว้:"
 
 msgid "address:"
 msgstr "ที่อยู่:"
 
-msgid "and"
-msgstr "และ"
+msgid "blue"
+msgstr ""
 
 msgid "caid:"
 msgstr "เคด:"
+
+msgid "camscript exit code %s"
+msgstr ""
 
 msgid "card"
 msgstr "การ์ด"
 
 msgid "card reader"
 msgstr "เครื่องอ่านการ์ด"
+
+msgid "clients"
+msgstr ""
 
 msgid "close share view"
 msgstr "ปิดมุมมองการแบ่งปัน"
@@ -850,8 +1183,14 @@ msgstr "ไม่พบ emm_sender.sh"
 msgid "get the cards' server"
 msgstr "รับเซิร์ฟเวอร์การ์ด"
 
+msgid "green"
+msgstr ""
+
 msgid "handled"
 msgstr "จัดการ"
+
+msgid "hidden"
+msgstr ""
 
 msgid "hops:"
 msgstr "กระโดด:"
@@ -862,17 +1201,65 @@ msgstr "เพิ่มขึ้น 1"
 msgid "info"
 msgstr "ข้อมูล"
 
+msgid "left"
+msgstr ""
+
+msgid "left / right: change    OK: keyboard"
+msgstr ""
+
+msgid "left / right: page   up / down: topic"
+msgstr ""
+
+msgid "memory"
+msgstr ""
+
+msgid "no card"
+msgstr ""
+
 msgid "no or unknown card inserted"
 msgstr "ไม่มีหรือใส่การ์ดที่ไม่รู้จัก"
 
+msgid "none"
+msgstr ""
+
+msgid "offline"
+msgstr ""
+
+msgid "online"
+msgstr ""
+
 msgid "pid:"
 msgstr "พีด:"
+
+msgid "please wait"
+msgstr ""
 
 msgid "provid:"
 msgstr "ให้:"
 
 msgid "provider:"
 msgstr "ผู้ให้บริการ:"
+
+msgid "readers"
+msgstr ""
+
+msgid "red"
+msgstr ""
+
+msgid "reshare %s"
+msgstr ""
+
+msgid "right"
+msgstr ""
+
+msgid "running"
+msgstr ""
+
+msgid "running cams"
+msgstr ""
+
+msgid "running for"
+msgstr ""
 
 msgid "share:"
 msgstr "แบ่งปัน:"
@@ -910,11 +1297,30 @@ msgstr "แสดงการ์ดที่มี uphop 8"
 msgid "show cards with uphop 9"
 msgstr "แสดงการ์ดที่มี uphop 9"
 
+msgid "shown"
+msgstr ""
+
+msgid "stopped"
+msgstr ""
+
 msgid "system:"
 msgstr "ระบบ:"
+
+msgid "tvManager %s is available (installed: %s).\n\n%s\n\nInstall now?"
+msgstr ""
+
+msgid "tvManager by Lululla. First skin by MMark. Cams of the online list by Levi45."
+msgstr ""
+
+msgid "up / down: topic"
+msgstr ""
 
 msgid "using:"
 msgstr "โดยใช้:"
 
 msgid "xLine"
 msgstr "เอ็กซ์ไลน์"
+
+msgid "yellow"
+msgstr ""
+

@@ -1,32 +1,86 @@
-msgid ""
-msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-11-20 20:45+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Turkish <(nothing)>\nLanguage: tr\nPlural-Forms: nplurals=2; plural=(n != 1);\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
-
 # tvManager translations
-# Copyright (C) 2026 Lululla Team
-#
-msgid "%s ( %s Cards )"
-msgstr "%s ( %s Kartlar )"
+msgid ""
+msgstr ""
+"Project-Id-Version: tvManager\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 
-msgid "%s Info - Configuration"
-msgstr "%s Bilgi - Yapılandırma"
+msgid "\tProvid:"
+msgstr "\tSağlayın:"
 
-msgid "%s Info - Main Menu"
-msgstr "%s Bilgi - Ana Menü"
+msgid "\n All Caid:"
+msgstr ""
+
+msgid "\nSTOPPED FINDING FAKES \n\nREVERTED BACK TO INITIAL STATUS"
+msgstr ""
+
+msgid " and"
+msgstr ""
+
+msgid "%s\n\n%s\n%s\n\nPrio entry\n%s"
+msgstr ""
+
+msgid "%s did not start: look at its script and its configuration"
+msgstr ""
+
+msgid "%s does not exist"
+msgstr ""
+
+msgid "%s is as new, the old one is in .bak"
+msgstr ""
+
+msgid "%s is running"
+msgstr ""
+
+msgid "%s is still running"
+msgstr ""
+
+msgid "%s is stopped"
+msgstr ""
+
+msgid "%s not available:\n%s"
+msgstr ""
 
 msgid "%s restarted successfully!"
 msgstr "%s başarıyla yeniden başlatıldı!"
 
+msgid "%s: IP address"
+msgstr ""
+
+msgid "%s: address from its own configuration"
+msgstr ""
+
+msgid "%s: password"
+msgstr ""
+
+msgid "%s: port"
+msgstr ""
+
+msgid "%s: refresh (seconds)"
+msgstr ""
+
+msgid "%s: user"
+msgstr ""
+
 msgid "(Active)"
 msgstr "(Aktif)"
-
-msgid "(All readers)"
-msgstr "(Tüm okuyucular)"
 
 msgid "(Not running)"
 msgstr "(Çalışmıyor)"
 
-msgid "(Show only reader) (%s)"
-msgstr "(Yalnızca okuyucuyu göster) (%s)"
+msgid "0-9, CH+ / CH-: hops    OK: servers"
+msgstr ""
+
+msgid "0: softcam keys\n1: CCcam info\n2: OSCam info\n3: NCam info\n4: create a backup\n5: restore a backup\n6: cleanup\n7: OSCam Tivusat codes\n8: this guide\n9: restart the GUI"
+msgstr ""
+
+msgid "<no capabilities found>"
+msgstr ""
+
+msgid "<no log found>"
+msgstr ""
 
 msgid "About"
 msgstr "Hakkında"
@@ -36,6 +90,15 @@ msgstr "Etkinleştir"
 
 msgid "Activate Insert line in Config File:"
 msgstr "Yapılandırma Dosyasında Satır Ekle'yi etkinleştirin:"
+
+msgid "Active"
+msgstr ""
+
+msgid "Active (image)"
+msgstr ""
+
+msgid "Active (other)"
+msgstr ""
 
 msgid "Active clients"
 msgstr "Aktif istemciler"
@@ -49,11 +112,26 @@ msgstr "Yeni CCcam hattı ekle"
 msgid "Add new NewCamd line"
 msgstr "Yeni NewCamd satırı ekle"
 
+msgid "Added to %s: restart the cam"
+msgstr ""
+
 msgid "Address"
 msgstr "Adres"
 
+msgid "Address, port and password are read from the configuration of the cam. In the settings you can write them by hand, for a cam on another receiver too."
+msgstr ""
+
+msgid "Adds your server to the file of the cam"
+msgstr ""
+
+msgid "After a restore, restart the cam to use the files."
+msgstr ""
+
 msgid "All"
 msgstr "Tüm"
+
+msgid "An error about libssl or libcrypto means that the cam wants another version of OpenSSL than the one of the image."
+msgstr ""
 
 msgid "An error occurred in the green function."
 msgstr "Yeşil işlevde bir hata oluştu."
@@ -61,14 +139,14 @@ msgstr "Yeşil işlevde bir hata oluştu."
 msgid "An unexpected error occurred: %s"
 msgstr "Beklenmeyen bir hata oluştu: %s"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask all caid"
 msgstr "Tüm caidlere sor"
 
 msgid "Ask for the selection caid"
 msgstr "Seçim caidini isteyin"
-
-msgid "Automatically update Client/Server View?"
-msgstr "İstemci/Sunucu Görünümü otomatik olarak güncellensin mi?"
 
 msgid "Available shares:"
 msgstr "Mevcut paylaşımlar:"
@@ -76,11 +154,17 @@ msgstr "Mevcut paylaşımlar:"
 msgid "Back"
 msgstr "Geri"
 
+msgid "Backup"
+msgstr ""
+
 msgid "Backup failed!"
 msgstr "Yedekleme başarısız oldu!"
 
 msgid "Backup restoration failed!"
 msgstr "Yedekleme geri yüklemesi başarısız oldu!"
+
+msgid "Backup restored successfully!\nRestored files:\n- %s"
+msgstr ""
 
 msgid "CCPrioMaker Settings"
 msgstr "CCPrioMaker Ayarları"
@@ -105,6 +189,9 @@ msgstr "CCcam Bilgisi"
 
 msgid "CCcam Info %s"
 msgstr "CCcam Bilgisi %s"
+
+msgid "CCcam Info %s\nby AliAbdul %s\n\nrecoded from Lululla\n\nThis screen shows you the status of CCcam."
+msgstr ""
 
 msgid "CCcam Info Config"
 msgstr "CCcam Bilgi Yapılandırması"
@@ -136,20 +223,17 @@ msgstr "CCcam Paylaşım Bilgisi"
 msgid "CCcam Shares Info"
 msgstr "CCcam Bilgi Paylaşıyor"
 
+msgid "CCcam lines"
+msgstr ""
+
 msgid "CCcam.cfg Basic Line Editor"
 msgstr "CCcam.cfg Temel Satır Düzenleyicisi"
 
-msgid "CaID:"
-msgstr ""
-
-msgid "Caid"
+msgid "CaID: "
 msgstr ""
 
 msgid "Caid:"
 msgstr ""
-
-msgid "Caid:Srvid"
-msgstr "Caid: Srivid"
 
 msgid "Cam Download"
 msgstr "Kamera İndirme"
@@ -157,11 +241,11 @@ msgstr "Kamera İndirme"
 msgid "Cancel"
 msgstr "İptal etmek"
 
-msgid "Card info (CCcam-Reader)"
-msgstr "Kart bilgisi (CCcam-Reader)"
+msgid "Capabilities"
+msgstr ""
 
-msgid "Cards:"
-msgstr "Kartlar:"
+msgid "Cards: "
+msgstr ""
 
 msgid "Cards: 0"
 msgstr "Kartlar: 0"
@@ -172,29 +256,23 @@ msgstr "Kart serisi"
 msgid "Channel"
 msgstr "Kanal"
 
-msgid "Channel Name"
-msgstr "Kanal Adı"
-
 msgid "Check Emm Send"
 msgstr "Emm Gönderimini Kontrol Edin"
 
-msgid "Choose CCcam-Reader"
-msgstr "CCcam-Reader'ı seçin"
-
-msgid "Choose reader"
-msgstr "Okuyucuyu seçin"
+msgid "Chosen cam"
+msgstr ""
 
 msgid "Cleanup error: %s"
 msgstr "Temizleme hatası: %s"
 
-msgid "Client %s-%s"
-msgstr "Müşteri %s-%s"
+msgid "Cleanup system"
+msgstr ""
 
 msgid "Clients"
 msgstr "Müşteriler"
 
-msgid "Close"
-msgstr "Kapalı"
+msgid "Colours of the list"
+msgstr ""
 
 msgid "Configfile %s saved."
 msgstr "%s yapılandırma dosyası kaydedildi."
@@ -202,8 +280,11 @@ msgstr "%s yapılandırma dosyası kaydedildi."
 msgid "Connected clients"
 msgstr "Bağlı istemciler"
 
-msgid "Connected:"
-msgstr "Bağlı:"
+msgid "Connected: "
+msgstr ""
+
+msgid "Connecting..."
+msgstr ""
 
 msgid "Content"
 msgstr "İçerik"
@@ -219,6 +300,9 @@ msgstr "%s yapılandırma dosyası kaydedilemedi! Hata: %s"
 
 msgid "Could not save the config file! Error: %s"
 msgstr "Yapılandırma dosyası kaydedilemedi! Hata: %s"
+
+msgid "Create backup"
+msgstr ""
 
 msgid "Current time"
 msgstr "Geçerli saat"
@@ -241,6 +325,15 @@ msgstr "Silinemedi!"
 msgid "Deleted %s!"
 msgstr "%s silindi!"
 
+msgid "Disable"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Distance from the edge"
+msgstr ""
+
 msgid "Do you install this plugin ?"
 msgstr "Bu eklentiyi yüklüyor musunuz?"
 
@@ -250,26 +343,26 @@ msgstr "Kaldırmak istiyor musunuz?"
 msgid "Do you want to restart Gui Interface?"
 msgstr "Gui Arayüzünü yeniden başlatmak istiyor musunuz?"
 
+msgid "Done"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid "ECM / load balancing"
+msgstr ""
+
 msgid "ECM file empty"
 msgstr "ECM dosyası boş"
+
+msgid "ECM info"
+msgstr ""
 
 msgid "ECM read error"
 msgstr "ECM okuma hatası"
 
-msgid "Ecm Info"
-msgstr "ECM Bilgisi"
-
-msgid "Ecm Statistics"
-msgstr "ECM İstatistikleri"
-
-msgid "Ecm Time"
-msgstr "Ecm Zamanı"
-
-msgid "Ecm avg"
-msgstr "Ecm ortalama"
-
-msgid "Ecm last"
-msgstr "Ecm son"
+msgid "ECM time"
+msgstr ""
 
 msgid "Edit"
 msgstr "Düzenlemek"
@@ -280,23 +373,20 @@ msgstr "Bir caid'i düzenleme"
 msgid "Emm Info"
 msgstr "Erm Bilgisi"
 
+msgid "Enable"
+msgstr ""
+
 msgid "Entitlements"
 msgstr "Yetkiler"
+
+msgid "Entitlements for '%s'"
+msgstr ""
 
 msgid "Error"
 msgstr "Hata"
 
 msgid "Error getting resource information"
 msgstr "Kaynak bilgileri alınırken hata oluştu"
-
-msgid "Error loading system info:"
-msgstr "Sistem bilgisi yüklenirken hata oluştu:"
-
-msgid "Error loading system information:"
-msgstr "Sistem bilgileri yüklenirken hata oluştu:"
-
-msgid "Error opening cam info: %s"
-msgstr "Kamera bilgisi açılırken hata oluştu: %s"
 
 msgid "Error processing HTML!"
 msgstr "HTML işlenirken hata oluştu!"
@@ -313,6 +403,9 @@ msgstr "%s durdurulurken hata oluştu!"
 msgid "Error while editing configuration: %s"
 msgstr "Yapılandırma düzenlenirken hata oluştu: %s"
 
+msgid "Error: read the text"
+msgstr ""
+
 msgid "Exit"
 msgstr "Çıkış"
 
@@ -322,8 +415,20 @@ msgstr "Genişletilmiş Paylaşımlar"
 msgid "Failed to revert file: %s"
 msgstr "Dosya geri alınamadı: %s"
 
+msgid "File of"
+msgstr ""
+
+msgid "Fill in all the fields, without spaces"
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
 msgid "Find Fakes"
 msgstr "Sahte Bul"
+
+msgid "First steps"
+msgstr ""
 
 msgid "Force Update"
 msgstr "Güncellemeyi Zorla"
@@ -334,8 +439,14 @@ msgstr "Boş hafıza"
 msgid "Free memory:"
 msgstr "Boş hafıza:"
 
+msgid "Free space"
+msgstr ""
+
 msgid "Free:"
 msgstr "Özgür:"
+
+msgid "GREEN: start %s"
+msgstr ""
 
 msgid "General"
 msgstr "Genel"
@@ -346,32 +457,62 @@ msgstr "Bağlantıyı Al"
 msgid "Getting the list, please wait ..."
 msgstr "Liste alınıyor, lütfen bekleyin..."
 
+msgid "GitHub cannot be reached"
+msgstr ""
+
+msgid "Green: started by tvManager and running."
+msgstr ""
+
+msgid "Grey: installed, not running."
+msgstr ""
+
+msgid "Guide"
+msgstr ""
+
 msgid "Help"
 msgstr "Yardım"
 
-msgid "Hops"
-msgstr "Şerbetçiotu"
+msgid "Hide"
+msgstr ""
 
 msgid "Hops:"
 msgstr "Şerbetçiotu:"
 
-msgid "Hostname:"
-msgstr "Ana bilgisayar adı:"
-
-msgid "IP Address"
-msgstr "IP Adresi"
-
-msgid "IP address"
-msgstr "IP adresi"
+msgid "Hostname: "
+msgstr ""
 
 msgid "IP address / host"
 msgstr "IP adresi / ana bilgisayar"
 
-msgid "Idle Time:"
-msgstr "Boşta Kalma Süresi:"
+msgid "Idle Time: "
+msgstr ""
 
 msgid "If Active: Download/Reset Server Config"
 msgstr "Etkinse: Sunucu Yapılandırmasını İndirin/Sıfırlayın"
+
+msgid "If a cam does not start"
+msgstr ""
+
+msgid "If it does not connect: check that [webif] has httpport, and 127.0.0.1 in httpallowed."
+msgstr ""
+
+msgid "If there is no cam, press YELLOW to download one."
+msgstr ""
+
+msgid "If you need only one, switch off the one of the image in its softcam manager."
+msgstr ""
+
+msgid "Image"
+msgstr ""
+
+msgid "Information"
+msgstr ""
+
+msgid "Information and updates"
+msgstr ""
+
+msgid "Install %s?"
+msgstr ""
 
 msgid "Install Cam first!!!"
 msgstr "Önce Cam'i yükleyin!!!"
@@ -379,17 +520,32 @@ msgstr "Önce Cam'i yükleyin!!!"
 msgid "Install developer update (%s)?"
 msgstr "Geliştirici güncellemesi (%s) yüklensin mi?"
 
+msgid "Install the version of GitHub (%s) again?"
+msgstr ""
+
+msgid "Installing %s\nPlease Wait..."
+msgstr ""
+
+msgid "Installing Softcam Keys\nPlease Wait..."
+msgstr ""
+
 msgid "Invalid HTML content!"
 msgstr "Geçersiz HTML içeriği!"
 
 msgid "Invalid URL!"
 msgstr "Geçersiz URL!"
 
-msgid "Last Req."
-msgstr "Son Talep"
+msgid "Invalid download URL:\n%s"
+msgstr ""
 
-msgid "Last used share:"
-msgstr "Son kullanılan paylaşım:"
+msgid "It saves the configuration of CCcam, OSCam and NCam, SoftCam.Key and the chosen cam in /etc/tvManager/backup. The last 10 are kept."
+msgstr ""
+
+msgid "Keys"
+msgstr ""
+
+msgid "Last used share: "
+msgstr ""
 
 msgid "Load"
 msgstr "Yük"
@@ -397,14 +553,29 @@ msgstr "Yük"
 msgid "Local box"
 msgstr "Yerel kutu"
 
+msgid "Local list"
+msgstr ""
+
 msgid "Location"
 msgstr "Konum"
 
 msgid "Log"
 msgstr "Kayıt"
 
-msgid "Log %s-%s"
-msgstr "Günlük %s-%s"
+msgid "Log of %s"
+msgstr ""
+
+msgid "Login / idle"
+msgstr ""
+
+msgid "Look at the version: the cam must be built for the processor of this receiver. INFO shows the architecture."
+msgstr ""
+
+msgid "Look for updates when it opens"
+msgstr ""
+
+msgid "Looking for updates..."
+msgstr ""
 
 msgid "MENU EMM / SERVER CLINE"
 msgstr "MENÜ EMM / SUNUCU CLINE"
@@ -415,26 +586,35 @@ msgstr "Maksimum aşağı +"
 msgid "Maxdown -"
 msgstr "Maksimum düşüş -"
 
-msgid "Maxdown:"
-msgstr "Maksimum indirme:"
+msgid "Maxdown: "
+msgstr ""
 
 msgid "Menu config"
 msgstr "Menü yapılandırması"
 
+msgid "My server and EMM"
+msgstr ""
+
 msgid "Name"
 msgstr "İsim"
-
-msgid "Ncam not running - start Cam to obtain information."
-msgstr "Ncam çalışmıyor - bilgi almak için Cam'ı başlatın."
 
 msgid "New"
 msgstr "Yeni"
 
-msgid "New profile:"
-msgstr "Yeni profil:"
+msgid "New profile: "
+msgstr ""
+
+msgid "New version %s available"
+msgstr ""
 
 msgid "New version %s available - press INFO to update"
 msgstr "Yeni sürüm %s mevcut - güncellemek için INFO'ya basın"
+
+msgid "New version %s is available\n\nChangelog: %s\n\nPress yellow button to update."
+msgstr ""
+
+msgid "New version %s is available.\n\nChangelog: %s \n\nInstall now?"
+msgstr ""
 
 msgid "NewCamd"
 msgstr "Yeni Kamera"
@@ -445,8 +625,8 @@ msgstr "ECM yok (temiz kanal veya kamera kodu çözmüyor)"
 msgid "No ECM data"
 msgstr "ECM verisi yok"
 
-msgid "No ECM info is currently available. This is only available while decrypting."
-msgstr "Şu anda ECM bilgisi mevcut değil. Bu yalnızca şifre çözme sırasında kullanılabilir."
+msgid "No ECM info is currently available."
+msgstr ""
 
 msgid "No active cam to restart!"
 msgstr "Yeniden başlatılacak aktif kamera yok!"
@@ -454,14 +634,29 @@ msgstr "Yeniden başlatılacak aktif kamera yok!"
 msgid "No backups available!"
 msgstr "Yedekleme yok!"
 
+msgid "No cam installed: press YELLOW to download one"
+msgstr ""
+
 msgid "No card inserted!"
 msgstr "Kart takılı değil!"
 
 msgid "No default file for %s"
 msgstr "%s için varsayılan dosya yok"
 
+msgid "No ecm.info file found. The softcam only creates it while an encrypted channel is decoded."
+msgstr ""
+
+msgid "No entitlements for '%s'"
+msgstr ""
+
 msgid "No softcams available!"
 msgstr "Softcam mevcut değil!"
+
+msgid "No statistics yet"
+msgstr ""
+
+msgid "No tvManager camscript for the current cam."
+msgstr ""
 
 msgid "No valid backups found!"
 msgstr "Geçerli bir yedekleme bulunamadı!"
@@ -469,29 +664,56 @@ msgstr "Geçerli bir yedekleme bulunamadı!"
 msgid "NodeID"
 msgstr "Düğüm Kimliği"
 
-msgid "NodeID:"
-msgstr "Düğüm Kimliği:"
+msgid "NodeID: "
+msgstr ""
+
+msgid "Not running"
+msgstr ""
 
 msgid "Nothing to show"
 msgstr "Gösterilecek bir şey yok"
 
+msgid "Number Key Shortcuts:\n            0 - Update Softcam Keys\n            1 - CCcam Info\n            2 - OSCam Info\n            3 - NCam Info\n            4 - Create Backup\n            5 - Restore Backup\n            6 - Cleanup System\n            7 - Update OSCam Codes\n            8 - This Help\n            Press OK to close"
+msgstr ""
+
 msgid "OK"
 msgstr "TAMAM"
 
-msgid "Oscam not running - start Cam to obtain information."
-msgstr "Oscam çalışmıyor - bilgi almak için Cam'ı başlatın."
+msgid "OK or GREEN starts the cam under the cursor. If another cam of tvManager is running it is stopped first. If the cam is already running it is restarted."
+msgstr ""
+
+msgid "OK: Entitlements   MENU: more"
+msgstr ""
+
+msgid "OK: cards of the server"
+msgstr ""
+
+msgid "OK: details"
+msgstr ""
+
+msgid "OK: details    MENU: ECM, statistics, settings"
+msgstr ""
+
+msgid "OK: download and install"
+msgstr ""
+
+msgid "OK: start    MENU: backup, keys, settings    INFO"
+msgstr ""
+
+msgid "OK: start or restart\nRED: stop\nGREEN: start or restart\nYELLOW: download\nBLUE: information about the running cam\nMENU: all the commands\nINFO: this receiver and updates"
+msgstr ""
+
+msgid "OSCam and NCam information"
+msgstr ""
 
 msgid "Password"
 msgstr "Şifre"
 
-msgid "Password (httpwd)"
-msgstr "Şifre (httpwd)"
+msgid "Pause"
+msgstr ""
 
 msgid "Peak load (max queued requests per workerthread)"
 msgstr "Pik yük (çalışan iş parçacığı başına maksimum sıraya alınmış istek)"
-
-msgid "Pid"
-msgstr "Ödeme"
 
 msgid "Please Reset - No File CFG"
 msgstr "Lütfen Sıfırlayın - Dosya CFG'si Yok"
@@ -501,6 +723,21 @@ msgstr "Lütfen seçin..."
 
 msgid "Please select a line to edit or select add to create new line."
 msgstr "Lütfen düzenlemek için bir satır seçin veya yeni satır oluşturmak için ekle seçeneğini seçin."
+
+msgid "Please wait..\nRESTART CAM"
+msgstr ""
+
+msgid "Please wait..\nSTART UP CAM"
+msgstr ""
+
+msgid "Please wait..\nSTOP & RESTART CAM"
+msgstr ""
+
+msgid "Please wait..\nSTOP CAM"
+msgstr ""
+
+msgid "Please wait..."
+msgstr ""
 
 msgid "Port"
 msgstr "Liman"
@@ -517,11 +754,11 @@ msgstr "Protokol"
 msgid "Provider"
 msgstr "sağlayıcı"
 
-msgid "Provider Name:"
-msgstr "Sağlayıcı Adı:"
+msgid "Provider Name: "
+msgstr ""
 
-msgid "Provider:"
-msgstr "Sağlayıcı:"
+msgid "Provider: "
+msgstr ""
 
 msgid "Providers"
 msgstr "Sağlayıcılar"
@@ -529,23 +766,32 @@ msgstr "Sağlayıcılar"
 msgid "Providers:"
 msgstr "Sağlayıcılar:"
 
+msgid "QUICK HELP - SOFTCOM MANAGER\n            SHORTCUT KEYS:\n            0-Keys Update  1-CCcam Info\n            2-OSCam Info   3-NCam Info\n            4-Create Bkp   5-Restore Bkp\n            6-Cleanup      7-Update OSCam Codes\n            8-This Help    9-Restart GUI\n\n            CONFIG PATHS:\n            CCcam: /etc/CCcam.cfg\n            OScam: /etc/tuxbox/config/oscam.server\n            NCam: /etc/tuxbox/config/ncam.server\n            Keys: /usr/keys/SoftCam.Key\n\n            BLUE BUTTON: Opens active cam info\n            GREEN: Start/Restart cam\n            RED: Stop cam\n            YELLOW: Download cams"
+msgstr ""
+
 msgid "Quick restart %s?"
 msgstr "%s hızlı yeniden başlatılsın mı?"
 
-msgid "Read Userdata from %s.conf"
-msgstr "%s.conf'tan Kullanıcı Verilerini Okuyun"
+msgid "RED stops it. The cam you chose is started again when the receiver starts."
+msgstr ""
 
-msgid "Reader"
-msgstr "Okuyucu"
+msgid "Reader statistics"
+msgstr ""
 
-msgid "Reader Statistics"
-msgstr "Okuyucu İstatistikleri"
+msgid "Reading..."
+msgstr ""
 
-msgid "Reader/User"
-msgstr "Okuyucu/Kullanıcı"
+msgid "Receiver"
+msgstr ""
 
 msgid "Recover Peer"
 msgstr "Eşi Kurtar"
+
+msgid "Red: it is the chosen cam, but it is not running. Look at its script and at its configuration."
+msgstr ""
+
+msgid "Reinstall"
+msgstr ""
 
 msgid "Remote box"
 msgstr "Uzak kutu"
@@ -568,11 +814,11 @@ msgstr "Şu şekilde yeniden adlandır:"
 msgid "Renamed %s!"
 msgstr "%s yeniden adlandırıldı!"
 
+msgid "Replace %s with the default file?\nThe servers written in it are lost."
+msgstr ""
+
 msgid "Reset"
 msgstr "Sıfırla"
-
-msgid "Reshare"
-msgstr "Yeniden paylaş"
 
 msgid "Reshare:"
 msgstr "Paylaşmak:"
@@ -583,6 +829,15 @@ msgstr "Kaynaklar"
 msgid "Restart"
 msgstr "Tekrar başlat"
 
+msgid "Restart %s"
+msgstr ""
+
+msgid "Restart %s?"
+msgstr ""
+
+msgid "Restart GUI"
+msgstr ""
+
 msgid "Restart GUI?"
 msgstr "GUI yeniden başlatılsın mı?"
 
@@ -592,8 +847,26 @@ msgstr "Yeniden başlatma hatası: %s"
 msgid "Restart softcam to apply restored configuration?"
 msgstr "Geri yüklenen yapılandırmayı uygulamak için softcam yeniden başlatılsın mı?"
 
+msgid "Restarting %s..."
+msgstr ""
+
+msgid "Restore backup"
+msgstr ""
+
+msgid "Restore backup '%s'?\nThis will overwrite current configurations."
+msgstr ""
+
+msgid "Resume"
+msgstr ""
+
 msgid "Running cams"
 msgstr "Kameraları çalıştırma"
+
+msgid "SYSTEM INFORMATION\n                CPU Arch: %s\n                Platform: %s\n                Python: %s\n                LibSSL: %s\n                Image: %s"
+msgstr ""
+
+msgid "SYSTEM RESOURCES\n                Architecture: %s\n                Python: %s\n                Memory: %s\n                Disk: %s\n                ACTIVE CAM: %s"
+msgstr ""
 
 msgid "Save"
 msgstr "Kaydetmek"
@@ -628,17 +901,17 @@ msgstr "Geri yüklenecek yedeklemeyi seçin:"
 msgid "Send EMM to Tivusat card"
 msgstr "EMM'yi Tivusat kartına gönder"
 
+msgid "Send the Tivusat EMM to your card through OSCam?\n(OSCam with webif must be running)"
+msgstr ""
+
 msgid "Server"
 msgstr "Sunucu"
-
-msgid "Server %s-%s"
-msgstr "Sunucu %s-%s"
 
 msgid "Server Config"
 msgstr "Sunucu Yapılandırması"
 
-msgid "Server Copy in"
-msgstr "Sunucu Kopyalama"
+msgid "Server Copy in "
+msgstr ""
 
 msgid "Server Link"
 msgstr "Sunucu Bağlantısı"
@@ -658,9 +931,6 @@ msgstr "Sunucu URL'si yani 012.345.678.900"
 msgid "Server Username"
 msgstr "Sunucu Kullanıcı Adı"
 
-msgid "Server:"
-msgstr "Sunucu:"
-
 msgid "Servers"
 msgstr "Sunucular"
 
@@ -673,8 +943,11 @@ msgstr "Hizmet"
 msgid "Set as UNIQUE PEER"
 msgstr "BENZERSİZ EŞ olarak ayarla"
 
-msgid "Setup"
-msgstr "Kurmak"
+msgid "Settings"
+msgstr ""
+
+msgid "Setup (manual IP / user)"
+msgstr ""
 
 msgid "Share View"
 msgstr "Görünümü Paylaş"
@@ -682,20 +955,26 @@ msgstr "Görünümü Paylaş"
 msgid "Shares"
 msgstr "Paylaşımlar"
 
-msgid "Show Clients"
-msgstr "Müşterileri Göster"
-
-msgid "Show Ecm info"
-msgstr "ECM bilgilerini göster"
+msgid "Show %s"
+msgstr ""
 
 msgid "Show Log"
 msgstr "Günlüğü Göster"
 
-msgid "Show Readers/Proxies"
-msgstr "Okuyucuları/Proxyleri Göster"
+msgid "Show all"
+msgstr ""
+
+msgid "Show only the lines with this text"
+msgstr ""
+
+msgid "Side of the panel"
+msgstr ""
 
 msgid "Softcam Manager"
 msgstr "Softcam Yöneticisi"
+
+msgid "Softcam Manager by Lululla\nV.%s\nInstall Cam Software\nForum Support www.corvoboys.org\n"
+msgstr ""
 
 msgid "Softcam restarted with new configuration!"
 msgstr "Softcam yeni konfigürasyonla yeniden başlatıldı!"
@@ -703,14 +982,35 @@ msgstr "Softcam yeni konfigürasyonla yeniden başlatıldı!"
 msgid "Start"
 msgstr "Başlangıç"
 
+msgid "Start %s"
+msgstr ""
+
+msgid "Start its script from telnet to read the error, for example:\n/usr/camscript/NAME.sh cam_up"
+msgstr ""
+
+msgid "Starting %s..."
+msgstr ""
+
+msgid "Statistics"
+msgstr ""
+
 msgid "Status"
 msgstr "Durum"
 
 msgid "Stop"
 msgstr "Durmak"
 
+msgid "Stop %s"
+msgstr ""
+
+msgid "Stop %s?"
+msgstr ""
+
 msgid "Stop Finding Fakes"
 msgstr "Sahte Bulmayı Durdurun"
+
+msgid "Stopping %s..."
+msgstr ""
 
 msgid "Switch config"
 msgstr "Yapılandırmayı değiştir"
@@ -718,11 +1018,14 @@ msgstr "Yapılandırmayı değiştir"
 msgid "System"
 msgstr "Sistem"
 
+msgid "System Resources:\n                Memory Used: %s\n                CPU Load: %s\n                Disk: %s\n                Cam Resources: %s\n                Press OK to close"
+msgstr ""
+
 msgid "System cleanup completed!"
 msgstr "Sistem temizliği tamamlandı!"
 
-msgid "System:"
-msgstr "Sistem:"
+msgid "System: "
+msgstr ""
 
 msgid "Temporarily DELETED"
 msgstr "Geçici Olarak SİLİNDİ"
@@ -730,11 +1033,23 @@ msgstr "Geçici Olarak SİLİNDİ"
 msgid "The DES key must have 28 hex digits."
 msgstr "DES anahtarının 28 onaltılık rakamı olması gerekir."
 
+msgid "The image and tvManager can each start a cam. Two OSCam work together only if they have different folders and different ports: httpport, and the ports of the protocols."
+msgstr ""
+
+msgid "The list shows the cams found in /usr/camscript, one script for each cam."
+msgstr ""
+
+msgid "The numbers work also in the main screen"
+msgstr ""
+
+msgid "The same screen for both: readers, clients, log and memory. OK on a reader shows its entitlements, BLUE the whole log, MENU the ECM, the statistics and the settings."
+msgstr ""
+
+msgid "This cam is managed by the image, not by tvManager"
+msgstr ""
+
 msgid "This plugin shows you the status of your CCcam"
 msgstr "Bu eklenti size CCcam'inizin durumunu gösterir"
-
-msgid "Total"
-msgstr "Toplam"
 
 msgid "Total cards:"
 msgstr "Toplam kartlar:"
@@ -748,17 +1063,26 @@ msgstr "Toplam işlenen müşteri emm'leri"
 msgid "Total:"
 msgstr "Toplam:"
 
+msgid "Try again"
+msgstr ""
+
 msgid "Try again later ..."
 msgstr "Daha sonra tekrar deneyin..."
 
-msgid "Type:"
-msgstr "Tip:"
+msgid "Two cams together"
+msgstr ""
+
+msgid "Type: "
+msgstr ""
 
 msgid "UNDELETED"
 msgstr "SİLİNMEMİŞ"
 
 msgid "Unknow Image!"
 msgstr "Bilinmeyen Resim!"
+
+msgid "Unknown package type:\n%s"
+msgstr ""
 
 msgid "Update"
 msgstr "Güncelleme"
@@ -769,8 +1093,11 @@ msgstr "Güncelleme İptal Edildi!"
 msgid "Update OSCam Tivusat codes"
 msgstr "OSCam Tivusat kodlarını güncelleyin"
 
-msgid "Update interval (in seconds)"
-msgstr "Güncelleme aralığı (saniye olarak)"
+msgid "Update Softcam Keys"
+msgstr ""
+
+msgid "Update script not found!\nPath: %s"
+msgstr ""
 
 msgid "Upgrading..."
 msgstr "Yükseltiliyor..."
@@ -781,8 +1108,8 @@ msgstr "eyvallah +"
 msgid "Uphops -"
 msgstr "eyvallah..."
 
-msgid "Uphops:"
-msgstr "eyvallah:"
+msgid "Uphops: "
+msgstr ""
 
 msgid "Uptime"
 msgstr "Çalışma süresi"
@@ -790,17 +1117,17 @@ msgstr "Çalışma süresi"
 msgid "Used:"
 msgstr "Kullanılmış:"
 
+msgid "User"
+msgstr ""
+
 msgid "Username"
 msgstr "Kullanıcı adı"
 
-msgid "Username (httpuser)"
-msgstr "Kullanıcı adı (httpuser)"
+msgid "Using old profile: "
+msgstr ""
 
-msgid "Using old profile:"
-msgstr "Eski profili kullanma:"
-
-msgid "Version:"
-msgstr "Sürüm:"
+msgid "Version: "
+msgstr ""
 
 msgid "Wait please..."
 msgstr "Bekle lütfen..."
@@ -811,19 +1138,22 @@ msgstr "Yazmak"
 msgid "Write-Debug"
 msgstr "Yazma-Hata Ayıklama"
 
+msgid "Yellow: running, but started by the softcam manager of the image. tvManager shows it and does not touch it."
+msgstr ""
+
 msgid "You have the latest version!"
 msgstr "En son sürüme sahipsiniz!"
-
-msgid "\tProvid:"
-msgstr "\tSağlayın:"
 
 msgid "address:"
 msgstr "adres:"
 
-msgid "and"
-msgstr "Ve"
+msgid "blue"
+msgstr ""
 
 msgid "caid:"
+msgstr ""
+
+msgid "camscript exit code %s"
 msgstr ""
 
 msgid "card"
@@ -831,6 +1161,9 @@ msgstr "kart"
 
 msgid "card reader"
 msgstr "kart okuyucu"
+
+msgid "clients"
+msgstr ""
 
 msgid "close share view"
 msgstr "paylaşım görünümünü kapat"
@@ -850,8 +1183,14 @@ msgstr "emm_sender.sh bulunamadı"
 msgid "get the cards' server"
 msgstr "kartların sunucusunu al"
 
+msgid "green"
+msgstr ""
+
 msgid "handled"
 msgstr "işlenmiş"
+
+msgid "hidden"
+msgstr ""
 
 msgid "hops:"
 msgstr "şerbetçiotu:"
@@ -862,17 +1201,65 @@ msgstr "beğeniyi 1 artır"
 msgid "info"
 msgstr "bilgi"
 
+msgid "left"
+msgstr ""
+
+msgid "left / right: change    OK: keyboard"
+msgstr ""
+
+msgid "left / right: page   up / down: topic"
+msgstr ""
+
+msgid "memory"
+msgstr ""
+
+msgid "no card"
+msgstr ""
+
 msgid "no or unknown card inserted"
 msgstr "hayır veya bilinmeyen kart takılı"
 
+msgid "none"
+msgstr ""
+
+msgid "offline"
+msgstr ""
+
+msgid "online"
+msgstr ""
+
 msgid "pid:"
 msgstr "ödeme:"
+
+msgid "please wait"
+msgstr ""
 
 msgid "provid:"
 msgstr "sağlamak:"
 
 msgid "provider:"
 msgstr "sağlayıcı:"
+
+msgid "readers"
+msgstr ""
+
+msgid "red"
+msgstr ""
+
+msgid "reshare %s"
+msgstr ""
+
+msgid "right"
+msgstr ""
+
+msgid "running"
+msgstr ""
+
+msgid "running cams"
+msgstr ""
+
+msgid "running for"
+msgstr ""
 
 msgid "share:"
 msgstr "paylaşmak:"
@@ -910,11 +1297,30 @@ msgstr "uphop 8 ile kartları göster"
 msgid "show cards with uphop 9"
 msgstr "uphop 9 ile kartları göster"
 
+msgid "shown"
+msgstr ""
+
+msgid "stopped"
+msgstr ""
+
 msgid "system:"
 msgstr "sistem:"
+
+msgid "tvManager %s is available (installed: %s).\n\n%s\n\nInstall now?"
+msgstr ""
+
+msgid "tvManager by Lululla. First skin by MMark. Cams of the online list by Levi45."
+msgstr ""
+
+msgid "up / down: topic"
+msgstr ""
 
 msgid "using:"
 msgstr "kullanarak:"
 
 msgid "xLine"
 msgstr ""
+
+msgid "yellow"
+msgstr ""
+

@@ -1,32 +1,86 @@
-msgid ""
-msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-11-20 20:36+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Korean <translation-team-ko@googlegroups.com>\nLanguage: ko\nPlural-Forms: nplurals=1; plural=0;\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
-
 # tvManager translations
-# Copyright (C) 2026 Lululla Team
-#
-msgid "%s ( %s Cards )"
-msgstr "%s ( %s 카드 )"
+msgid ""
+msgstr ""
+"Project-Id-Version: tvManager\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 
-msgid "%s Info - Configuration"
-msgstr "%s 정보 - 구성"
+msgid "\tProvid:"
+msgstr "\t제공:"
 
-msgid "%s Info - Main Menu"
-msgstr "%s 정보 - 기본 메뉴"
+msgid "\n All Caid:"
+msgstr ""
+
+msgid "\nSTOPPED FINDING FAKES \n\nREVERTED BACK TO INITIAL STATUS"
+msgstr ""
+
+msgid " and"
+msgstr ""
+
+msgid "%s\n\n%s\n%s\n\nPrio entry\n%s"
+msgstr ""
+
+msgid "%s did not start: look at its script and its configuration"
+msgstr ""
+
+msgid "%s does not exist"
+msgstr ""
+
+msgid "%s is as new, the old one is in .bak"
+msgstr ""
+
+msgid "%s is running"
+msgstr ""
+
+msgid "%s is still running"
+msgstr ""
+
+msgid "%s is stopped"
+msgstr ""
+
+msgid "%s not available:\n%s"
+msgstr ""
 
 msgid "%s restarted successfully!"
 msgstr "%s이(가) 성공적으로 다시 시작되었습니다!"
 
+msgid "%s: IP address"
+msgstr ""
+
+msgid "%s: address from its own configuration"
+msgstr ""
+
+msgid "%s: password"
+msgstr ""
+
+msgid "%s: port"
+msgstr ""
+
+msgid "%s: refresh (seconds)"
+msgstr ""
+
+msgid "%s: user"
+msgstr ""
+
 msgid "(Active)"
 msgstr "(활동적인)"
-
-msgid "(All readers)"
-msgstr "(모든 독자)"
 
 msgid "(Not running)"
 msgstr "(실행되지 않음)"
 
-msgid "(Show only reader) (%s)"
-msgstr "(리더만 표시) (%s)"
+msgid "0-9, CH+ / CH-: hops    OK: servers"
+msgstr ""
+
+msgid "0: softcam keys\n1: CCcam info\n2: OSCam info\n3: NCam info\n4: create a backup\n5: restore a backup\n6: cleanup\n7: OSCam Tivusat codes\n8: this guide\n9: restart the GUI"
+msgstr ""
+
+msgid "<no capabilities found>"
+msgstr ""
+
+msgid "<no log found>"
+msgstr ""
 
 msgid "About"
 msgstr "에 대한"
@@ -36,6 +90,15 @@ msgstr "활성화"
 
 msgid "Activate Insert line in Config File:"
 msgstr "구성 파일에서 삽입 라인을 활성화합니다."
+
+msgid "Active"
+msgstr ""
+
+msgid "Active (image)"
+msgstr ""
+
+msgid "Active (other)"
+msgstr ""
 
 msgid "Active clients"
 msgstr "활성 클라이언트"
@@ -49,11 +112,26 @@ msgstr "새로운 CCcam 라인 추가"
 msgid "Add new NewCamd line"
 msgstr "새로운 NewCamd 라인 추가"
 
+msgid "Added to %s: restart the cam"
+msgstr ""
+
 msgid "Address"
 msgstr "주소"
 
+msgid "Address, port and password are read from the configuration of the cam. In the settings you can write them by hand, for a cam on another receiver too."
+msgstr ""
+
+msgid "Adds your server to the file of the cam"
+msgstr ""
+
+msgid "After a restore, restart the cam to use the files."
+msgstr ""
+
 msgid "All"
 msgstr "모두"
+
+msgid "An error about libssl or libcrypto means that the cam wants another version of OpenSSL than the one of the image."
+msgstr ""
 
 msgid "An error occurred in the green function."
 msgstr "녹색 기능에 오류가 발생했습니다."
@@ -61,14 +139,14 @@ msgstr "녹색 기능에 오류가 발생했습니다."
 msgid "An unexpected error occurred: %s"
 msgstr "예상치 못한 오류가 발생했습니다: %s"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask all caid"
 msgstr "모든 케이드에게 물어보세요"
 
 msgid "Ask for the selection caid"
 msgstr "선택 케이드를 요청하세요"
-
-msgid "Automatically update Client/Server View?"
-msgstr "클라이언트/서버 보기를 자동으로 업데이트하시겠습니까?"
 
 msgid "Available shares:"
 msgstr "사용 가능한 주식:"
@@ -76,11 +154,17 @@ msgstr "사용 가능한 주식:"
 msgid "Back"
 msgstr "뒤쪽에"
 
+msgid "Backup"
+msgstr ""
+
 msgid "Backup failed!"
 msgstr "백업에 실패했습니다!"
 
 msgid "Backup restoration failed!"
 msgstr "백업 복원에 실패했습니다!"
+
+msgid "Backup restored successfully!\nRestored files:\n- %s"
+msgstr ""
 
 msgid "CCPrioMaker Settings"
 msgstr "CCPrioMaker 설정"
@@ -105,6 +189,9 @@ msgstr "CC캠 정보"
 
 msgid "CCcam Info %s"
 msgstr "CC캠 정보 %s"
+
+msgid "CCcam Info %s\nby AliAbdul %s\n\nrecoded from Lululla\n\nThis screen shows you the status of CCcam."
+msgstr ""
 
 msgid "CCcam Info Config"
 msgstr "CCcam 정보 구성"
@@ -136,20 +223,17 @@ msgstr "CCcam 공유 정보"
 msgid "CCcam Shares Info"
 msgstr "CCcam 공유 정보"
 
+msgid "CCcam lines"
+msgstr ""
+
 msgid "CCcam.cfg Basic Line Editor"
 msgstr "CCcam.cfg 기본 라인 편집기"
 
-msgid "CaID:"
+msgid "CaID: "
 msgstr ""
-
-msgid "Caid"
-msgstr "케이드"
 
 msgid "Caid:"
 msgstr "케이드:"
-
-msgid "Caid:Srvid"
-msgstr "케이드: Srvid"
 
 msgid "Cam Download"
 msgstr "캠 다운로드"
@@ -157,11 +241,11 @@ msgstr "캠 다운로드"
 msgid "Cancel"
 msgstr "취소"
 
-msgid "Card info (CCcam-Reader)"
-msgstr "카드정보(CCcam-Reader)"
+msgid "Capabilities"
+msgstr ""
 
-msgid "Cards:"
-msgstr "카드:"
+msgid "Cards: "
+msgstr ""
 
 msgid "Cards: 0"
 msgstr "카드: 0"
@@ -172,29 +256,23 @@ msgstr "카드 시리얼"
 msgid "Channel"
 msgstr "채널"
 
-msgid "Channel Name"
-msgstr "채널 이름"
-
 msgid "Check Emm Send"
 msgstr "Emm 보내기 확인"
 
-msgid "Choose CCcam-Reader"
-msgstr "CCcam-Reader를 선택하세요"
-
-msgid "Choose reader"
-msgstr "독자 선택"
+msgid "Chosen cam"
+msgstr ""
 
 msgid "Cleanup error: %s"
 msgstr "정리 오류: %s"
 
-msgid "Client %s-%s"
-msgstr "클라이언트 %s-%s"
+msgid "Cleanup system"
+msgstr ""
 
 msgid "Clients"
 msgstr "클라이언트"
 
-msgid "Close"
-msgstr "닫다"
+msgid "Colours of the list"
+msgstr ""
 
 msgid "Configfile %s saved."
 msgstr "구성 파일 %s이(가) 저장되었습니다."
@@ -202,8 +280,11 @@ msgstr "구성 파일 %s이(가) 저장되었습니다."
 msgid "Connected clients"
 msgstr "연결된 클라이언트"
 
-msgid "Connected:"
-msgstr "연결됨:"
+msgid "Connected: "
+msgstr ""
+
+msgid "Connecting..."
+msgstr ""
 
 msgid "Content"
 msgstr "콘텐츠"
@@ -219,6 +300,9 @@ msgstr "구성 파일 %s을(를) 저장할 수 없습니다! 오류: %s"
 
 msgid "Could not save the config file! Error: %s"
 msgstr "구성 파일을 저장할 수 없습니다! 오류: %s"
+
+msgid "Create backup"
+msgstr ""
 
 msgid "Current time"
 msgstr "현재 시간"
@@ -241,6 +325,15 @@ msgstr "삭제하지 못했습니다."
 msgid "Deleted %s!"
 msgstr "%s을(를) 삭제했습니다!"
 
+msgid "Disable"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Distance from the edge"
+msgstr ""
+
 msgid "Do you install this plugin ?"
 msgstr "이 플러그인을 설치하시나요?"
 
@@ -250,26 +343,26 @@ msgstr "제거하시겠습니까?"
 msgid "Do you want to restart Gui Interface?"
 msgstr "Gui 인터페이스를 다시 시작하시겠습니까?"
 
+msgid "Done"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid "ECM / load balancing"
+msgstr ""
+
 msgid "ECM file empty"
 msgstr "ECM 파일이 비어 있음"
+
+msgid "ECM info"
+msgstr ""
 
 msgid "ECM read error"
 msgstr "ECM 읽기 오류"
 
-msgid "Ecm Info"
-msgstr "ECM 정보"
-
-msgid "Ecm Statistics"
-msgstr "ECM 통계"
-
-msgid "Ecm Time"
-msgstr "ECM 시간"
-
-msgid "Ecm avg"
-msgstr "평균 ECM"
-
-msgid "Ecm last"
-msgstr "마지막 ECM"
+msgid "ECM time"
+msgstr ""
 
 msgid "Edit"
 msgstr "편집하다"
@@ -280,23 +373,20 @@ msgstr "하나의 케이드 편집하기"
 msgid "Emm Info"
 msgstr "음 정보"
 
+msgid "Enable"
+msgstr ""
+
 msgid "Entitlements"
 msgstr "권리"
+
+msgid "Entitlements for '%s'"
+msgstr ""
 
 msgid "Error"
 msgstr "오류"
 
 msgid "Error getting resource information"
 msgstr "리소스 정보를 가져오는 중에 오류가 발생했습니다."
-
-msgid "Error loading system info:"
-msgstr "시스템 정보를 로드하는 중 오류 발생:"
-
-msgid "Error loading system information:"
-msgstr "시스템 정보를 로드하는 중 오류 발생:"
-
-msgid "Error opening cam info: %s"
-msgstr "캠 정보를 여는 중 오류 발생: %s"
 
 msgid "Error processing HTML!"
 msgstr "HTML 처리 중 오류가 발생했습니다!"
@@ -313,6 +403,9 @@ msgstr "%s을(를) 중지하는 동안 오류가 발생했습니다!"
 msgid "Error while editing configuration: %s"
 msgstr "구성을 편집하는 중 오류가 발생했습니다: %s"
 
+msgid "Error: read the text"
+msgstr ""
+
 msgid "Exit"
 msgstr "출구"
 
@@ -322,8 +415,20 @@ msgstr "확장 주식"
 msgid "Failed to revert file: %s"
 msgstr "파일을 되돌리지 못했습니다: %s"
 
+msgid "File of"
+msgstr ""
+
+msgid "Fill in all the fields, without spaces"
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
 msgid "Find Fakes"
 msgstr "가짜 찾기"
+
+msgid "First steps"
+msgstr ""
 
 msgid "Force Update"
 msgstr "강제 업데이트"
@@ -334,8 +439,14 @@ msgstr "여유 메모리"
 msgid "Free memory:"
 msgstr "여유 메모리:"
 
+msgid "Free space"
+msgstr ""
+
 msgid "Free:"
 msgstr "무료:"
+
+msgid "GREEN: start %s"
+msgstr ""
 
 msgid "General"
 msgstr "일반적인"
@@ -346,32 +457,62 @@ msgstr "링크 받기"
 msgid "Getting the list, please wait ..."
 msgstr "목록을 가져오는 중입니다. 잠시 기다려 주세요."
 
+msgid "GitHub cannot be reached"
+msgstr ""
+
+msgid "Green: started by tvManager and running."
+msgstr ""
+
+msgid "Grey: installed, not running."
+msgstr ""
+
+msgid "Guide"
+msgstr ""
+
 msgid "Help"
 msgstr "돕다"
 
-msgid "Hops"
-msgstr "홉"
+msgid "Hide"
+msgstr ""
 
 msgid "Hops:"
 msgstr "홉:"
 
-msgid "Hostname:"
-msgstr "호스트 이름:"
-
-msgid "IP Address"
-msgstr "IP 주소"
-
-msgid "IP address"
-msgstr "IP 주소"
+msgid "Hostname: "
+msgstr ""
 
 msgid "IP address / host"
 msgstr "IP 주소/호스트"
 
-msgid "Idle Time:"
-msgstr "유휴 시간:"
+msgid "Idle Time: "
+msgstr ""
 
 msgid "If Active: Download/Reset Server Config"
 msgstr "활성인 경우: 서버 구성 다운로드/재설정"
+
+msgid "If a cam does not start"
+msgstr ""
+
+msgid "If it does not connect: check that [webif] has httpport, and 127.0.0.1 in httpallowed."
+msgstr ""
+
+msgid "If there is no cam, press YELLOW to download one."
+msgstr ""
+
+msgid "If you need only one, switch off the one of the image in its softcam manager."
+msgstr ""
+
+msgid "Image"
+msgstr ""
+
+msgid "Information"
+msgstr ""
+
+msgid "Information and updates"
+msgstr ""
+
+msgid "Install %s?"
+msgstr ""
 
 msgid "Install Cam first!!!"
 msgstr "먼저 캠을 설치하세요!!!"
@@ -379,17 +520,32 @@ msgstr "먼저 캠을 설치하세요!!!"
 msgid "Install developer update (%s)?"
 msgstr "개발자 업데이트(%s)를 설치하시겠습니까?"
 
+msgid "Install the version of GitHub (%s) again?"
+msgstr ""
+
+msgid "Installing %s\nPlease Wait..."
+msgstr ""
+
+msgid "Installing Softcam Keys\nPlease Wait..."
+msgstr ""
+
 msgid "Invalid HTML content!"
 msgstr "HTML 콘텐츠가 잘못되었습니다!"
 
 msgid "Invalid URL!"
 msgstr "잘못된 URL입니다!"
 
-msgid "Last Req."
-msgstr "마지막 요청"
+msgid "Invalid download URL:\n%s"
+msgstr ""
 
-msgid "Last used share:"
-msgstr "마지막으로 사용한 공유:"
+msgid "It saves the configuration of CCcam, OSCam and NCam, SoftCam.Key and the chosen cam in /etc/tvManager/backup. The last 10 are kept."
+msgstr ""
+
+msgid "Keys"
+msgstr ""
+
+msgid "Last used share: "
+msgstr ""
 
 msgid "Load"
 msgstr "짐"
@@ -397,14 +553,29 @@ msgstr "짐"
 msgid "Local box"
 msgstr "지역박스"
 
+msgid "Local list"
+msgstr ""
+
 msgid "Location"
 msgstr "위치"
 
 msgid "Log"
 msgstr "통나무"
 
-msgid "Log %s-%s"
-msgstr "로그 %s-%s"
+msgid "Log of %s"
+msgstr ""
+
+msgid "Login / idle"
+msgstr ""
+
+msgid "Look at the version: the cam must be built for the processor of this receiver. INFO shows the architecture."
+msgstr ""
+
+msgid "Look for updates when it opens"
+msgstr ""
+
+msgid "Looking for updates..."
+msgstr ""
 
 msgid "MENU EMM / SERVER CLINE"
 msgstr "메뉴 EMM / 서버 클라인"
@@ -415,26 +586,35 @@ msgstr "맥스다운 +"
 msgid "Maxdown -"
 msgstr "맥스다운 -"
 
-msgid "Maxdown:"
-msgstr "맥스다운:"
+msgid "Maxdown: "
+msgstr ""
 
 msgid "Menu config"
 msgstr "메뉴 구성"
 
+msgid "My server and EMM"
+msgstr ""
+
 msgid "Name"
 msgstr "이름"
-
-msgid "Ncam not running - start Cam to obtain information."
-msgstr "Ncam이 실행되지 않음 - 정보를 얻으려면 Cam을 시작하십시오."
 
 msgid "New"
 msgstr "새로운"
 
-msgid "New profile:"
-msgstr "새 프로필:"
+msgid "New profile: "
+msgstr ""
+
+msgid "New version %s available"
+msgstr ""
 
 msgid "New version %s available - press INFO to update"
 msgstr "새 버전 %s 사용 가능 - 업데이트하려면 정보를 누르세요."
+
+msgid "New version %s is available\n\nChangelog: %s\n\nPress yellow button to update."
+msgstr ""
+
+msgid "New version %s is available.\n\nChangelog: %s \n\nInstall now?"
+msgstr ""
 
 msgid "NewCamd"
 msgstr "뉴캠드"
@@ -445,8 +625,8 @@ msgstr "ECM 없음(채널 지우기 또는 디코딩되지 않는 캠)"
 msgid "No ECM data"
 msgstr "ECM 데이터 없음"
 
-msgid "No ECM info is currently available. This is only available while decrypting."
-msgstr "현재 사용 가능한 ECM 정보가 없습니다. 복호화하는 동안에만 사용할 수 있습니다."
+msgid "No ECM info is currently available."
+msgstr ""
 
 msgid "No active cam to restart!"
 msgstr "다시 시작할 활성 캠이 없습니다!"
@@ -454,14 +634,29 @@ msgstr "다시 시작할 활성 캠이 없습니다!"
 msgid "No backups available!"
 msgstr "사용할 수 있는 백업이 없습니다!"
 
+msgid "No cam installed: press YELLOW to download one"
+msgstr ""
+
 msgid "No card inserted!"
 msgstr "카드가 삽입되지 않았습니다!"
 
 msgid "No default file for %s"
 msgstr "%s에 대한 기본 파일이 없습니다."
 
+msgid "No ecm.info file found. The softcam only creates it while an encrypted channel is decoded."
+msgstr ""
+
+msgid "No entitlements for '%s'"
+msgstr ""
+
 msgid "No softcams available!"
 msgstr "소프트캠을 사용할 수 없습니다!"
+
+msgid "No statistics yet"
+msgstr ""
+
+msgid "No tvManager camscript for the current cam."
+msgstr ""
 
 msgid "No valid backups found!"
 msgstr "유효한 백업을 찾을 수 없습니다!"
@@ -469,29 +664,56 @@ msgstr "유효한 백업을 찾을 수 없습니다!"
 msgid "NodeID"
 msgstr "노드ID"
 
-msgid "NodeID:"
-msgstr "노드ID:"
+msgid "NodeID: "
+msgstr ""
+
+msgid "Not running"
+msgstr ""
 
 msgid "Nothing to show"
 msgstr "표시할 내용 없음"
 
+msgid "Number Key Shortcuts:\n            0 - Update Softcam Keys\n            1 - CCcam Info\n            2 - OSCam Info\n            3 - NCam Info\n            4 - Create Backup\n            5 - Restore Backup\n            6 - Cleanup System\n            7 - Update OSCam Codes\n            8 - This Help\n            Press OK to close"
+msgstr ""
+
 msgid "OK"
 msgstr "좋아요"
 
-msgid "Oscam not running - start Cam to obtain information."
-msgstr "Oscam이 실행되지 않음 - 정보를 얻으려면 Cam을 시작하십시오."
+msgid "OK or GREEN starts the cam under the cursor. If another cam of tvManager is running it is stopped first. If the cam is already running it is restarted."
+msgstr ""
+
+msgid "OK: Entitlements   MENU: more"
+msgstr ""
+
+msgid "OK: cards of the server"
+msgstr ""
+
+msgid "OK: details"
+msgstr ""
+
+msgid "OK: details    MENU: ECM, statistics, settings"
+msgstr ""
+
+msgid "OK: download and install"
+msgstr ""
+
+msgid "OK: start    MENU: backup, keys, settings    INFO"
+msgstr ""
+
+msgid "OK: start or restart\nRED: stop\nGREEN: start or restart\nYELLOW: download\nBLUE: information about the running cam\nMENU: all the commands\nINFO: this receiver and updates"
+msgstr ""
+
+msgid "OSCam and NCam information"
+msgstr ""
 
 msgid "Password"
 msgstr "비밀번호"
 
-msgid "Password (httpwd)"
-msgstr "비밀번호(httpwd)"
+msgid "Pause"
+msgstr ""
 
 msgid "Peak load (max queued requests per workerthread)"
 msgstr "최대 로드(작업자 스레드당 대기 중인 최대 요청)"
-
-msgid "Pid"
-msgstr "피드"
 
 msgid "Please Reset - No File CFG"
 msgstr "재설정하세요 - 파일 CFG가 없습니다."
@@ -501,6 +723,21 @@ msgstr "선택하세요 ..."
 
 msgid "Please select a line to edit or select add to create new line."
 msgstr "편집할 라인을 선택하거나 추가를 선택하여 새 라인을 만드세요."
+
+msgid "Please wait..\nRESTART CAM"
+msgstr ""
+
+msgid "Please wait..\nSTART UP CAM"
+msgstr ""
+
+msgid "Please wait..\nSTOP & RESTART CAM"
+msgstr ""
+
+msgid "Please wait..\nSTOP CAM"
+msgstr ""
+
+msgid "Please wait..."
+msgstr ""
 
 msgid "Port"
 msgstr "포트"
@@ -517,11 +754,11 @@ msgstr "규약"
 msgid "Provider"
 msgstr "공급자"
 
-msgid "Provider Name:"
-msgstr "제공자 이름:"
+msgid "Provider Name: "
+msgstr ""
 
-msgid "Provider:"
-msgstr "공급자:"
+msgid "Provider: "
+msgstr ""
 
 msgid "Providers"
 msgstr "공급자"
@@ -529,23 +766,32 @@ msgstr "공급자"
 msgid "Providers:"
 msgstr "제공자:"
 
+msgid "QUICK HELP - SOFTCOM MANAGER\n            SHORTCUT KEYS:\n            0-Keys Update  1-CCcam Info\n            2-OSCam Info   3-NCam Info\n            4-Create Bkp   5-Restore Bkp\n            6-Cleanup      7-Update OSCam Codes\n            8-This Help    9-Restart GUI\n\n            CONFIG PATHS:\n            CCcam: /etc/CCcam.cfg\n            OScam: /etc/tuxbox/config/oscam.server\n            NCam: /etc/tuxbox/config/ncam.server\n            Keys: /usr/keys/SoftCam.Key\n\n            BLUE BUTTON: Opens active cam info\n            GREEN: Start/Restart cam\n            RED: Stop cam\n            YELLOW: Download cams"
+msgstr ""
+
 msgid "Quick restart %s?"
 msgstr "빠른 재시작 %s?"
 
-msgid "Read Userdata from %s.conf"
-msgstr "%s.conf에서 사용자 데이터 읽기"
+msgid "RED stops it. The cam you chose is started again when the receiver starts."
+msgstr ""
 
-msgid "Reader"
-msgstr "리더"
+msgid "Reader statistics"
+msgstr ""
 
-msgid "Reader Statistics"
-msgstr "독자 통계"
+msgid "Reading..."
+msgstr ""
 
-msgid "Reader/User"
-msgstr "독자/사용자"
+msgid "Receiver"
+msgstr ""
 
 msgid "Recover Peer"
 msgstr "피어 복구"
+
+msgid "Red: it is the chosen cam, but it is not running. Look at its script and at its configuration."
+msgstr ""
+
+msgid "Reinstall"
+msgstr ""
 
 msgid "Remote box"
 msgstr "리모트박스"
@@ -568,11 +814,11 @@ msgstr "이름 바꾸기:"
 msgid "Renamed %s!"
 msgstr "이름이 %s로 변경되었습니다!"
 
+msgid "Replace %s with the default file?\nThe servers written in it are lost."
+msgstr ""
+
 msgid "Reset"
 msgstr "다시 놓기"
-
-msgid "Reshare"
-msgstr "다시 공유"
 
 msgid "Reshare:"
 msgstr "공유하다:"
@@ -583,6 +829,15 @@ msgstr "자원"
 msgid "Restart"
 msgstr "다시 시작"
 
+msgid "Restart %s"
+msgstr ""
+
+msgid "Restart %s?"
+msgstr ""
+
+msgid "Restart GUI"
+msgstr ""
+
 msgid "Restart GUI?"
 msgstr "GUI를 다시 시작하시겠습니까?"
 
@@ -592,8 +847,26 @@ msgstr "다시 시작 오류: %s"
 msgid "Restart softcam to apply restored configuration?"
 msgstr "복원된 구성을 적용하려면 소프트캠을 다시 시작하시겠습니까?"
 
+msgid "Restarting %s..."
+msgstr ""
+
+msgid "Restore backup"
+msgstr ""
+
+msgid "Restore backup '%s'?\nThis will overwrite current configurations."
+msgstr ""
+
+msgid "Resume"
+msgstr ""
+
 msgid "Running cams"
 msgstr "러닝캠"
+
+msgid "SYSTEM INFORMATION\n                CPU Arch: %s\n                Platform: %s\n                Python: %s\n                LibSSL: %s\n                Image: %s"
+msgstr ""
+
+msgid "SYSTEM RESOURCES\n                Architecture: %s\n                Python: %s\n                Memory: %s\n                Disk: %s\n                ACTIVE CAM: %s"
+msgstr ""
 
 msgid "Save"
 msgstr "구하다"
@@ -628,17 +901,17 @@ msgstr "복원할 백업 선택:"
 msgid "Send EMM to Tivusat card"
 msgstr "Tivusat 카드로 EMM 보내기"
 
+msgid "Send the Tivusat EMM to your card through OSCam?\n(OSCam with webif must be running)"
+msgstr ""
+
 msgid "Server"
 msgstr "섬기는 사람"
-
-msgid "Server %s-%s"
-msgstr "서버 %s-%s"
 
 msgid "Server Config"
 msgstr "서버 구성"
 
-msgid "Server Copy in"
-msgstr "서버 복사"
+msgid "Server Copy in "
+msgstr ""
 
 msgid "Server Link"
 msgstr "서버링크"
@@ -658,9 +931,6 @@ msgstr "서버 URL(예: 012.345.678.900)"
 msgid "Server Username"
 msgstr "서버 사용자 이름"
 
-msgid "Server:"
-msgstr "섬기는 사람:"
-
 msgid "Servers"
 msgstr "서버"
 
@@ -673,8 +943,11 @@ msgstr "서비스"
 msgid "Set as UNIQUE PEER"
 msgstr "고유 피어로 설정"
 
-msgid "Setup"
-msgstr "설정"
+msgid "Settings"
+msgstr ""
+
+msgid "Setup (manual IP / user)"
+msgstr ""
 
 msgid "Share View"
 msgstr "공유 보기"
@@ -682,20 +955,26 @@ msgstr "공유 보기"
 msgid "Shares"
 msgstr "주식"
 
-msgid "Show Clients"
-msgstr "클라이언트 표시"
-
-msgid "Show Ecm info"
-msgstr "ECM 정보 표시"
+msgid "Show %s"
+msgstr ""
 
 msgid "Show Log"
 msgstr "로그 표시"
 
-msgid "Show Readers/Proxies"
-msgstr "리더/프록시 표시"
+msgid "Show all"
+msgstr ""
+
+msgid "Show only the lines with this text"
+msgstr ""
+
+msgid "Side of the panel"
+msgstr ""
 
 msgid "Softcam Manager"
 msgstr "소프트캠 관리자"
+
+msgid "Softcam Manager by Lululla\nV.%s\nInstall Cam Software\nForum Support www.corvoboys.org\n"
+msgstr ""
 
 msgid "Softcam restarted with new configuration!"
 msgstr "Softcam이 새로운 구성으로 다시 시작되었습니다!"
@@ -703,14 +982,35 @@ msgstr "Softcam이 새로운 구성으로 다시 시작되었습니다!"
 msgid "Start"
 msgstr "시작"
 
+msgid "Start %s"
+msgstr ""
+
+msgid "Start its script from telnet to read the error, for example:\n/usr/camscript/NAME.sh cam_up"
+msgstr ""
+
+msgid "Starting %s..."
+msgstr ""
+
+msgid "Statistics"
+msgstr ""
+
 msgid "Status"
 msgstr "상태"
 
 msgid "Stop"
 msgstr "멈추다"
 
+msgid "Stop %s"
+msgstr ""
+
+msgid "Stop %s?"
+msgstr ""
+
 msgid "Stop Finding Fakes"
 msgstr "가짜 찾기 중지"
+
+msgid "Stopping %s..."
+msgstr ""
 
 msgid "Switch config"
 msgstr "스위치 구성"
@@ -718,11 +1018,14 @@ msgstr "스위치 구성"
 msgid "System"
 msgstr "체계"
 
+msgid "System Resources:\n                Memory Used: %s\n                CPU Load: %s\n                Disk: %s\n                Cam Resources: %s\n                Press OK to close"
+msgstr ""
+
 msgid "System cleanup completed!"
 msgstr "시스템 정리가 완료되었습니다!"
 
-msgid "System:"
-msgstr "체계:"
+msgid "System: "
+msgstr ""
 
 msgid "Temporarily DELETED"
 msgstr "일시적으로 삭제됨"
@@ -730,11 +1033,23 @@ msgstr "일시적으로 삭제됨"
 msgid "The DES key must have 28 hex digits."
 msgstr "DES 키는 28자리 16진수여야 합니다."
 
+msgid "The image and tvManager can each start a cam. Two OSCam work together only if they have different folders and different ports: httpport, and the ports of the protocols."
+msgstr ""
+
+msgid "The list shows the cams found in /usr/camscript, one script for each cam."
+msgstr ""
+
+msgid "The numbers work also in the main screen"
+msgstr ""
+
+msgid "The same screen for both: readers, clients, log and memory. OK on a reader shows its entitlements, BLUE the whole log, MENU the ECM, the statistics and the settings."
+msgstr ""
+
+msgid "This cam is managed by the image, not by tvManager"
+msgstr ""
+
 msgid "This plugin shows you the status of your CCcam"
 msgstr "이 플러그인은 CCcam의 상태를 보여줍니다."
-
-msgid "Total"
-msgstr "총"
 
 msgid "Total cards:"
 msgstr "총 카드 수:"
@@ -748,17 +1063,26 @@ msgstr "처리된 총 클라이언트 EMM 수"
 msgid "Total:"
 msgstr "총:"
 
+msgid "Try again"
+msgstr ""
+
 msgid "Try again later ..."
 msgstr "나중에 다시 시도해 보세요..."
 
-msgid "Type:"
-msgstr "유형:"
+msgid "Two cams together"
+msgstr ""
+
+msgid "Type: "
+msgstr ""
 
 msgid "UNDELETED"
 msgstr "삭제 취소됨"
 
 msgid "Unknow Image!"
 msgstr "알 수 없는 이미지!"
+
+msgid "Unknown package type:\n%s"
+msgstr ""
 
 msgid "Update"
 msgstr "업데이트"
@@ -769,8 +1093,11 @@ msgstr "업데이트가 중단되었습니다!"
 msgid "Update OSCam Tivusat codes"
 msgstr "OSCam Tivusat 코드 업데이트"
 
-msgid "Update interval (in seconds)"
-msgstr "업데이트 간격(초)"
+msgid "Update Softcam Keys"
+msgstr ""
+
+msgid "Update script not found!\nPath: %s"
+msgstr ""
 
 msgid "Upgrading..."
 msgstr "업그레이드 중..."
@@ -781,8 +1108,8 @@ msgstr "업홉스 +"
 msgid "Uphops -"
 msgstr "업홉 -"
 
-msgid "Uphops:"
-msgstr "업홉:"
+msgid "Uphops: "
+msgstr ""
 
 msgid "Uptime"
 msgstr "가동 시간"
@@ -790,17 +1117,17 @@ msgstr "가동 시간"
 msgid "Used:"
 msgstr "사용된:"
 
+msgid "User"
+msgstr ""
+
 msgid "Username"
 msgstr "사용자 이름"
 
-msgid "Username (httpuser)"
-msgstr "사용자 이름(httpuser)"
+msgid "Using old profile: "
+msgstr ""
 
-msgid "Using old profile:"
-msgstr "이전 프로필 사용:"
-
-msgid "Version:"
-msgstr "버전:"
+msgid "Version: "
+msgstr ""
 
 msgid "Wait please..."
 msgstr "기다려주세요..."
@@ -811,26 +1138,32 @@ msgstr "쓰다"
 msgid "Write-Debug"
 msgstr "쓰기 디버그"
 
+msgid "Yellow: running, but started by the softcam manager of the image. tvManager shows it and does not touch it."
+msgstr ""
+
 msgid "You have the latest version!"
 msgstr "최신 버전이 있습니다!"
-
-msgid "\tProvid:"
-msgstr "\t제공:"
 
 msgid "address:"
 msgstr "주소:"
 
-msgid "and"
-msgstr "그리고"
+msgid "blue"
+msgstr ""
 
 msgid "caid:"
 msgstr "케이드:"
+
+msgid "camscript exit code %s"
+msgstr ""
 
 msgid "card"
 msgstr "카드"
 
 msgid "card reader"
 msgstr "카드 리더"
+
+msgid "clients"
+msgstr ""
 
 msgid "close share view"
 msgstr "공유 보기 닫기"
@@ -850,8 +1183,14 @@ msgstr "emm_sender.sh를 찾을 수 없습니다"
 msgid "get the cards' server"
 msgstr "카드 서버를 확보하세요"
 
+msgid "green"
+msgstr ""
+
 msgid "handled"
 msgstr "처리"
+
+msgid "hidden"
+msgstr ""
 
 msgid "hops:"
 msgstr "홉:"
@@ -862,10 +1201,37 @@ msgstr "업홉을 1 증가시킵니다."
 msgid "info"
 msgstr "정보"
 
+msgid "left"
+msgstr ""
+
+msgid "left / right: change    OK: keyboard"
+msgstr ""
+
+msgid "left / right: page   up / down: topic"
+msgstr ""
+
+msgid "memory"
+msgstr ""
+
+msgid "no card"
+msgstr ""
+
 msgid "no or unknown card inserted"
 msgstr "삽입된 카드가 없거나 알 수 없는 카드"
 
+msgid "none"
+msgstr ""
+
+msgid "offline"
+msgstr ""
+
+msgid "online"
+msgstr ""
+
 msgid "pid:"
+msgstr ""
+
+msgid "please wait"
 msgstr ""
 
 msgid "provid:"
@@ -873,6 +1239,27 @@ msgstr "제공:"
 
 msgid "provider:"
 msgstr "공급자:"
+
+msgid "readers"
+msgstr ""
+
+msgid "red"
+msgstr ""
+
+msgid "reshare %s"
+msgstr ""
+
+msgid "right"
+msgstr ""
+
+msgid "running"
+msgstr ""
+
+msgid "running cams"
+msgstr ""
+
+msgid "running for"
+msgstr ""
 
 msgid "share:"
 msgstr "공유하다:"
@@ -910,11 +1297,30 @@ msgstr "uphop 8로 카드 표시"
 msgid "show cards with uphop 9"
 msgstr "uphop 9로 카드 표시"
 
+msgid "shown"
+msgstr ""
+
+msgid "stopped"
+msgstr ""
+
 msgid "system:"
 msgstr "체계:"
+
+msgid "tvManager %s is available (installed: %s).\n\n%s\n\nInstall now?"
+msgstr ""
+
+msgid "tvManager by Lululla. First skin by MMark. Cams of the online list by Levi45."
+msgstr ""
+
+msgid "up / down: topic"
+msgstr ""
 
 msgid "using:"
 msgstr "사용:"
 
 msgid "xLine"
 msgstr "엑스라인"
+
+msgid "yellow"
+msgstr ""
+

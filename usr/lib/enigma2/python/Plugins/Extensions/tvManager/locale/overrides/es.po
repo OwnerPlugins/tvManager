@@ -15,3 +15,15 @@ msgstr "Reiniciar"
 
 msgid "Save"
 msgstr "Guardar"
+
+msgid "Enable"
+msgstr "Activar"
+
+msgid "Disable"
+msgstr "Desactivar"
+
+msgid "Disabled"
+msgstr "Desactivada"
+
+msgid "No ecm.info file found. The softcam only creates it while an encrypted channel is decoded."
+msgstr "No se ha encontrado ningún archivo ecm.info. La softcam solo lo crea mientras descodifica un canal codificado."

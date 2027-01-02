@@ -1,32 +1,86 @@
-msgid ""
-msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-11-20 20:20+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Bengali\nLanguage: bn\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
-
 # tvManager translations
-# Copyright (C) 2026 Lululla Team
-#
-msgid "%s ( %s Cards )"
-msgstr "%s ( %s কার্ড )"
+msgid ""
+msgstr ""
+"Project-Id-Version: tvManager\n"
+"Language: bn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 
-msgid "%s Info - Configuration"
-msgstr "%s তথ্য - কনফিগারেশন"
+msgid "\tProvid:"
+msgstr "\tপ্রদান করুন:"
 
-msgid "%s Info - Main Menu"
-msgstr "%s তথ্য - প্রধান মেনু"
+msgid "\n All Caid:"
+msgstr ""
+
+msgid "\nSTOPPED FINDING FAKES \n\nREVERTED BACK TO INITIAL STATUS"
+msgstr ""
+
+msgid " and"
+msgstr ""
+
+msgid "%s\n\n%s\n%s\n\nPrio entry\n%s"
+msgstr ""
+
+msgid "%s did not start: look at its script and its configuration"
+msgstr ""
+
+msgid "%s does not exist"
+msgstr ""
+
+msgid "%s is as new, the old one is in .bak"
+msgstr ""
+
+msgid "%s is running"
+msgstr ""
+
+msgid "%s is still running"
+msgstr ""
+
+msgid "%s is stopped"
+msgstr ""
+
+msgid "%s not available:\n%s"
+msgstr ""
 
 msgid "%s restarted successfully!"
 msgstr "%s সফলভাবে পুনরায় চালু হয়েছে!"
 
+msgid "%s: IP address"
+msgstr ""
+
+msgid "%s: address from its own configuration"
+msgstr ""
+
+msgid "%s: password"
+msgstr ""
+
+msgid "%s: port"
+msgstr ""
+
+msgid "%s: refresh (seconds)"
+msgstr ""
+
+msgid "%s: user"
+msgstr ""
+
 msgid "(Active)"
 msgstr "(সক্রিয়)"
-
-msgid "(All readers)"
-msgstr "(সমস্ত পাঠক)"
 
 msgid "(Not running)"
 msgstr "(চলছে না)"
 
-msgid "(Show only reader) (%s)"
-msgstr "(শুধু পাঠক দেখান) (%s)"
+msgid "0-9, CH+ / CH-: hops    OK: servers"
+msgstr ""
+
+msgid "0: softcam keys\n1: CCcam info\n2: OSCam info\n3: NCam info\n4: create a backup\n5: restore a backup\n6: cleanup\n7: OSCam Tivusat codes\n8: this guide\n9: restart the GUI"
+msgstr ""
+
+msgid "<no capabilities found>"
+msgstr ""
+
+msgid "<no log found>"
+msgstr ""
 
 msgid "About"
 msgstr "সম্পর্কে"
@@ -36,6 +90,15 @@ msgstr "সক্রিয় করুন"
 
 msgid "Activate Insert line in Config File:"
 msgstr "কনফিগ ফাইলে সন্নিবেশ লাইন সক্রিয় করুন:"
+
+msgid "Active"
+msgstr ""
+
+msgid "Active (image)"
+msgstr ""
+
+msgid "Active (other)"
+msgstr ""
 
 msgid "Active clients"
 msgstr "সক্রিয় ক্লায়েন্ট"
@@ -49,11 +112,26 @@ msgstr "নতুন CCcam লাইন যোগ করুন"
 msgid "Add new NewCamd line"
 msgstr "নতুন NewCamd লাইন যোগ করুন"
 
+msgid "Added to %s: restart the cam"
+msgstr ""
+
 msgid "Address"
 msgstr "ঠিকানা"
 
+msgid "Address, port and password are read from the configuration of the cam. In the settings you can write them by hand, for a cam on another receiver too."
+msgstr ""
+
+msgid "Adds your server to the file of the cam"
+msgstr ""
+
+msgid "After a restore, restart the cam to use the files."
+msgstr ""
+
 msgid "All"
 msgstr "সব"
+
+msgid "An error about libssl or libcrypto means that the cam wants another version of OpenSSL than the one of the image."
+msgstr ""
 
 msgid "An error occurred in the green function."
 msgstr "সবুজ ফাংশনে একটি ত্রুটি ঘটেছে৷"
@@ -61,14 +139,14 @@ msgstr "সবুজ ফাংশনে একটি ত্রুটি ঘট�
 msgid "An unexpected error occurred: %s"
 msgstr "একটি অপ্রত্যাশিত ত্রুটি ঘটেছে: %s৷"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask all caid"
 msgstr "সব caid জিজ্ঞাসা"
 
 msgid "Ask for the selection caid"
 msgstr "সিলেকশন ক্যাডের জন্য জিজ্ঞাসা করুন"
-
-msgid "Automatically update Client/Server View?"
-msgstr "স্বয়ংক্রিয়ভাবে ক্লায়েন্ট/সার্ভার ভিউ আপডেট করবেন?"
 
 msgid "Available shares:"
 msgstr "উপলব্ধ শেয়ার:"
@@ -76,11 +154,17 @@ msgstr "উপলব্ধ শেয়ার:"
 msgid "Back"
 msgstr "ফিরে"
 
+msgid "Backup"
+msgstr ""
+
 msgid "Backup failed!"
 msgstr "ব্যাকআপ ব্যর্থ হয়েছে!"
 
 msgid "Backup restoration failed!"
 msgstr "ব্যাকআপ পুনরুদ্ধার ব্যর্থ হয়েছে!"
+
+msgid "Backup restored successfully!\nRestored files:\n- %s"
+msgstr ""
 
 msgid "CCPrioMaker Settings"
 msgstr "CCPrioMaker সেটিংস"
@@ -105,6 +189,9 @@ msgstr "সিসিক্যাম তথ্য"
 
 msgid "CCcam Info %s"
 msgstr "সিসিক্যাম তথ্য %s"
+
+msgid "CCcam Info %s\nby AliAbdul %s\n\nrecoded from Lululla\n\nThis screen shows you the status of CCcam."
+msgstr ""
 
 msgid "CCcam Info Config"
 msgstr "CCcam তথ্য কনফিগারেশন"
@@ -136,20 +223,17 @@ msgstr "CCcam শেয়ার তথ্য"
 msgid "CCcam Shares Info"
 msgstr "CCcam শেয়ার তথ্য"
 
+msgid "CCcam lines"
+msgstr ""
+
 msgid "CCcam.cfg Basic Line Editor"
 msgstr "CCcam.cfg বেসিক লাইন এডিটর"
 
-msgid "CaID:"
+msgid "CaID: "
 msgstr ""
-
-msgid "Caid"
-msgstr "কাইড"
 
 msgid "Caid:"
 msgstr ""
-
-msgid "Caid:Srvid"
-msgstr "Caid: Srvid"
 
 msgid "Cam Download"
 msgstr "ক্যাম ডাউনলোড"
@@ -157,11 +241,11 @@ msgstr "ক্যাম ডাউনলোড"
 msgid "Cancel"
 msgstr "বাতিল করুন"
 
-msgid "Card info (CCcam-Reader)"
-msgstr "কার্ডের তথ্য (সিসিক্যাম-রিডার)"
+msgid "Capabilities"
+msgstr ""
 
-msgid "Cards:"
-msgstr "কার্ড:"
+msgid "Cards: "
+msgstr ""
 
 msgid "Cards: 0"
 msgstr "কার্ড: 0"
@@ -172,29 +256,23 @@ msgstr "কার্ডসিরিয়াল"
 msgid "Channel"
 msgstr "চ্যানেল"
 
-msgid "Channel Name"
-msgstr "চ্যানেলের নাম"
-
 msgid "Check Emm Send"
 msgstr "Emm পাঠান চেক করুন"
 
-msgid "Choose CCcam-Reader"
-msgstr "CCcam-রিডার বেছে নিন"
-
-msgid "Choose reader"
-msgstr "পাঠক নির্বাচন করুন"
+msgid "Chosen cam"
+msgstr ""
 
 msgid "Cleanup error: %s"
 msgstr "ক্লিনআপ ত্রুটি: %s"
 
-msgid "Client %s-%s"
-msgstr "ক্লায়েন্ট %s-%s"
+msgid "Cleanup system"
+msgstr ""
 
 msgid "Clients"
 msgstr "ক্লায়েন্টদের"
 
-msgid "Close"
-msgstr "বন্ধ"
+msgid "Colours of the list"
+msgstr ""
 
 msgid "Configfile %s saved."
 msgstr "কনফিগফাইল %s সংরক্ষিত।"
@@ -202,8 +280,11 @@ msgstr "কনফিগফাইল %s সংরক্ষিত।"
 msgid "Connected clients"
 msgstr "সংযুক্ত ক্লায়েন্ট"
 
-msgid "Connected:"
-msgstr "সংযুক্ত:"
+msgid "Connected: "
+msgstr ""
+
+msgid "Connecting..."
+msgstr ""
 
 msgid "Content"
 msgstr "বিষয়বস্তু"
@@ -219,6 +300,9 @@ msgstr "কনফিগারেশন %s সংরক্ষণ করা যা
 
 msgid "Could not save the config file! Error: %s"
 msgstr "কনফিগার ফাইল সংরক্ষণ করা যায়নি! ত্রুটি: %s"
+
+msgid "Create backup"
+msgstr ""
 
 msgid "Current time"
 msgstr "বর্তমান সময়"
@@ -241,6 +325,15 @@ msgstr "মুছে ফেলতে ব্যর্থ!"
 msgid "Deleted %s!"
 msgstr "মুছে ফেলা হয়েছে %s!"
 
+msgid "Disable"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Distance from the edge"
+msgstr ""
+
 msgid "Do you install this plugin ?"
 msgstr "আপনি কি এই প্লাগইন ইন্সটল করেন?"
 
@@ -250,26 +343,26 @@ msgstr "আপনি কি সরাতে চান?"
 msgid "Do you want to restart Gui Interface?"
 msgstr "আপনি কি Gui ইন্টারফেস পুনরায় চালু করতে চান?"
 
+msgid "Done"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid "ECM / load balancing"
+msgstr ""
+
 msgid "ECM file empty"
 msgstr "ECM ফাইল খালি"
+
+msgid "ECM info"
+msgstr ""
 
 msgid "ECM read error"
 msgstr "ECM পড়ার ত্রুটি৷"
 
-msgid "Ecm Info"
-msgstr "ইসিএম তথ্য"
-
-msgid "Ecm Statistics"
-msgstr "ইসিএম পরিসংখ্যান"
-
-msgid "Ecm Time"
-msgstr "Ecm সময়"
-
-msgid "Ecm avg"
-msgstr "Ecm গড়"
-
-msgid "Ecm last"
-msgstr "ইসিএম শেষ"
+msgid "ECM time"
+msgstr ""
 
 msgid "Edit"
 msgstr "সম্পাদনা করুন"
@@ -280,23 +373,20 @@ msgstr "একটি ক্যাড সম্পাদনা করা হচ�
 msgid "Emm Info"
 msgstr "এরম তথ্য"
 
+msgid "Enable"
+msgstr ""
+
 msgid "Entitlements"
 msgstr "এনটাইটেলমেন্ট"
+
+msgid "Entitlements for '%s'"
+msgstr ""
 
 msgid "Error"
 msgstr "ত্রুটি"
 
 msgid "Error getting resource information"
 msgstr "সম্পদ তথ্য পেতে ত্রুটি"
-
-msgid "Error loading system info:"
-msgstr "সিস্টেম তথ্য লোড করার সময় ত্রুটি:"
-
-msgid "Error loading system information:"
-msgstr "সিস্টেম তথ্য লোড করার সময় ত্রুটি:"
-
-msgid "Error opening cam info: %s"
-msgstr "ক্যাম তথ্য খোলার সময় ত্রুটি: %s"
 
 msgid "Error processing HTML!"
 msgstr "HTML প্রক্রিয়াকরণে ত্রুটি!"
@@ -313,6 +403,9 @@ msgstr "%s থামাতে ত্রুটি!"
 msgid "Error while editing configuration: %s"
 msgstr "কনফিগারেশন সম্পাদনা করার সময় ত্রুটি: %s"
 
+msgid "Error: read the text"
+msgstr ""
+
 msgid "Exit"
 msgstr "প্রস্থান করুন"
 
@@ -322,8 +415,20 @@ msgstr "বর্ধিত শেয়ার"
 msgid "Failed to revert file: %s"
 msgstr "ফাইলটি প্রত্যাবর্তন করতে ব্যর্থ হয়েছে: %s"
 
+msgid "File of"
+msgstr ""
+
+msgid "Fill in all the fields, without spaces"
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
 msgid "Find Fakes"
 msgstr "জাল খুঁজুন"
+
+msgid "First steps"
+msgstr ""
 
 msgid "Force Update"
 msgstr "ফোর্স আপডেট"
@@ -334,8 +439,14 @@ msgstr "বিনামূল্যে মেমরি"
 msgid "Free memory:"
 msgstr "বিনামূল্যে মেমরি:"
 
+msgid "Free space"
+msgstr ""
+
 msgid "Free:"
 msgstr "বিনামূল্যে:"
+
+msgid "GREEN: start %s"
+msgstr ""
 
 msgid "General"
 msgstr "সাধারণ"
@@ -346,32 +457,62 @@ msgstr "লিঙ্ক পান"
 msgid "Getting the list, please wait ..."
 msgstr "তালিকা পাচ্ছেন, অনুগ্রহ করে অপেক্ষা করুন..."
 
+msgid "GitHub cannot be reached"
+msgstr ""
+
+msgid "Green: started by tvManager and running."
+msgstr ""
+
+msgid "Grey: installed, not running."
+msgstr ""
+
+msgid "Guide"
+msgstr ""
+
 msgid "Help"
 msgstr "সাহায্য"
 
-msgid "Hops"
-msgstr "হপস"
+msgid "Hide"
+msgstr ""
 
 msgid "Hops:"
 msgstr "হপস:"
 
-msgid "Hostname:"
-msgstr "হোস্টনাম:"
-
-msgid "IP Address"
-msgstr "আইপি ঠিকানা"
-
-msgid "IP address"
-msgstr "আইপি ঠিকানা"
+msgid "Hostname: "
+msgstr ""
 
 msgid "IP address / host"
 msgstr "আইপি ঠিকানা / হোস্ট"
 
-msgid "Idle Time:"
-msgstr "অলস সময়:"
+msgid "Idle Time: "
+msgstr ""
 
 msgid "If Active: Download/Reset Server Config"
 msgstr "সক্রিয় থাকলে: সার্ভার কনফিগ ডাউনলোড/রিসেট করুন"
+
+msgid "If a cam does not start"
+msgstr ""
+
+msgid "If it does not connect: check that [webif] has httpport, and 127.0.0.1 in httpallowed."
+msgstr ""
+
+msgid "If there is no cam, press YELLOW to download one."
+msgstr ""
+
+msgid "If you need only one, switch off the one of the image in its softcam manager."
+msgstr ""
+
+msgid "Image"
+msgstr ""
+
+msgid "Information"
+msgstr ""
+
+msgid "Information and updates"
+msgstr ""
+
+msgid "Install %s?"
+msgstr ""
 
 msgid "Install Cam first!!!"
 msgstr "প্রথমে ক্যাম ইনস্টল করুন!!!"
@@ -379,17 +520,32 @@ msgstr "প্রথমে ক্যাম ইনস্টল করুন!!!"
 msgid "Install developer update (%s)?"
 msgstr "ডেভেলপার আপডেট (%s) ইনস্টল করবেন?"
 
+msgid "Install the version of GitHub (%s) again?"
+msgstr ""
+
+msgid "Installing %s\nPlease Wait..."
+msgstr ""
+
+msgid "Installing Softcam Keys\nPlease Wait..."
+msgstr ""
+
 msgid "Invalid HTML content!"
 msgstr "অবৈধ HTML সামগ্রী!"
 
 msgid "Invalid URL!"
 msgstr "অবৈধ URL!"
 
-msgid "Last Req."
-msgstr "শেষ অনুরোধ"
+msgid "Invalid download URL:\n%s"
+msgstr ""
 
-msgid "Last used share:"
-msgstr "সর্বশেষ ব্যবহৃত শেয়ার:"
+msgid "It saves the configuration of CCcam, OSCam and NCam, SoftCam.Key and the chosen cam in /etc/tvManager/backup. The last 10 are kept."
+msgstr ""
+
+msgid "Keys"
+msgstr ""
+
+msgid "Last used share: "
+msgstr ""
 
 msgid "Load"
 msgstr "লোড"
@@ -397,14 +553,29 @@ msgstr "লোড"
 msgid "Local box"
 msgstr "স্থানীয় বক্স"
 
+msgid "Local list"
+msgstr ""
+
 msgid "Location"
 msgstr "অবস্থান"
 
 msgid "Log"
 msgstr "লগ"
 
-msgid "Log %s-%s"
-msgstr "লগ %s-%s"
+msgid "Log of %s"
+msgstr ""
+
+msgid "Login / idle"
+msgstr ""
+
+msgid "Look at the version: the cam must be built for the processor of this receiver. INFO shows the architecture."
+msgstr ""
+
+msgid "Look for updates when it opens"
+msgstr ""
+
+msgid "Looking for updates..."
+msgstr ""
 
 msgid "MENU EMM / SERVER CLINE"
 msgstr "মেনু EMM / সার্ভার ক্লাইন"
@@ -415,23 +586,35 @@ msgstr "ম্যাক্সডাউন +"
 msgid "Maxdown -"
 msgstr "ম্যাক্সডাউন -"
 
-msgid "Maxdown:"
-msgstr "ম্যাক্সডাউন:"
+msgid "Maxdown: "
+msgstr ""
 
 msgid "Menu config"
 msgstr "মেনু কনফিগারেশন"
 
+msgid "My server and EMM"
+msgstr ""
+
 msgid "Name"
 msgstr "নাম"
-
-msgid "Ncam not running - start Cam to obtain information."
-msgstr "Ncam চলছে না - তথ্য পেতে Cam শুরু করুন।"
 
 msgid "New"
 msgstr "নতুন"
 
-msgid "New profile:"
-msgstr "নতুন প্রোফাইল:"
+msgid "New profile: "
+msgstr ""
+
+msgid "New version %s available"
+msgstr ""
+
+msgid "New version %s available - press INFO to update"
+msgstr ""
+
+msgid "New version %s is available\n\nChangelog: %s\n\nPress yellow button to update."
+msgstr ""
+
+msgid "New version %s is available.\n\nChangelog: %s \n\nInstall now?"
+msgstr ""
 
 msgid "NewCamd"
 msgstr "নিউক্যামডি"
@@ -442,8 +625,8 @@ msgstr "কোন ECM নেই (ক্লিয়ার চ্যানেল 
 msgid "No ECM data"
 msgstr "ECM ডেটা নেই"
 
-msgid "No ECM info is currently available. This is only available while decrypting."
-msgstr "কোন ECM তথ্য বর্তমানে উপলব্ধ. এটি শুধুমাত্র ডিক্রিপ্ট করার সময় উপলব্ধ।"
+msgid "No ECM info is currently available."
+msgstr ""
 
 msgid "No active cam to restart!"
 msgstr "রিস্টার্ট করার জন্য কোন সক্রিয় ক্যাম নেই!"
@@ -451,14 +634,29 @@ msgstr "রিস্টার্ট করার জন্য কোন সক�
 msgid "No backups available!"
 msgstr "কোন ব্যাকআপ উপলব্ধ!"
 
+msgid "No cam installed: press YELLOW to download one"
+msgstr ""
+
 msgid "No card inserted!"
 msgstr "কোন কার্ড ঢোকানো!"
 
 msgid "No default file for %s"
 msgstr "%s এর জন্য কোনো ডিফল্ট ফাইল নেই"
 
+msgid "No ecm.info file found. The softcam only creates it while an encrypted channel is decoded."
+msgstr ""
+
+msgid "No entitlements for '%s'"
+msgstr ""
+
 msgid "No softcams available!"
 msgstr "কোন সফটক্যাম পাওয়া যাচ্ছে না!"
+
+msgid "No statistics yet"
+msgstr ""
+
+msgid "No tvManager camscript for the current cam."
+msgstr ""
 
 msgid "No valid backups found!"
 msgstr "কোনো বৈধ ব্যাকআপ পাওয়া যায়নি!"
@@ -466,29 +664,56 @@ msgstr "কোনো বৈধ ব্যাকআপ পাওয়া যা�
 msgid "NodeID"
 msgstr "নোডআইডি"
 
-msgid "NodeID:"
-msgstr "নোডআইডি:"
+msgid "NodeID: "
+msgstr ""
+
+msgid "Not running"
+msgstr ""
 
 msgid "Nothing to show"
 msgstr "দেখানোর কিছু নেই"
 
+msgid "Number Key Shortcuts:\n            0 - Update Softcam Keys\n            1 - CCcam Info\n            2 - OSCam Info\n            3 - NCam Info\n            4 - Create Backup\n            5 - Restore Backup\n            6 - Cleanup System\n            7 - Update OSCam Codes\n            8 - This Help\n            Press OK to close"
+msgstr ""
+
 msgid "OK"
 msgstr "ঠিক আছে"
 
-msgid "Oscam not running - start Cam to obtain information."
-msgstr "Oscam চলছে না - তথ্য পেতে Cam শুরু করুন।"
+msgid "OK or GREEN starts the cam under the cursor. If another cam of tvManager is running it is stopped first. If the cam is already running it is restarted."
+msgstr ""
+
+msgid "OK: Entitlements   MENU: more"
+msgstr ""
+
+msgid "OK: cards of the server"
+msgstr ""
+
+msgid "OK: details"
+msgstr ""
+
+msgid "OK: details    MENU: ECM, statistics, settings"
+msgstr ""
+
+msgid "OK: download and install"
+msgstr ""
+
+msgid "OK: start    MENU: backup, keys, settings    INFO"
+msgstr ""
+
+msgid "OK: start or restart\nRED: stop\nGREEN: start or restart\nYELLOW: download\nBLUE: information about the running cam\nMENU: all the commands\nINFO: this receiver and updates"
+msgstr ""
+
+msgid "OSCam and NCam information"
+msgstr ""
 
 msgid "Password"
 msgstr "পাসওয়ার্ড"
 
-msgid "Password (httpwd)"
-msgstr "পাসওয়ার্ড (httpwd)"
+msgid "Pause"
+msgstr ""
 
 msgid "Peak load (max queued requests per workerthread)"
 msgstr "পিক লোড (ওয়ার্কারথ্রেড প্রতি সর্বোচ্চ সারিবদ্ধ অনুরোধ)"
-
-msgid "Pid"
-msgstr "পিড"
 
 msgid "Please Reset - No File CFG"
 msgstr "অনুগ্রহ করে রিসেট করুন - CFG ফাইল নেই"
@@ -498,6 +723,21 @@ msgstr "অনুগ্রহ করে নির্বাচন করুন...
 
 msgid "Please select a line to edit or select add to create new line."
 msgstr "অনুগ্রহ করে সম্পাদনা করতে একটি লাইন নির্বাচন করুন বা নতুন লাইন তৈরি করতে যোগ নির্বাচন করুন৷"
+
+msgid "Please wait..\nRESTART CAM"
+msgstr ""
+
+msgid "Please wait..\nSTART UP CAM"
+msgstr ""
+
+msgid "Please wait..\nSTOP & RESTART CAM"
+msgstr ""
+
+msgid "Please wait..\nSTOP CAM"
+msgstr ""
+
+msgid "Please wait..."
+msgstr ""
 
 msgid "Port"
 msgstr "বন্দর"
@@ -514,11 +754,11 @@ msgstr "প্রোটোকল"
 msgid "Provider"
 msgstr "প্রদানকারী"
 
-msgid "Provider Name:"
-msgstr "প্রদানকারীর নাম:"
+msgid "Provider Name: "
+msgstr ""
 
-msgid "Provider:"
-msgstr "প্রদানকারী:"
+msgid "Provider: "
+msgstr ""
 
 msgid "Providers"
 msgstr "প্রদানকারী"
@@ -526,23 +766,32 @@ msgstr "প্রদানকারী"
 msgid "Providers:"
 msgstr "প্রদানকারী:"
 
+msgid "QUICK HELP - SOFTCOM MANAGER\n            SHORTCUT KEYS:\n            0-Keys Update  1-CCcam Info\n            2-OSCam Info   3-NCam Info\n            4-Create Bkp   5-Restore Bkp\n            6-Cleanup      7-Update OSCam Codes\n            8-This Help    9-Restart GUI\n\n            CONFIG PATHS:\n            CCcam: /etc/CCcam.cfg\n            OScam: /etc/tuxbox/config/oscam.server\n            NCam: /etc/tuxbox/config/ncam.server\n            Keys: /usr/keys/SoftCam.Key\n\n            BLUE BUTTON: Opens active cam info\n            GREEN: Start/Restart cam\n            RED: Stop cam\n            YELLOW: Download cams"
+msgstr ""
+
 msgid "Quick restart %s?"
 msgstr "দ্রুত রিস্টার্ট %s?"
 
-msgid "Read Userdata from %s.conf"
-msgstr "%s.conf থেকে ইউজারডেটা পড়ুন"
+msgid "RED stops it. The cam you chose is started again when the receiver starts."
+msgstr ""
 
-msgid "Reader"
-msgstr "পাঠক"
+msgid "Reader statistics"
+msgstr ""
 
-msgid "Reader Statistics"
-msgstr "পাঠক পরিসংখ্যান"
+msgid "Reading..."
+msgstr ""
 
-msgid "Reader/User"
-msgstr "পাঠক/ব্যবহারকারী"
+msgid "Receiver"
+msgstr ""
 
 msgid "Recover Peer"
 msgstr "পিয়ার পুনরুদ্ধার করুন"
+
+msgid "Red: it is the chosen cam, but it is not running. Look at its script and at its configuration."
+msgstr ""
+
+msgid "Reinstall"
+msgstr ""
 
 msgid "Remote box"
 msgstr "দূরবর্তী বাক্স"
@@ -565,11 +814,11 @@ msgstr "এর নাম পরিবর্তন করুন:"
 msgid "Renamed %s!"
 msgstr "%s নামকরণ করা হয়েছে!"
 
+msgid "Replace %s with the default file?\nThe servers written in it are lost."
+msgstr ""
+
 msgid "Reset"
 msgstr "রিসেট করুন"
-
-msgid "Reshare"
-msgstr "পুনরায় ভাগ করুন"
 
 msgid "Reshare:"
 msgstr "শেয়ার করুন:"
@@ -580,6 +829,15 @@ msgstr "সম্পদ"
 msgid "Restart"
 msgstr "রিস্টার্ট করুন"
 
+msgid "Restart %s"
+msgstr ""
+
+msgid "Restart %s?"
+msgstr ""
+
+msgid "Restart GUI"
+msgstr ""
+
 msgid "Restart GUI?"
 msgstr "GUI পুনরায় চালু করবেন?"
 
@@ -589,8 +847,26 @@ msgstr "পুনরায় আরম্ভ ত্রুটি: %s"
 msgid "Restart softcam to apply restored configuration?"
 msgstr "পুনরুদ্ধার করা কনফিগারেশন প্রয়োগ করতে সফটক্যাম রিস্টার্ট করবেন?"
 
+msgid "Restarting %s..."
+msgstr ""
+
+msgid "Restore backup"
+msgstr ""
+
+msgid "Restore backup '%s'?\nThis will overwrite current configurations."
+msgstr ""
+
+msgid "Resume"
+msgstr ""
+
 msgid "Running cams"
 msgstr "চলমান cams"
+
+msgid "SYSTEM INFORMATION\n                CPU Arch: %s\n                Platform: %s\n                Python: %s\n                LibSSL: %s\n                Image: %s"
+msgstr ""
+
+msgid "SYSTEM RESOURCES\n                Architecture: %s\n                Python: %s\n                Memory: %s\n                Disk: %s\n                ACTIVE CAM: %s"
+msgstr ""
 
 msgid "Save"
 msgstr "সংরক্ষণ করুন"
@@ -625,17 +901,17 @@ msgstr "পুনরুদ্ধার করতে ব্যাকআপ নি
 msgid "Send EMM to Tivusat card"
 msgstr "Tivusat কার্ডে EMM পাঠান"
 
+msgid "Send the Tivusat EMM to your card through OSCam?\n(OSCam with webif must be running)"
+msgstr ""
+
 msgid "Server"
 msgstr "সার্ভার"
-
-msgid "Server %s-%s"
-msgstr "সার্ভার %s-%s"
 
 msgid "Server Config"
 msgstr "সার্ভার কনফিগারেশন"
 
-msgid "Server Copy in"
-msgstr "সার্ভার কপি ইন"
+msgid "Server Copy in "
+msgstr ""
 
 msgid "Server Link"
 msgstr "সার্ভার লিঙ্ক"
@@ -655,9 +931,6 @@ msgstr "সার্ভার ইউআরএল অর্থাৎ 012.345.678.
 msgid "Server Username"
 msgstr "সার্ভার ব্যবহারকারীর নাম"
 
-msgid "Server:"
-msgstr "সার্ভার:"
-
 msgid "Servers"
 msgstr "সার্ভার"
 
@@ -670,8 +943,11 @@ msgstr "সেবা"
 msgid "Set as UNIQUE PEER"
 msgstr "ইউনিক পিয়ার হিসেবে সেট করুন"
 
-msgid "Setup"
-msgstr "সেটআপ"
+msgid "Settings"
+msgstr ""
+
+msgid "Setup (manual IP / user)"
+msgstr ""
 
 msgid "Share View"
 msgstr "শেয়ার করুন দৃশ্য"
@@ -679,20 +955,26 @@ msgstr "শেয়ার করুন দৃশ্য"
 msgid "Shares"
 msgstr "শেয়ার"
 
-msgid "Show Clients"
-msgstr "ক্লায়েন্ট দেখান"
-
-msgid "Show Ecm info"
-msgstr "Ecm তথ্য দেখান"
+msgid "Show %s"
+msgstr ""
 
 msgid "Show Log"
 msgstr "লগ দেখান"
 
-msgid "Show Readers/Proxies"
-msgstr "পাঠক/প্রক্সি দেখান"
+msgid "Show all"
+msgstr ""
+
+msgid "Show only the lines with this text"
+msgstr ""
+
+msgid "Side of the panel"
+msgstr ""
 
 msgid "Softcam Manager"
 msgstr "সফটক্যাম ম্যানেজার"
+
+msgid "Softcam Manager by Lululla\nV.%s\nInstall Cam Software\nForum Support www.corvoboys.org\n"
+msgstr ""
 
 msgid "Softcam restarted with new configuration!"
 msgstr "সফটক্যাম নতুন কনফিগারেশনের সাথে পুনরায় চালু হয়েছে!"
@@ -700,14 +982,35 @@ msgstr "সফটক্যাম নতুন কনফিগারেশনে�
 msgid "Start"
 msgstr "শুরু করুন"
 
+msgid "Start %s"
+msgstr ""
+
+msgid "Start its script from telnet to read the error, for example:\n/usr/camscript/NAME.sh cam_up"
+msgstr ""
+
+msgid "Starting %s..."
+msgstr ""
+
+msgid "Statistics"
+msgstr ""
+
 msgid "Status"
 msgstr "স্ট্যাটাস"
 
 msgid "Stop"
 msgstr "থামো"
 
+msgid "Stop %s"
+msgstr ""
+
+msgid "Stop %s?"
+msgstr ""
+
 msgid "Stop Finding Fakes"
 msgstr "জাল খোঁজা বন্ধ করুন"
+
+msgid "Stopping %s..."
+msgstr ""
 
 msgid "Switch config"
 msgstr "কনফিগার পরিবর্তন করুন"
@@ -715,11 +1018,14 @@ msgstr "কনফিগার পরিবর্তন করুন"
 msgid "System"
 msgstr "সিস্টেম"
 
+msgid "System Resources:\n                Memory Used: %s\n                CPU Load: %s\n                Disk: %s\n                Cam Resources: %s\n                Press OK to close"
+msgstr ""
+
 msgid "System cleanup completed!"
 msgstr "সিস্টেম পরিষ্কার সম্পন্ন!"
 
-msgid "System:"
-msgstr "সিস্টেম:"
+msgid "System: "
+msgstr ""
 
 msgid "Temporarily DELETED"
 msgstr "সাময়িকভাবে মুছে ফেলা হয়েছে৷"
@@ -727,11 +1033,23 @@ msgstr "সাময়িকভাবে মুছে ফেলা হয়ে
 msgid "The DES key must have 28 hex digits."
 msgstr "DES কীটিতে 28টি হেক্স ডিজিট থাকতে হবে।"
 
+msgid "The image and tvManager can each start a cam. Two OSCam work together only if they have different folders and different ports: httpport, and the ports of the protocols."
+msgstr ""
+
+msgid "The list shows the cams found in /usr/camscript, one script for each cam."
+msgstr ""
+
+msgid "The numbers work also in the main screen"
+msgstr ""
+
+msgid "The same screen for both: readers, clients, log and memory. OK on a reader shows its entitlements, BLUE the whole log, MENU the ECM, the statistics and the settings."
+msgstr ""
+
+msgid "This cam is managed by the image, not by tvManager"
+msgstr ""
+
 msgid "This plugin shows you the status of your CCcam"
 msgstr "এই প্লাগইনটি আপনাকে আপনার CCcam এর অবস্থা দেখায়"
-
-msgid "Total"
-msgstr "মোট"
 
 msgid "Total cards:"
 msgstr "মোট কার্ড:"
@@ -745,17 +1063,26 @@ msgstr "মোট হ্যান্ডেল ক্লায়েন্ট ই
 msgid "Total:"
 msgstr "মোট:"
 
+msgid "Try again"
+msgstr ""
+
 msgid "Try again later ..."
 msgstr "পরে আবার চেষ্টা করুন..."
 
-msgid "Type:"
-msgstr "প্রকার:"
+msgid "Two cams together"
+msgstr ""
+
+msgid "Type: "
+msgstr ""
 
 msgid "UNDELETED"
 msgstr "মুছে ফেলা হয়েছে"
 
 msgid "Unknow Image!"
 msgstr "অজানা ছবি!"
+
+msgid "Unknown package type:\n%s"
+msgstr ""
 
 msgid "Update"
 msgstr "আপডেট"
@@ -766,8 +1093,14 @@ msgstr "আপডেট বাতিল করা হয়েছে!"
 msgid "Update OSCam Tivusat codes"
 msgstr "OSCam Tivusat কোড আপডেট করুন"
 
-msgid "Update interval (in seconds)"
-msgstr "আপডেট ব্যবধান (সেকেন্ডে)"
+msgid "Update Softcam Keys"
+msgstr ""
+
+msgid "Update script not found!\nPath: %s"
+msgstr ""
+
+msgid "Upgrading..."
+msgstr ""
 
 msgid "Uphops +"
 msgstr "আপহপস +"
@@ -775,8 +1108,8 @@ msgstr "আপহপস +"
 msgid "Uphops -"
 msgstr "আপপস -"
 
-msgid "Uphops:"
-msgstr "আপহপস:"
+msgid "Uphops: "
+msgstr ""
 
 msgid "Uptime"
 msgstr "আপটাইম"
@@ -784,17 +1117,17 @@ msgstr "আপটাইম"
 msgid "Used:"
 msgstr "ব্যবহৃত:"
 
+msgid "User"
+msgstr ""
+
 msgid "Username"
 msgstr "ব্যবহারকারীর নাম"
 
-msgid "Username (httpuser)"
-msgstr "ব্যবহারকারীর নাম (http ব্যবহারকারী)"
+msgid "Using old profile: "
+msgstr ""
 
-msgid "Using old profile:"
-msgstr "পুরানো প্রোফাইল ব্যবহার করে:"
-
-msgid "Version:"
-msgstr "সংস্করণ:"
+msgid "Version: "
+msgstr ""
 
 msgid "Wait please..."
 msgstr "অপেক্ষা করুন প্লিজ..."
@@ -805,19 +1138,22 @@ msgstr "লিখুন"
 msgid "Write-Debug"
 msgstr "লিখুন-ডিবাগ"
 
+msgid "Yellow: running, but started by the softcam manager of the image. tvManager shows it and does not touch it."
+msgstr ""
+
 msgid "You have the latest version!"
 msgstr "আপনার কাছে সর্বশেষ সংস্করণ আছে!"
-
-msgid "\tProvid:"
-msgstr "\tপ্রদান করুন:"
 
 msgid "address:"
 msgstr "ঠিকানা:"
 
-msgid "and"
-msgstr "এবং"
+msgid "blue"
+msgstr ""
 
 msgid "caid:"
+msgstr ""
+
+msgid "camscript exit code %s"
 msgstr ""
 
 msgid "card"
@@ -825,6 +1161,9 @@ msgstr "কার্ড"
 
 msgid "card reader"
 msgstr "কার্ড রিডার"
+
+msgid "clients"
+msgstr ""
 
 msgid "close share view"
 msgstr "ক্লোজ শেয়ার ভিউ"
@@ -844,8 +1183,14 @@ msgstr "emm_sender.sh পাওয়া যায়নি"
 msgid "get the cards' server"
 msgstr "কার্ডের সার্ভার পান"
 
+msgid "green"
+msgstr ""
+
 msgid "handled"
 msgstr "পরিচালিত"
+
+msgid "hidden"
+msgstr ""
 
 msgid "hops:"
 msgstr "হপস:"
@@ -856,17 +1201,65 @@ msgstr "1 দ্বারা uphop বৃদ্ধি"
 msgid "info"
 msgstr "তথ্য"
 
+msgid "left"
+msgstr ""
+
+msgid "left / right: change    OK: keyboard"
+msgstr ""
+
+msgid "left / right: page   up / down: topic"
+msgstr ""
+
+msgid "memory"
+msgstr ""
+
+msgid "no card"
+msgstr ""
+
 msgid "no or unknown card inserted"
 msgstr "কোন বা অজানা কার্ড ঢোকানো"
 
+msgid "none"
+msgstr ""
+
+msgid "offline"
+msgstr ""
+
+msgid "online"
+msgstr ""
+
 msgid "pid:"
 msgstr "পিড:"
+
+msgid "please wait"
+msgstr ""
 
 msgid "provid:"
 msgstr "প্রদান:"
 
 msgid "provider:"
 msgstr "প্রদানকারী:"
+
+msgid "readers"
+msgstr ""
+
+msgid "red"
+msgstr ""
+
+msgid "reshare %s"
+msgstr ""
+
+msgid "right"
+msgstr ""
+
+msgid "running"
+msgstr ""
+
+msgid "running cams"
+msgstr ""
+
+msgid "running for"
+msgstr ""
 
 msgid "share:"
 msgstr "ভাগ:"
@@ -904,11 +1297,30 @@ msgstr "আপহপ 8 সহ কার্ড দেখান"
 msgid "show cards with uphop 9"
 msgstr "আপহপ 9 সহ কার্ড দেখান"
 
+msgid "shown"
+msgstr ""
+
+msgid "stopped"
+msgstr ""
+
 msgid "system:"
 msgstr "সিস্টেম:"
+
+msgid "tvManager %s is available (installed: %s).\n\n%s\n\nInstall now?"
+msgstr ""
+
+msgid "tvManager by Lululla. First skin by MMark. Cams of the online list by Levi45."
+msgstr ""
+
+msgid "up / down: topic"
+msgstr ""
 
 msgid "using:"
 msgstr "ব্যবহার করে:"
 
 msgid "xLine"
 msgstr ""
+
+msgid "yellow"
+msgstr ""
+

@@ -213,11 +213,18 @@ tvManager/
 - OSCam and NCam share the same screen; live log with colours, pause and filter; choice of the cam when two are running
 - Built-in guide, settings of the panel (side, distance from the edge)
 - Main screen: ECM time, CPU, RAM and running cams on top
+- CCcam line editor: BLUE enables or disables a `C:` or `N:` line, disabled lines stay in the list
+- CCcam Info tells when there is no `ecm.info` file, instead of showing an empty list
 
 **Fixes**
 - Two OSCam running together are told apart: the one of the image is no longer shown as the cam of tvManager
 - Start and stop run in the background: the GUI does not stop, and a cam that does not start is reported
 - Old `OScamInfo.py` and `NcamInfo.py` merged in `OScamStatus.py`, saved settings are kept
+- `CCcam.cfg` files that are not UTF-8 are read and keep their encoding
+- Config switcher: a file with a space in its name no longer removes `CCcam.cfg`
+- Lines with "new" in the host name are changed, not added again
+- The WebInfo password is no longer printed in the log or shown on the screen
+- CCcam Organizer also recovers the lines disabled in the editor
 
 ### 3.7 (2026-11-22)
 **Fixes**
