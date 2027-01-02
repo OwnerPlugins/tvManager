@@ -970,9 +970,11 @@ class CCcamInfoMain(Screen):
             self.url = url
             config.tvm_cccaminfo.profile.value = self.url
             config.tvm_cccaminfo.profile.save()
-            self.showInfo(_("New profile: ") + url.split("@")[-1], _("Profile"))
+            self.showInfo(_("New profile: ") +
+                          url.split("@")[-1], _("Profile"))
         else:
-            self.showInfo(_("Using old profile: ") + self.url.split("@")[-1], _("Profile"))
+            self.showInfo(_("Using old profile: ") +
+                          self.url.split("@")[-1], _("Profile"))
 
     def keyNumberGlobal(self, idx):
         if self.working is False and (idx < len(self.menu_list)):
