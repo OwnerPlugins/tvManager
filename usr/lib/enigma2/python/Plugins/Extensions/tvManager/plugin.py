@@ -74,6 +74,7 @@ from .data.Utils import RequestAgent, b64decoder
 from .data.GetEcmInfo import GetEcmInfo
 from .data.Console import Console
 from .data.camscripts import camscripts, resolve_cam_id, label_for
+from .data.camproc import owners
 
 ###############################################################################
 #                                                                             #
@@ -84,7 +85,7 @@ from .data.camscripts import camscripts, resolve_cam_id, label_for
 #     Copyright (c) 2024-2026 Lululla. All rights reserved.                   #
 #     Skin Design by MMark. Licensed under GNU General Public License v3.0    #
 #                                                                             #
-#     Version: 3.7 Professional Edition      Build Date: 2026-11-22           #
+#     Version: 4.0 Professional Edition      Build Date: 2027-01-02           #
 #     Core Developer: Lululla                   Lead Designer: MMark          #
 #     Architecture: Multi-Platform Enigma2      Python: 2.7/3.x Compatible    #
 #                                                                             #
@@ -524,6 +525,26 @@ def read_raw_current_cam():
     return None
 
 
+def save_active_cam(name):
+    """
+    /etc/clist.list = active cam name (empty when stopped)
+    /etc/startcam.sh = what to run at boot (always cam_up, never stop/restart)
+    """
+    name = (name or "").strip()
+    if name == "None":
+        name = ""
+    with open("/etc/clist.list", "w") as clist:
+        clist.write(name)
+    if name:
+        with open("/etc/startcam.sh", "w") as stcam:
+            stcam.write(
+                "#!/bin/sh\n/usr/camscript/%s.sh cam_up &\n" %
+                name)
+        chmod("/etc/startcam.sh", 0o755)
+    elif exists("/etc/startcam.sh"):
+        remove("/etc/startcam.sh")
+
+
 def read_current_cam():
     """Script id of the active cam (old OSD names are mapped to their script)."""
     return resolve_cam_id(read_raw_current_cam())
@@ -618,11 +639,6 @@ def cam_keyword(name):
         if key in low:
             return key
     return None
-
-
-def cam_key_for(cam_id):
-    """Softcam keyword of a cam id, from the file name or the OSD label."""
-    return cam_keyword(cam_id) or cam_keyword(label_for(cam_id))
 
 
 def running_cams():
@@ -743,6 +759,8 @@ class ConfigBackupManager:
 
 
 class tvManager(Screen):
+    # a closed screen loses its attributes: a late answer finds this
+    _closing = True
 
     def __init__(self, session):
         Screen.__init__(self, session)
@@ -985,10 +1003,10 @@ class tvManager(Screen):
                     self.curCam))).lower()
             print("cam_name=", cam_name)
             cam_info = {
-                "oscam": ("OSCAMINFO", "OScamInfo"),
+                "oscam": ("OSCAMINFO", "OScamStatus"),
                 "cccam": ("CCCAMINFO", "CCcamInfo"),
-                "movicam": ("MOVICAMINFO", "OScamInfo"),
-                "ncam": ("NCAMINFO", "NcamInfo")
+                "movicam": ("MOVICAMINFO", "OScamStatus"),
+                "ncam": ("NCAMINFO", "OScamStatus")
             }
 
             for key, (action, file_name) in cam_info.items():
@@ -1508,23 +1526,7 @@ class tvManager(Screen):
         self.readScripts()
 
     def writeFile(self):
-        """
-        /etc/clist.list = active cam name (empty when stopped)
-        /etc/startcam.sh = what to run at boot (always cam_up, never stop/restart)
-        """
-        name = (self.curCam or "").strip()
-        if name == "None":
-            name = ""
-        with open("/etc/clist.list", "w") as clist:
-            clist.write(name)
-        if name:
-            with open("/etc/startcam.sh", "w") as stcam:
-                stcam.write(
-                    "#!/bin/sh\n/usr/camscript/%s.sh cam_up &\n" %
-                    name)
-            chmod("/etc/startcam.sh", 0o755)
-        elif exists("/etc/startcam.sh"):
-            remove("/etc/startcam.sh")
+        save_active_cam(self.curCam)
 
     def stop(self):
         i = len(self.softcamslist)
@@ -1576,7 +1578,7 @@ class tvManager(Screen):
             if raw and self.curCam and raw != self.curCam:
                 # clist.list from an older version holds the OSD name
                 self.writeFile()
-            running = running_cams()
+            running = owners(self.curCam)[0]
             png1 = LoadPixmap(cached=True, path=resolveFilename(
                 SCOPE_PLUGINS, "Extensions/tvManager/res/img/actcam.png"))
             png2 = LoadPixmap(cached=True, path=resolveFilename(
@@ -1584,8 +1586,7 @@ class tvManager(Screen):
             entries = []
             for cam_id, label in camscripts():
                 if cam_id == self.curCam:
-                    key = cam_keyword(cam_id) or cam_keyword(label)
-                    if key in running:
+                    if cam_id in running:
                         entries.append(
                             (0, (label, png1, _("(Active)"), cam_id)))
                     else:
@@ -1607,10 +1608,8 @@ class tvManager(Screen):
         try:
             cur = self["list"].getCurrent()
             selected = cur[3] if cur else None
-            running = running_cams()
             active_running = bool(
-                self.curCam) and cam_key_for(
-                self.curCam) in running
+                self.curCam) and self.curCam in owners(self.curCam)[0]
             if selected and selected == self.curCam and active_running:
                 self["key_green"].setText(_("Restart"))
             else:
@@ -2234,14 +2233,8 @@ class InfoCfg(Screen):
     def get_active_cam(self):
         """Get active cam name"""
         try:
-            if hasattr(
-                    self,
-                    'session') and hasattr(
-                    self.session,
-                    'softcam_manager'):
-                cam = self.session.softcam_manager.curCam
-                return label_for(cam) if cam else "None"
-            return "None"
+            cam = read_current_cam()
+            return label_for(cam) if cam else "None"
         except BaseException:
             return "None"
 
@@ -2355,16 +2348,23 @@ def autostartsoftcam(reason, session=None, **kwargs):
 
 
 def main(session, **kwargs):
-    try:
-        session.open(tvManager)
-    except Exception as e:
-        print("Error in main: %s" % str(e))
-        import traceback
-        traceback.print_exc()
+    screen = tvManager
+    if PY3 and not exists("/usr/bin/apt-get"):
+        # DreamOS and python 2 keep the old screens
+        try:
+            from .home import tvManagerHome as screen
+        except Exception:
+            import traceback
+            traceback.print_exc()
+
+    def closed(again=None):
+        if again:       # the panel was moved in its settings
+            main(session)
+    session.openWithCallback(closed, screen)
 
 
 def startConfig(session, **kwargs):
-    session.open(tvManager)
+    main(session)
 
 
 def mainmenu(menu_id):

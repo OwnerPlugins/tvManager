@@ -9,7 +9,7 @@ require conf/license/license-gplv2.inc
 inherit gitpkgv allarch
 
 SRCREV = "${AUTOREV}"
-PV = "3.8+git${SRCPV}"
+PV = "4.0+git${SRCPV}"
 PKGV = "3.7+git${GITPKGV}"
 PR = "r0"
 

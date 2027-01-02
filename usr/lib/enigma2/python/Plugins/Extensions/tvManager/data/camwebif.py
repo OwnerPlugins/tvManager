@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # -*- coding: UTF-8 -*-
 """
-Shared OSCam / NCam webif access for OScamInfo.py and NcamInfo.py.
+Shared OSCam / NCam webif access for OScamStatus.py.
 
 Finds the running cam's config, reads httpport/httpuser/httppwd/httpallowed
 and talks to <namebin>api.html on localhost, the same way the image's own
@@ -211,14 +211,18 @@ def ip_allowed(ip, allowed):
     return False
 
 
-def get_webif_settings(namebin):
+def get_webif_settings(namebin, confdir=None):
     """
     Work out how to reach the local webif.
+    confdir: folder of the cam to ask, when two of them are running.
     Returns (settings_dict, None) or (None, error_message).
     """
-    vinfo = read_version_info(namebin)
-    proc_confdir, _tmp = cam_dirs_from_process(namebin)
-    running = bool(vinfo) or bool(running_cam_args(namebin))
+    if confdir:
+        vinfo, proc_confdir, running = {}, confdir, True
+    else:
+        vinfo = read_version_info(namebin)
+        proc_confdir, _tmp = cam_dirs_from_process(namebin)
+        running = bool(vinfo) or bool(running_cam_args(namebin))
     if not running:
         return None, "%s is not running (no process and no %s.version found)" % (
             namebin.upper(), namebin)
