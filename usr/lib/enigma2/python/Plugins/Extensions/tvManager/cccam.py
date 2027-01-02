@@ -54,12 +54,23 @@ class PlainList(RowList):
             if isinstance(entry, Entry):
                 row = dict(entry.look)
             else:
-                row = {"t": str(entry[0] if isinstance(entry, (tuple, list)) else entry)}
+                row = {
+                    "t": str(
+                        entry[0] if isinstance(
+                            entry, (tuple, list)) else entry)}
             row["n"] = n
             rows.append(row)
         self.rows = None
         index = self.getSelectionIndex() or 0
-        RowList.setRows(self, rows, lambda r, scroll: buildRow(r, scroll, self.itemHeight, self.width))
+        RowList.setRows(
+            self,
+            rows,
+            lambda r,
+            scroll: buildRow(
+                r,
+                scroll,
+                self.itemHeight,
+                self.width))
         if rows:
             self.moveToIndex(min(index, len(rows) - 1))
 
@@ -104,7 +115,9 @@ class Adopted(Panel):
         if self.KIND == "list":
             if self.LIST != "list":
                 del self["list"]
-                self.skin = self.skin.replace('name="list"', 'name="%s"' % self.LIST)
+                self.skin = self.skin.replace(
+                    'name="list"', 'name="%s"' %
+                    self.LIST)
             self[self.LIST] = PlainList(self.ITEM)
             self[self.LIST].visibleRows = (940 - 138) // self.ITEM
             self.firstEntries = entries
@@ -127,7 +140,9 @@ class AdoptedForm(Adopted):
     def adopt(self, title=None, sub="CCcam"):
         Adopted.adopt(self, title, sub)
         # as in the other forms: OK opens the keyboard, GREEN saves
-        self["okAction"] = ActionMap(["OkCancelActions"], {"ok": self.keyOk}, -3)
+        self["okAction"] = ActionMap(
+            ["OkCancelActions"], {
+                "ok": self.keyOk}, -3)
         self.setHint(_("left / right: change    OK: keyboard"))
 
     def keyOk(self):
@@ -148,18 +163,28 @@ def menuEntry(name, idx):
 
 
 def serverEntry(name, colour):
-    return Entry(name, t=name, dot={"red": ERR, "blue": BAR}.get(colour, OK),
-                 v={"red": _("offline"), "blue": _("no card")}.get(colour, _("online")))
+    return Entry(name, t=name, dot={"red": ERR, "blue": BAR}.get(colour, OK), v={
+                 "red": _("offline"), "blue": _("no card")}.get(colour, _("online")))
 
 
 def shareEntry(hostname, kind, caid, system, uphops, maxdown):
     return Entry(
-        (hostname, kind, caid, system, uphops, maxdown), t=hostname,
-        s="   ".join(x for x in (caid, system, kind) if x), v="%s / %s" % (uphops, maxdown))
+        (hostname, kind, caid, system, uphops, maxdown), t=hostname, s="   ".join(
+            x for x in (
+                caid, system, kind) if x), v="%s / %s" %
+        (uphops, maxdown))
 
 
 def shareViewEntry(caidprovider, name, cards, reshare):
-    return Entry((caidprovider, name, cards), t=name, s=caidprovider, v=cards, vs=_("reshare %s") % reshare)
+    return Entry(
+        (caidprovider,
+         name,
+         cards),
+        t=name,
+        s=caidprovider,
+        v=cards,
+        vs=_("reshare %s") %
+        reshare)
 
 
 def configEntry(path):
@@ -169,11 +194,17 @@ def configEntry(path):
             active = f.read().replace("\r", "\n") == content
     except (IOError, OSError):
         active = False
-    return Entry(path, t=name, s=path, dot=OK if active else OFF, v=_("Active") if active else "")
+    return Entry(
+        path,
+        t=name,
+        s=path,
+        dot=OK if active else OFF,
+        v=_("Active") if active else "")
 
 
 def menuConfigEntry(name, hidden):
-    return Entry(name, t=name, dot=OFF if hidden else OK, v=_("hidden") if hidden else _("shown"))
+    return Entry(name, t=name, dot=OFF if hidden else OK,
+                 v=_("hidden") if hidden else _("shown"))
 
 
 # --- screens ----------------------------------------------------------------
@@ -204,14 +235,17 @@ class tvManagerCCcamList(Adopted, old.CCcamInfoSubMenu):
     def __init__(self, session, names, infos, title):
         super().__init__(session, names, infos, title)
         self.adopt()
-        self.firstEntries = [
-            Entry(name, t=name, s="   ".join([x for x in info if x != name][:3])) for name, info in zip(names, infos)]
+        self.firstEntries = [Entry(name, t=name, s="   ".join(
+            [x for x in info if x != name][:3])) for name, info in zip(names, infos)]
         self.setHint(_("OK: details"))
 
     def okClicked(self):
         text = self.getInfo()
         if text:
-            self.session.open(tvManagerCCcamInfo, text, self["list"].row()["t"])
+            self.session.open(
+                tvManagerCCcamInfo,
+                text,
+                self["list"].row()["t"])
 
 
 class tvManagerCCcamServers(Adopted, old.CCcamInfoServerMenu):

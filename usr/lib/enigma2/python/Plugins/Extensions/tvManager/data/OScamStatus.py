@@ -476,7 +476,8 @@ def read_ecm_text():
     """the ECM file as it is, without the control words"""
     try:
         with open(current_ecm_file()) as f:
-            rows = [x.rstrip() for x in f if not x.strip().lower().startswith("cw")]
+            rows = [x.rstrip()
+                    for x in f if not x.strip().lower().startswith("cw")]
     except (IOError, OSError):
         rows = []
     return True, "\n".join(rows) or _("No ECM info is currently available.")
@@ -880,7 +881,11 @@ class OSCamStatus(Screen):
         if not choice:
             return
         if choice[1] == "ecm":
-            self.session.open(TextScreen, _("ECM info"), read_ecm_text, refresh=True)
+            self.session.open(
+                TextScreen,
+                _("ECM info"),
+                read_ecm_text,
+                refresh=True)
         elif choice[1] == "stats":
             self.session.open(
                 TextScreen, _("Reader statistics"), self.api.statistics)

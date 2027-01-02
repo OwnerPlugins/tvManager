@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-# The screen of data/datas.py with the look of the panel. Its code is not changed.
+# The screen of data/datas.py with the look of the panel. Its code is not
+# changed.
 
 from . import _
 from .cccam import AdoptedForm

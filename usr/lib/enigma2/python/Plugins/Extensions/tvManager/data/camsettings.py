@@ -34,7 +34,9 @@ def fields(namebin, _):
     """[(label, element)] of the settings of one cam, only the useful ones"""
     cfg = settings_of(namebin)
     name = "NCam" if namebin == "ncam" else "OSCam"
-    out = [(_("%s: address from its own configuration") % name, cfg.userdatafromconf)]
+    out = [
+        (_("%s: address from its own configuration") %
+         name, cfg.userdatafromconf)]
     if not cfg.userdatafromconf.value:
         out += [
             (_("%s: IP address") % name, cfg.ip),

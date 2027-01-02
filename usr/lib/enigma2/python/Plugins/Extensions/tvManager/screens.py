@@ -31,7 +31,9 @@ from .panel import (
 
 LINE = 145      # characters of a line, on the safe side
 GOOD = re.compile(r": (found|cache)|cardok", re.I)
-BAD = re.compile(r"timeout|not found|rejected|error|fail|invalid|needinit", re.I)
+BAD = re.compile(
+    r"timeout|not found|rejected|error|fail|invalid|needinit",
+    re.I)
 ODD = re.compile(r"restart|disabled|warning|expired", re.I)
 STATES = {"OK": OK, "CONNECTED": OK, "CARDOK": OK, "OFF": OFF, "ERROR": ERR,
           "NEEDINIT": WARN, "UNKNOWN": WARN, "N/A": OFF}
@@ -100,9 +102,12 @@ class tvManagerPage(SubPanel):
         for text in self.text.splitlines():
             if wanted in text.lower():
                 colour = line_color(text) if self.colours else TEXT
-                rows += [{"t": part, "c": colour} for part in wrap(text.replace("\t", "    "), LINE)]
+                rows += [{"t": part, "c": colour}
+                         for part in wrap(text.replace("\t", "    "), LINE)]
         listed = self["list"]
-        end = self.live and (listed.rows is None or listed.getSelectionIndex() >= len(listed.list) - 1)
+        end = self.live and (
+            listed.rows is None or listed.getSelectionIndex() >= len(
+                listed.list) - 1)
         listed.setRows(rows, self.build)
         if end and rows:
             listed.moveToIndex(len(rows) - 1)   # follows the new lines
@@ -133,8 +138,8 @@ class tvManagerPage(SubPanel):
         if self.filterText:
             typed("")
         else:
-            self.session.openWithCallback(
-                typed, VirtualKeyBoard, title=_("Show only the lines with this text"), text="")
+            self.session.openWithCallback(typed, VirtualKeyBoard, title=_(
+                "Show only the lines with this text"), text="")
 
 
 class tvManagerLog(tvManagerPage):
@@ -146,16 +151,29 @@ class tvManagerConsole(Panel, Console):
     """a command and what it writes"""
     KIND = "console"
 
-    def __init__(self, session, title="Console", cmdlist=None, finishedCallback=None,
-                 closeOnSuccess=False, showStartStopText=False, skin=None):
+    def __init__(
+            self,
+            session,
+            title="Console",
+            cmdlist=None,
+            finishedCallback=None,
+            closeOnSuccess=False,
+            showStartStopText=False,
+            skin=None):
         Console.__init__(
-            self, session, title, cmdlist, finishedCallback, closeOnSuccess, showStartStopText)
+            self,
+            session,
+            title,
+            cmdlist,
+            finishedCallback,
+            closeOnSuccess,
+            showStartStopText)
         self.setupSkin()
         text = self["text"]
         self.setupPanel(title.split("\n")[0])
         self["text"] = text
-        self.setKeys((_("Cancel"), self.cancel), (_("Hide"), self.toggleHideShow), None,
-                     (_("Restart GUI"), self.restartenigma))
+        self.setKeys((_("Cancel"), self.cancel), (_(
+            "Hide"), self.toggleHideShow), None, (_("Restart GUI"), self.restartenigma))
         self.setHint(_("Please wait..."))
 
     def updateTitle(self):
@@ -164,8 +182,10 @@ class tvManagerConsole(Panel, Console):
     def runFinished(self, retval):
         Console.runFinished(self, retval)
         if self.alive and self.finished:
-            self.setHint(_("Error: read the text") if self.errorOcurred else _("Done"))
-            self.setKeys((_("Exit"), self.cancel), None, None, (_("Restart GUI"), self.restartenigma))
+            self.setHint(_("Error: read the text")
+                         if self.errorOcurred else _("Done"))
+            self.setKeys((_("Exit"), self.cancel), None, None,
+                         (_("Restart GUI"), self.restartenigma))
 
 
 class tvManagerStatus(SubPanel):
@@ -181,7 +201,8 @@ class tvManagerStatus(SubPanel):
         self.targets = []
         self.info = {}
         self.working = False
-        for i, text in enumerate((_("readers"), _("clients"), _("memory"), _("running for"))):
+        for i, text in enumerate(
+                (_("readers"), _("clients"), _("memory"), _("running for"))):
             self["l%d" % i].text = text
             self["v%d" % i].text = "-"
         self["more"] = ActionMap(["MenuActions"], {"menu": self.openMenu}, -1)
@@ -200,22 +221,28 @@ class tvManagerStatus(SubPanel):
         chosen = base.read_current_cam()
         mine, others = camproc.owners(chosen, camscripts())
         found = [
-            (label_for(cam), proc["dir"], cam)
-            for cam, proc in sorted(mine.items(), key=lambda x: x[0] != chosen)
-            if proc["key"] == self.namebin or (self.namebin, proc["key"]) == ("oscam", "movicam")]
-        return found + [
-            (proc["name"], proc["dir"], None) for proc in others if proc["key"] == self.namebin]
+            (label_for(cam), proc["dir"], cam) for cam, proc in sorted(
+                mine.items(), key=lambda x: x[0] != chosen) if proc["key"] == self.namebin or (
+                self.namebin, proc["key"]) == (
+                "oscam", "movicam")]
+        return found + [(proc["name"], proc["dir"], None)
+                        for proc in others if proc["key"] == self.namebin]
 
     def load(self):
         found = self.find()
-        target = self.target if self.target in found else (found[0] if found else None)
+        target = self.target if self.target in found else (
+            found[0] if found else None)
         self.api.confdir = target[1] if target and target[1] and exists(
             "%s/%s.conf" % (target[1], self.namebin)) else None
         good, data = self.api.status()
         return found, target, good, data
 
     def refresh(self):
-        self.timer.start(camsettings.settings_of(self.namebin).intervall.value * 1000, True)
+        self.timer.start(
+            camsettings.settings_of(
+                self.namebin).intervall.value *
+            1000,
+            True)
         if not self.busy and not self.working:
             self.busy = True
             self.background(self.load, self.loaded)
@@ -266,13 +293,25 @@ class tvManagerStatus(SubPanel):
     def updateKeys(self):
         own = self.target[2] if self.target else None
         chosen = base.read_current_cam()
-        start = own or (chosen if not self.targets and chosen and (
-            camproc.keyword(chosen) or camproc.keyword(label_for(chosen))) == self.namebin else None)
+        start = own or (
+            chosen if not self.targets and chosen and (
+                camproc.keyword(chosen) or camproc.keyword(
+                    label_for(chosen))) == self.namebin else None)
         self.setKeys(
-            (_("Stop"), lambda: self.ask(_("Stop %s?"), own, True)) if own else None,
-            (_("Restart") if own else _("Start"), lambda: self.ask(_("Restart %s?"), start, False)) if start else None,
-            (_("Statistics"), self.statistics) if self.info else None,
-            (_("Log"), self.log) if self.info else None)
+            (_("Stop"),
+             lambda: self.ask(
+                _("Stop %s?"),
+                own,
+                True)) if own else None,
+            (_("Restart") if own else _("Start"),
+             lambda: self.ask(
+                _("Restart %s?"),
+                start,
+                False)) if start else None,
+            (_("Statistics"),
+             self.statistics) if self.info else None,
+            (_("Log"),
+             self.log) if self.info else None)
 
     # --- pages ---
 
@@ -298,7 +337,11 @@ class tvManagerStatus(SubPanel):
 
     def statistics(self):
         self.session.open(
-            tvManagerPage, _("Reader statistics"), self.api.statistics, sub=self.name, colours=True)
+            tvManagerPage,
+            _("Reader statistics"),
+            self.api.statistics,
+            sub=self.name,
+            colours=True)
 
     def capabilities(self):
         from .data import camwebif
@@ -310,7 +353,11 @@ class tvManagerStatus(SubPanel):
                     return True, f.read()
             except (IOError, OSError) as e:
                 return False, str(e)
-        self.session.open(tvManagerPage, _("Capabilities"), read, sub=path or "")
+        self.session.open(
+            tvManagerPage,
+            _("Capabilities"),
+            read,
+            sub=path or "")
 
     def openMenu(self):
         def chosen(answer):
@@ -325,7 +372,8 @@ class tvManagerStatus(SubPanel):
             entries += [(_("Show %s") % x[0], lambda x=x: self.show_target(x))
                         for x in self.targets if x != self.target]
         entries.append((_("Settings"), self.settings))
-        self.session.openWithCallback(chosen, ChoiceBox, title=self.name, list=entries)
+        self.session.openWithCallback(
+            chosen, ChoiceBox, title=self.name, list=entries)
 
     def show_target(self, target):
         self.target = target
@@ -344,7 +392,8 @@ class tvManagerStatus(SubPanel):
                 self.change(cam, stop)
         if stop or self.target:
             self.session.openWithCallback(
-                answered, MessageBox, text % label_for(cam), MessageBox.TYPE_YESNO, default=False)
+                answered, MessageBox, text %
+                label_for(cam), MessageBox.TYPE_YESNO, default=False)
         else:
             self.change(cam, stop)
 
@@ -358,14 +407,17 @@ class tvManagerStatus(SubPanel):
 
         def work():
             try:
-                return stop_cam(cam, chosen) if stop else start_cam(cam, chosen)
+                return stop_cam(
+                    cam, chosen) if stop else start_cam(
+                    cam, chosen)
             except Exception as e:
                 print("[tvManager] cam: %s" % e)
                 return False
 
         def done(good):
             self.working = False
-            self.timer.start(3000, True)    # the cam needs time to open its web interface
+            # the cam needs time to open its web interface
+            self.timer.start(3000, True)
             self.toast((_("%s is stopped") if stop else _("%s is running")) % name if good
                        else (_("%s is still running") if stop else _(
                            "%s did not start: look at its script and its configuration")) % name, 6)
@@ -390,7 +442,11 @@ def server_text(path, host, port, user, password):
     return (
         "\n[reader]\nlabel = Server_%s\nenable = 1\nprotocol = cccam\ndevice = %s,%s\n"
         "user = %s\npassword = %s\ninactivitytimeout = 30\ngroup = 3\n"
-        "cccmaxhops = 1\nccckeepalive = 1\naudisabled = 1\n") % (host, host, port, user, password)
+        "cccmaxhops = 1\nccckeepalive = 1\naudisabled = 1\n") % (host,
+                                                                 host,
+                                                                 port,
+                                                                 user,
+                                                                 password)
 
 
 class tvManagerServer(FormPanel, Screen):
@@ -400,13 +456,26 @@ class tvManagerServer(FormPanel, Screen):
         self.setupSkin()
         Screen.__init__(self, session)
         self.session = session
-        self.setupPanel(_("My server and EMM"), _("Adds your server to the file of the cam"))
+        self.setupPanel(_("My server and EMM"),
+                        _("Adds your server to the file of the cam"))
         found = [x for x in FILES if exists(dirname(x[0]))]
         self.file = NoSave(ConfigSelection(default=found[0][0], choices=found))
-        self.host = NoSave(ConfigText(default="", fixed_size=False, visible_width=30))
+        self.host = NoSave(
+            ConfigText(
+                default="",
+                fixed_size=False,
+                visible_width=30))
         self.port = NoSave(ConfigNumber(default=12000))
-        self.user = NoSave(ConfigText(default="", fixed_size=False, visible_width=30))
-        self.password = NoSave(ConfigPassword(default="", fixed_size=False, visible_width=30))
+        self.user = NoSave(
+            ConfigText(
+                default="",
+                fixed_size=False,
+                visible_width=30))
+        self.password = NoSave(
+            ConfigPassword(
+                default="",
+                fixed_size=False,
+                visible_width=30))
         self["actions"] = ActionMap(["OkCancelActions", "ColorActions"], {
             "ok": self.keyOk, "cancel": self.close, "red": self.close,
             "green": self.save, "yellow": self.emm,
@@ -417,16 +486,17 @@ class tvManagerServer(FormPanel, Screen):
     def start(self):
         self.showFields()
         self.setHint(_("left / right: change    OK: keyboard"))
-        self.setKeys((_("Back"), self.close), (_("Add"), self.save), ("EMM Tivùsat", self.emm), (_("Reset"), self.reset))
+        self.setKeys((_("Back"), self.close), (_("Add"), self.save),
+                     ("EMM Tivùsat", self.emm), (_("Reset"), self.reset))
 
     def fields(self):
-        return [
-            (_("File of"), self.file), (_("Address"), self.host), (_("Port"), self.port),
-            (_("User"), self.user), (_("Password"), self.password)]
+        return [(_("File of"), self.file), (_("Address"), self.host), (_(
+            "Port"), self.port), (_("User"), self.user), (_("Password"), self.password)]
 
     def save(self):
         path = self.file.value
-        values = [str(x.value).strip() for x in (self.host, self.port, self.user, self.password)]
+        values = [str(x.value).strip()
+                  for x in (self.host, self.port, self.user, self.password)]
         if not all(values) or any(re.search(r"\s", x) for x in values):
             self.toast(_("Fill in all the fields, without spaces"), 6)
             return
@@ -458,11 +528,16 @@ class tvManagerServer(FormPanel, Screen):
             except (IOError, OSError) as e:
                 self.toast(str(e), 8)
                 return
-            self.toast(_("%s is as new, the old one is in .bak") % basename(path), 8)
+            self.toast(
+                _("%s is as new, the old one is in .bak") %
+                basename(path), 8)
         self.session.openWithCallback(
-            answered, MessageBox,
-            _("Replace %s with the default file?\nThe servers written in it are lost.") % path,
-            MessageBox.TYPE_YESNO, default=False)
+            answered,
+            MessageBox,
+            _("Replace %s with the default file?\nThe servers written in it are lost.") %
+            path,
+            MessageBox.TYPE_YESNO,
+            default=False)
 
     def emm(self):
         script = base.PLUGIN_PATH + "/data/emm_sender.sh"
@@ -470,7 +545,8 @@ class tvManagerServer(FormPanel, Screen):
         def answered(answer):
             if answer:
                 self.session.open(
-                    tvManagerConsole, _("Send EMM to Tivusat card"), ["/bin/sh " + script])
+                    tvManagerConsole, _("Send EMM to Tivusat card"), [
+                        "/bin/sh " + script])
         self.session.openWithCallback(
             answered, MessageBox,
             _("Send the Tivusat EMM to your card through OSCam?\n(OSCam with webif must be running)"),

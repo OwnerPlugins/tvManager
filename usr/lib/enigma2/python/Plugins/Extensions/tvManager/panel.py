@@ -26,7 +26,8 @@ PLUGINPATH = resolveFilename(SCOPE_PLUGINS, "Extensions/tvManager/")
 config.plugins.tvManagerPanel = ConfigSubsection()
 SIDE = config.plugins.tvManagerPanel.side = ConfigSelection(
     default="right", choices=[("right", _("right")), ("left", _("left"))])
-XOFFSET = config.plugins.tvManagerPanel.xOffset = ConfigInteger(default=0, limits=(0, 600))
+XOFFSET = config.plugins.tvManagerPanel.xOffset = ConfigInteger(
+    default=0, limits=(0, 600))
 UPDATES = config.plugins.tvManagerPanel.updates = ConfigYesNo(default=True)
 
 # One skin for every resolution: all numbers below are for 1920x1080 and
@@ -128,7 +129,14 @@ def panelSkin(kind, itemHeight):
     elif kind == "text":
         out.append(
             '<widget name="text" %s font="Regular;%d" halign="left" valign="top" foregroundColor="%s" backgroundColor="%s" zPosition="2"/>' %
-            (box(36, 142, 648, 794), S(25), color(TEXT), color(BACK)))
+            (box(
+                36,
+                142,
+                648,
+                794),
+                S(25),
+                color(TEXT),
+                color(BACK)))
         out.append(
             '<widget name="qr" %s pixmap="%sres/pics/qr-code.png" scale="1" alphatest="blend" zPosition="3"/>' %
             (box(220, 620, 280, 280), PLUGINPATH))
@@ -160,7 +168,8 @@ def bandSkin(kind):
                 DESIGNW - 860, 20, 800, 40), 24, MUTED, "right", wrap=False))
     out.append(line(0, 74, DESIGNW, 2, LINE))
     colors = tuple(color(c) for c in (BACK, TEXT, SELECTED, WHITE))
-    area = 'position="%d,%d" size="%d,%d"' % (S(44), S(84), S(DESIGNW - 88), rows * S(42))
+    area = 'position="%d,%d" size="%d,%d"' % (
+        S(44), S(84), S(DESIGNW - 88), rows * S(42))
     if kind == "console":
         out.append(
             '<widget name="text" %s font="Regular;%d" backgroundColor="%s" foregroundColor="%s" zPosition="2"/>' %
@@ -330,7 +339,9 @@ class Panel(object):
     alive = False
 
     def setupSkin(self):
-        self.skin = bandSkin(self.KIND) if self.KIND in BANDS else panelSkin(self.KIND, self.ITEM)
+        self.skin = bandSkin(
+            self.KIND) if self.KIND in BANDS else panelSkin(
+            self.KIND, self.ITEM)
 
     def setupPanel(self, title, sub=""):
         # after Screen.__init__, which writes the class name here: the skin of
@@ -355,7 +366,8 @@ class Panel(object):
                 self["l%d" % i] = StaticText("")
         if self.KIND in ("list", "home"):
             self["list"] = RowList(self.ITEM)
-            self["list"].visibleRows = (940 - TOP.get(self.KIND, 138)) // self.ITEM
+            self["list"].visibleRows = (
+                940 - TOP.get(self.KIND, 138)) // self.ITEM
         if self.KIND in ("band", "page"):
             self["list"] = RowList(42, DESIGNW - 88)
             self["list"].visibleRows = (BANDS[self.KIND] - 172) // 42
@@ -424,7 +436,9 @@ class Panel(object):
                 always()
             if self.alive:
                 self.busy = False
-                self.toast("%s: %s" % (failure.value.__class__.__name__, failure.value), 8)
+                self.toast(
+                    "%s: %s" %
+                    (failure.value.__class__.__name__, failure.value), 8)
 
         threads.deferToThread(work).addCallbacks(finished, failed).addErrback(
             lambda failure: failure.printTraceback())
@@ -459,7 +473,8 @@ class FormPanel(Panel, ConfigListScreen):
 
     def setupForm(self, session):
         self["HelpWindow"] = Pixmap()
-        ConfigListScreen.__init__(self, [], session=session, on_change=self.changed)
+        ConfigListScreen.__init__(
+            self, [], session=session, on_change=self.changed)
 
     def fields(self):
         """[(label, element)]"""
@@ -483,6 +498,9 @@ class FormPanel(Panel, ConfigListScreen):
                     current[1].value = text
                     self["config"].invalidateCurrent()
             self.session.openWithCallback(
-                typed, VirtualKeyBoard, title=current[0], text=current[1].value)
+                typed,
+                VirtualKeyBoard,
+                title=current[0],
+                text=current[1].value)
         else:
             self.keyRight()

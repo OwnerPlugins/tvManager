@@ -45,7 +45,11 @@ def _read(path):
 def _parent(pid):
     """0 when the process is gone or a zombie"""
     try:
-        state, ppid = _read("/proc/%s/stat" % pid).rsplit(")", 1)[1].split()[:2]
+        state, ppid = _read(
+            "/proc/%s/stat" %
+            pid).rsplit(
+            ")", 1)[1].split()[
+            :2]
         return 0 if state in "ZX" else int(ppid)
     except (IndexError, ValueError):
         return 0
@@ -91,7 +95,8 @@ def processes():
             found[int(pid)] = (parent, {
                 "pid": int(pid), "exe": exe, "arg0": args[0], "name": name,
                 "key": key, "dir": config_dir(args)})
-    return [p for pid, (parent, p) in sorted(found.items()) if parent not in found]
+    return [p for pid, (parent, p) in sorted(
+        found.items()) if parent not in found]
 
 
 def _code(text):

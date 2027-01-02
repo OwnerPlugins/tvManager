@@ -32,8 +32,12 @@ from .screens import tvManagerConsole, tvManagerServer, tvManagerStatus
 OSCAMMANAGER = resolveFilename(SCOPE_PLUGINS, "Extensions/OscamManager")
 REFRESH = 3000      # ms
 ECM_OLD = 60        # seconds: later the file belongs to another channel
-INFO_NAMES = {"oscam": "OSCam Info", "movicam": "OSCam Info", "doscam": "OSCam Info",
-              "ncam": "NCam Info", "cccam": "CCcam Info"}
+INFO_NAMES = {
+    "oscam": "OSCam Info",
+    "movicam": "OSCam Info",
+    "doscam": "OSCam Info",
+    "ncam": "NCam Info",
+    "cccam": "CCcam Info"}
 
 
 # the commands of plugin.py open this one
@@ -66,20 +70,24 @@ def read_ecm(path=None, now=None):
         found = re.search(r"(\d+)\s*msec", low)
         if found:
             ms = int(found.group(1))
-    found = re.match(r"\d+(\.\d+)?", values.get("ecm time") or values.get("response time") or "")
+    found = re.match(r"\d+(\.\d+)?", values.get("ecm time")
+                     or values.get("response time") or "")
     if found:
-        ms = int(round(float(found.group(0)) * 1000)) if found.group(1) else int(found.group(0))
+        ms = int(
+            round(
+                float(
+                    found.group(0)) *
+                1000)) if found.group(1) else int(
+            found.group(0))
 
     def number(*names):
         for name in names:
             if values.get(name):
-                return values[name].split(",")[0].replace("0x", "").replace("0X", "").upper()
+                return values[name].split(",")[0].replace(
+                    "0x", "").replace("0X", "").upper()
         return ""
-    return {
-        "caid": number("caid"),
-        "provid": number("prov", "provid", "provider"),
-        "reader": values.get("reader") or values.get("address") or values.get("source") or values.get("using") or "",
-        "ms": ms}
+    return {"caid": number("caid"), "provid": number("prov", "provid", "provider"), "reader": values.get(
+        "reader") or values.get("address") or values.get("source") or values.get("using") or "", "ms": ms}
 
 
 def ecm_line(ecm):
@@ -99,7 +107,9 @@ class tvManagerHome(Panel, base.tvManager):
     def __init__(self, session):
         self.setupSkin()
         Screen.__init__(self, session)
-        self.setupPanel(NAME_PLUG + " " + __version__, _("Scanning and retrieval list softcam ..."))
+        self.setupPanel(
+            NAME_PLUG + " " + __version__,
+            _("Scanning and retrieval list softcam ..."))
         base._session = session
         self.session = session
         self._closing = False
@@ -115,11 +125,13 @@ class tvManagerHome(Panel, base.tvManager):
         self.backup_manager = base.ConfigBackupManager()
         self.resource_monitor._get_cpu_usage()      # first sample
         self["description"] = Notice(self.toast)
-        for i, text in enumerate((_("ECM time"), "CPU", "RAM", _("running cams"))):
+        for i, text in enumerate(
+                (_("ECM time"), "CPU", "RAM", _("running cams"))):
             self["l%d" % i].text = text
             self["v%d" % i].text = "-"
         self["NumberActions"] = NumberActionMap(
-            ["NumberActions"], dict((str(n), self.keyNumberGlobal) for n in range(10)))
+            ["NumberActions"], dict(
+                (str(n), self.keyNumberGlobal) for n in range(10)))
         self["actions"] = ActionMap(
             ["OkCancelActions", "ColorActions", "EPGSelectActions", "MenuActions"], {
                 "ok": self.keyOk,
@@ -188,7 +200,13 @@ class tvManagerHome(Panel, base.tvManager):
         self.others = others
         rows = []
         for cam, name in scripts:
-            row = {"id": cam, "t": name, "s": cam + ".sh", "dot": OFF, "data": cam, "ok": self.startSelected}
+            row = {
+                "id": cam,
+                "t": name,
+                "s": cam + ".sh",
+                "dot": OFF,
+                "data": cam,
+                "ok": self.startSelected}
             place = 2
             if cam in mine:
                 row.update(v=_("Active"), vc=OK, dot=OK)
@@ -210,14 +228,16 @@ class tvManagerHome(Panel, base.tvManager):
         online = bool(mine)
         self["state"].text = _("running") if online else _("stopped")
         self.kind = None
-        for proc in [mine[c] for c in (cur,) if c in mine] + list(mine.values()) + others:
+        for proc in [mine[c]
+                     for c in (cur,) if c in mine] + list(mine.values()) + others:
             if proc["key"] in INFO_NAMES:
                 self.kind = proc["key"]
                 break
         if not scripts and self.firstTime:
             self.setHint(_("No cam installed: press YELLOW to download one"))
         elif scripts:
-            self.setHint(_("OK: start    MENU: backup, keys, settings    INFO"))
+            self.setHint(
+                _("OK: start    MENU: backup, keys, settings    INFO"))
         self.firstTime = False
         self.updateKeys()
 
@@ -261,19 +281,31 @@ class tvManagerHome(Panel, base.tvManager):
         if cam:
             before = self.curCam
             self.change(
-                lambda: start_cam(cam, before),
-                _("Restarting %s...") % label_for(cam) if cam in self.running else _("Starting %s...") % label_for(cam),
-                _("%s is running") % label_for(cam),
-                _("%s did not start: look at its script and its configuration") % label_for(cam))
+                lambda: start_cam(
+                    cam,
+                    before),
+                _("Restarting %s...") %
+                label_for(cam) if cam in self.running else _("Starting %s...") %
+                label_for(cam),
+                _("%s is running") %
+                label_for(cam),
+                _("%s did not start: look at its script and its configuration") %
+                label_for(cam))
 
     def stop(self):
         cam = self.target()
         if cam:
             chosen = self.curCam
             self.change(
-                lambda: stop_cam(cam, chosen), _("Stopping %s...") % label_for(cam),
-                _("%s is stopped") % label_for(cam),
-                _("%s is still running") % label_for(cam))
+                lambda: stop_cam(
+                    cam,
+                    chosen),
+                _("Stopping %s...") %
+                label_for(cam),
+                _("%s is stopped") %
+                label_for(cam),
+                _("%s is still running") %
+                label_for(cam))
 
     def change(self, work, wait, good, bad):
         """the channel stops for a moment, so the new cam is asked again"""
@@ -357,7 +389,8 @@ class tvManagerHome(Panel, base.tvManager):
             ("servers", _("CCcam lines"), "", self.openLines),
         ]
         if exists(OSCAMMANAGER):
-            entries.append(("readers", "OscamManager", "", self.openOscamManager))
+            entries.append(
+                ("readers", "OscamManager", "", self.openOscamManager))
         entries += [
             ("guide", _("Guide"), "8", self.show_help),
             ("users", _("Information and updates"), "", self.CfgInfo),
@@ -468,7 +501,8 @@ class tvManagerPackages(SubPanel):
             {"id": url, "t": name, "ok": lambda n=name, u=url: self.install(n, u)}
             for name, url in self.items_])
         self.setHint(_("OK: download and install"))
-        self.setKeys((_("Back"), self.close), None, (_("Restart GUI"), self.restartGui))
+        self.setKeys((_("Back"), self.close), None,
+                     (_("Restart GUI"), self.restartGui))
 
     def install(self, name, url):
         def answered(answer):
@@ -477,7 +511,8 @@ class tvManagerPackages(SubPanel):
                 self.dom = name
                 base.GetipkTv.prombt(self)
         self.session.openWithCallback(
-            answered, MessageBox, _("Install %s?") % name, MessageBox.TYPE_YESNO)
+            answered, MessageBox, _("Install %s?") %
+            name, MessageBox.TYPE_YESNO)
 
     def restartGui(self):
         base.GetipkTv.restart(self)
@@ -490,7 +525,12 @@ class tvManagerInfo(SubPanel):
     """this receiver, and the updates of the plugin"""
 
     def __init__(self, session):
-        SubPanel.__init__(self, session, _("Information"), "tvManager %s by Lululla" % __version__)
+        SubPanel.__init__(
+            self,
+            session,
+            _("Information"),
+            "tvManager %s by Lululla" %
+            __version__)
         self.Update = False
         self.new_version = ""
         self.new_changelog = ""
@@ -498,7 +538,10 @@ class tvManagerInfo(SubPanel):
     def start(self):
         self.updateKeys()
         self.background(self.load, self.display)
-        self.background(lambda: base.http_get(b64decoder(installer_url)), self.gotVersion)
+        self.background(
+            lambda: base.http_get(
+                b64decoder(installer_url)),
+            self.gotVersion)
         self.setHint(_("Looking for updates..."))
 
     def updateKeys(self):
@@ -512,12 +555,19 @@ class tvManagerInfo(SubPanel):
 
     def load(self):
         cam = base.read_current_cam()
-        good, arch = base.safe_system_call("opkg print-architecture | tail -n 1", 1, 5)
-        good2, ssl = base.safe_system_call("ls -1 /usr/lib/libssl.so* 2>/dev/null | tail -n 1", 1, 5)
+        good, arch = base.safe_system_call(
+            "opkg print-architecture | tail -n 1", 1, 5)
+        good2, ssl = base.safe_system_call(
+            "ls -1 /usr/lib/libssl.so* 2>/dev/null | tail -n 1", 1, 5)
         good3, disk = base.safe_system_call("df -h / | tail -n 1", 1, 5)
 
         def text(x):
-            return (x.decode("utf-8", "ignore") if isinstance(x, bytes) else x or "").strip()
+            return (
+                x.decode(
+                    "utf-8",
+                    "ignore") if isinstance(
+                    x,
+                    bytes) else x or "").strip()
         disk = text(disk).split() if good3 else []
         arch = text(arch).split() if good else []
         return [
@@ -532,7 +582,8 @@ class tvManagerInfo(SubPanel):
         ]
 
     def display(self, rows):
-        self.setRows([{"id": n, "t": name, "v": value} for n, (name, value) in enumerate(rows)])
+        self.setRows([{"id": n, "t": name, "v": value}
+                     for n, (name, value) in enumerate(rows)])
 
     def gotVersion(self, answer):
         good, data = answer
@@ -541,27 +592,39 @@ class tvManagerInfo(SubPanel):
             return
         base.mark_update_checked()
         self.new_version, self.new_changelog = base.parse_installer(data)
-        self.Update = base.version_tuple(__version__) < base.version_tuple(self.new_version)
+        self.Update = base.version_tuple(
+            __version__) < base.version_tuple(self.new_version)
         self.setHint(
             _("New version %s available") % self.new_version if self.Update
             else _("You have the latest version!"))
         self.updateKeys()
 
     def update(self):
-        self.ask(_("New version %s is available.\n\nChangelog: %s \n\nInstall now?") % (
-            self.new_version, self.new_changelog))
+        self.ask(
+            _("New version %s is available.\n\nChangelog: %s \n\nInstall now?") %
+            (self.new_version, self.new_changelog))
 
     def reinstall(self):
-        self.ask(_("Install the version of GitHub (%s) again?") % (self.new_version or "?"))
+        self.ask(
+            _("Install the version of GitHub (%s) again?") %
+            (self.new_version or "?"))
 
     def ask(self, text):
         self.session.openWithCallback(
-            self.answered, MessageBox, text, MessageBox.TYPE_YESNO, default=False)
+            self.answered,
+            MessageBox,
+            text,
+            MessageBox.TYPE_YESNO,
+            default=False)
 
     def answered(self, answer):
         if answer:
             self.session.open(
-                base.Console, _("Upgrading..."), cmdlist=[base.plugin_update_cmd()], closeOnSuccess=False)
+                base.Console,
+                _("Upgrading..."),
+                cmdlist=[
+                    base.plugin_update_cmd()],
+                closeOnSuccess=False)
 
 
 def image_name():
@@ -581,7 +644,13 @@ class tvManagerGuide(SubPanel):
     ITEM = 66
 
     def __init__(self, session):
-        SubPanel.__init__(self, session, _("Guide"), NAME_PLUG + " " + __version__)
+        SubPanel.__init__(
+            self,
+            session,
+            _("Guide"),
+            NAME_PLUG +
+            " " +
+            __version__)
 
     def start(self):
         self.setRows([
@@ -626,8 +695,10 @@ class tvManagerText(SubPanel):
         self.page = max(0, min(len(self.pages) - 1, self.page + step))
         self["text"].setText(self.pages[self.page])
         many = len(self.pages) > 1
-        self["state"].text = "%d / %d" % (self.page + 1, len(self.pages)) if many else ""
-        self.setHint(_("left / right: page   up / down: topic") if many else _("up / down: topic"))
+        self["state"].text = "%d / %d" % (self.page + 1,
+                                          len(self.pages)) if many else ""
+        self.setHint(_("left / right: page   up / down: topic")
+                     if many else _("up / down: topic"))
 
     def keyOk(self):
         if self.page + 1 < len(self.pages):
@@ -670,7 +741,8 @@ class tvManagerSettings(FormPanel, Screen):
         found = [SIDE, XOFFSET, UPDATES]
         for name in ("oscam", "ncam"):
             cfg = camsettings.settings_of(name)
-            found += [cfg.userdatafromconf, cfg.ip, cfg.port, cfg.username, cfg.password, cfg.intervall]
+            found += [cfg.userdatafromconf, cfg.ip, cfg.port,
+                      cfg.username, cfg.password, cfg.intervall]
         return found
 
     def save(self):
