@@ -1,6 +1,6 @@
 <h1 align="center">🚀 tvManager (Softcam Manager)</h1>
 
-[![Version](https://img.shields.io/badge/Version-3.8-blue.svg)](https://github.com/Belfagor2005/tvManager)
+[![Version](https://img.shields.io/badge/Version-4.0-blue.svg)](https://github.com/Belfagor2005/tvManager)
 [![Enigma2](https://img.shields.io/badge/Enigma2-Plugin-ff6600.svg)](https://www.enigma2.net)
 [![Python](https://img.shields.io/badge/Python-2.7%2B-blue.svg)](https://www.python.org)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-green.svg)](https://www.gnu.org/licenses/gpl-3.0)
@@ -25,12 +25,68 @@
 
 **tvManager** (Softcam Manager) is a comprehensive, enterprise-grade plugin designed for Enigma2 systems that provides complete control and management of softcams. With its professional interface and robust feature set, it simplifies softcam operations while offering advanced capabilities for power users.
 
+## 📸 Screenshots
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="screen/01_main.png" alt="Main screen"><br><b>Main screen</b></td>
+<td align="center" width="50%"><img src="screen/02_menu.png" alt="Menu"><br><b>Menu</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="screen/03_download.png" alt="Cam download"><br><b>Cam download</b></td>
+<td align="center" width="50%"><img src="screen/12_install.png" alt="Installation"><br><b>Installation</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="screen/08_oscam_info.png" alt="OSCam / NCam Info"><br><b>OSCam / NCam Info</b></td>
+<td align="center" width="50%"><img src="screen/10_log.png" alt="Live log"><br><b>Live log</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="screen/09_reader.png" alt="Reader details"><br><b>Reader details</b></td>
+<td align="center" width="50%"><img src="screen/11_statistics.png" alt="Reader statistics"><br><b>Reader statistics</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="screen/14_cccam_info.png" alt="CCcam Info"><br><b>CCcam Info</b></td>
+<td align="center" width="50%"><img src="screen/15_cccam_servers.png" alt="CCcam servers"><br><b>CCcam servers</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="screen/16_cccam_line.png" alt="CCcam line editor"><br><b>CCcam line editor</b></td>
+<td align="center" width="50%"><img src="screen/13_server.png" alt="My server and EMM"><br><b>My server and EMM</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="screen/05_settings.png" alt="Settings"><br><b>Settings</b></td>
+<td align="center" width="50%"><img src="screen/04_info.png" alt="Information and updates"><br><b>Information and updates</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="screen/06_guide.png" alt="Guide"><br><b>Guide</b></td>
+<td align="center" width="50%"><img src="screen/07_guide_page.png" alt="A page of the guide"><br><b>A page of the guide</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="screen/19_packages.png" alt="Cams of a group"><br><b>Cams of a group</b></td>
+<td align="center" width="50%"><img src="screen/17_cccam_lines.png" alt="CCcam lines"><br><b>CCcam lines</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="screen/18_cccam_lines_off.png" alt="CCcam lines: EMM"><br><b>CCcam lines: EMM</b></td>
+<td align="center" width="50%"><img src="screen/20_cccam_share_view.png" alt="CCcam share view"><br><b>CCcam share view</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="screen/21_cccam_switch.png" alt="CCcam configurations"><br><b>CCcam configurations</b></td>
+<td align="center" width="50%"><img src="screen/22_cccam_organizer.png" alt="CCcam Organizer"><br><b>CCcam Organizer</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="screen/23_cccam_prio.png" alt="CCcam Prio Maker"><br><b>CCcam Prio Maker</b></td>
+<td align="center" width="50%"><img src="screen/24_cccam_remote.png" alt="CCcam remote boxes"><br><b>CCcam remote boxes</b></td>
+</tr>
+</table>
+
+*Drawn from the real screens of the plugin, with sample data.*
+
 ## ✨ Key Features
 
 ### 🎮 Core Management
 - **One-Click Control** - Start, stop, and restart softcams effortlessly
 - **Multi-Cam Support** - OSCam, CCcam, NCam, MGcamd, GCam, Wicardd
-- **Auto-Detection** - Running cams detected from the process list: "(Active)" only when the cam really runs
+- **Auto-Detection** - Running cams detected from the process list, by program and config folder
+- **Two cams together** - The cam started by the image is shown in yellow and never confused with the one of tvManager
 - **Quick Restart** - Instant softcam restart functionality
 - **Reliable Autostart** - The selected cam is started at boot (`/etc/clist.list` + camscript)
 
@@ -47,7 +103,7 @@
 - **Config Management** - Centralized control of all cam configurations
 
 ### 🔧 Integrated Tools
-- **OSCam / NCam Status** - One table with server, readers and clients, live log, memory bar,
+- **OSCam / NCam Info** - The same screen for both: readers, clients, live log with pause and filter, statistics,
   start/stop/restart (works whoever started the cam, JSON or XML webif API)
 - **CCcam Info** - Self-contained: works on OpenPLi/DreamOS too (no image setup.xml or keymap needed)
 - **Download Manager** - Integrated softcam downloader with repository support
@@ -56,8 +112,9 @@
 
 ### 🎯 Smart Features
 - **Quick Shortcuts** - Number key shortcuts for fast access (0-9)
-- **Multi-Skin Support** - HD, FHD, UHD compatibility
-- **Cross-Platform** - DreamOS, OpenPLi, OpenATV support
+- **Vertical panel** - One look for every screen, HD to UHD, on the left or right side; the channel stays visible
+- **Guide** - Built-in guide by topic
+- **Cross-Platform** - OpenPLi, OpenATV and similar; DreamOS and Python 2 keep the previous screens
 - **Background Operations** - Network calls in background threads, the GUI never freezes
 - **Update Check** - When the home screen opens (at most once a day) the plugin checks GitHub in the
   background and offers the new version; nothing is installed without your OK. INFO key = manual check
@@ -82,7 +139,7 @@
 | **0** | Update Softcam Keys | **5** | Restore Backup |
 | **1** | CCcam Info | **6** | System Cleanup |
 | **2** | OSCam Info | **7** | Update Tivusat reader keys |
-| **3** | NCam Info | **8** | Help Menu |
+| **3** | NCam Info | **8** | Guide |
 | **4** | Create Backup | **9** | Restart GUI |
 
 ### OSCam / NCam Info keys
@@ -90,10 +147,10 @@
 |-----|----------|
 | **Red** | Stop cam |
 | **Green** | Start / Restart cam |
-| **Yellow** | Capabilities of the cam build |
-| **Blue** | Full screen live log |
-| **OK** | Entitlements of the selected reader |
-| **Menu** | ECM info, reader statistics, manual webif setup |
+| **Yellow** | Reader statistics |
+| **Blue** | Live log |
+| **OK** | Details and entitlements |
+| **Menu** | ECM info, statistics, capabilities, choice of the cam, settings |
 
 ## 🛠 Technical Specifications
 
@@ -123,15 +180,25 @@
 
 ```
 tvManager/
+├── home.py               # Main screen, menu, download, settings, guide
+├── panel.py              # The vertical panel: skin, list, colour keys
+├── screens.py            # OSCam / NCam Info, log, commands, own server
+├── cccam.py              # CCcam Info in the panel
+├── lines.py              # CCcam lines in the panel
+├── camwork.py            # Start and stop of the cams
+├── guide.py              # Texts of the guide
 ├── data/                 # Core functionality modules
 │   ├── Utils.py         # Small helpers (user agent, base64, download)
 │   ├── camwebif.py      # Finds the running OSCam/NCam and talks to its webif
 │   ├── camscripts.py    # Reads /usr/camscript (cam id = script file name)
-│   ├── OScamStatus.py   # OSCam / NCam status screen
+│   ├── camproc.py       # Which process belongs to which cam
+│   ├── camsettings.py   # OSCam / NCam settings
+│   ├── OScamStatus.py   # OSCam / NCam data (and screen for DreamOS)
 │   ├── GetEcmInfo.py    # ECM information handling
 │   ├── Console.py       # System command execution
-│   └── *Info.py         # Cam-specific information panels
-├── res/skins/           # Multi-resolution skin support
+│   └── CCcamInfo.py     # CCcam information
+├── res/icons/            # Icons of the menu
+├── res/skins/           # Screens for DreamOS
 │   ├── hd/              # HD skins (1280x720)
 │   ├── fhd/             # Full HD skins (1920x1080)
 │   └── uhd/             # Ultra HD skins (2560x1440)
@@ -139,6 +206,18 @@ tvManager/
 ```
 
 ## 📝 Changelog
+
+### 4.0
+**New**
+- Vertical panel for every screen: main screen, menu, download, settings, OSCam / NCam Info, CCcam Info, commands
+- OSCam and NCam share the same screen; live log with colours, pause and filter; choice of the cam when two are running
+- Built-in guide, settings of the panel (side, distance from the edge)
+- Main screen: ECM time, CPU, RAM and running cams on top
+
+**Fixes**
+- Two OSCam running together are told apart: the one of the image is no longer shown as the cam of tvManager
+- Start and stop run in the background: the GUI does not stop, and a cam that does not start is reported
+- Old `OScamInfo.py` and `NcamInfo.py` merged in `OScamStatus.py`, saved settings are kept
 
 ### 3.7 (2026-11-22)
 **Fixes**

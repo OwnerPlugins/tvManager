@@ -1,8 +1,8 @@
 #!/bin/sh
 # tvManager installer - runs with busybox sh (the plugin starts it with /bin/sh)
 
-version='3.8'
-changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
+version='4.0'
+changelog='New vertical panel: all cams, menu, download. Two OSCam are told apart, start and stop in the background'
 
 TMPPATH=/tmp/tvManager-install
 FILEPATH=/tmp/tvManager-main.tar.gz
@@ -113,8 +113,9 @@ fi
 
 # Never replace a working plugin with an incomplete archive
 MISSING=""
-for f in plugin.py __init__.py data/__init__.py data/camscripts.py data/camwebif.py \
-         data/OScamStatus.py data/OScamInfo.py data/NcamInfo.py data/CCcamInfo.py \
+for f in plugin.py __init__.py home.py panel.py screens.py cccam.py lines.py camwork.py guide.py \
+         data/__init__.py data/camscripts.py data/camwebif.py data/camproc.py data/camsettings.py \
+         data/OScamStatus.py data/CCcamInfo.py \
          data/GetEcmInfo.py data/Console.py data/Utils.py data/datas.py; do
     [ -f "$SRC/$f" ] || MISSING="$MISSING $f"
 done
@@ -128,6 +129,8 @@ fi
 echo "Installing plugin files..."
 mkdir -p "$PLUGINPATH"
 cp -r "$SRC"/* "$PLUGINPATH/"
+# files of the older versions, now in OScamStatus.py
+rm -f "$PLUGINPATH/data/OScamInfo.py" "$PLUGINPATH/data/NcamInfo.py"
 # old compiled files would keep running the previous code
 find "$PLUGINPATH" -name "*.pyc" -delete 2>/dev/null
 find "$PLUGINPATH" -name "*.pyo" -delete 2>/dev/null

@@ -22,7 +22,6 @@ from enigma import (
 from twisted.internet.reactor import callFromThread, callInThread
 
 from Components.ActionMap import ActionMap
-from Components.config import config
 from Components.Console import Console
 from Components.Label import Label
 from Components.MenuList import MenuList
@@ -36,13 +35,14 @@ from xml.etree.ElementTree import XML
 from . import _
 from . import camwebif
 from .camscripts import resolve_cam_id
+from .GetEcmInfo import current_ecm_file
+from .camsettings import fields, settings_of
 
 try:
     from urllib.parse import unquote
 except ImportError:
     from urllib import unquote
 
-REFRESH_MS = 10000
 SCALE = getDesktop(0).size().width() / 1920.0
 
 # row background per client type (reader/proxy, client, server/http)
@@ -161,18 +161,14 @@ class CamApi(object):
 
     def __init__(self, namebin):
         self.namebin = namebin
+        self.confdir = None     # of the cam to ask, when two are running
         self.settings = None
         self.url = ""
 
     def manual_settings(self):
         """Settings from the MENU > Setup screen when 'read from conf' is off."""
         try:
-            if self.namebin == "ncam":
-                from . import NcamInfo  # noqa: F401  (creates the config section)
-                cfg = config.NcamInfo
-            else:
-                from . import OScamInfo  # noqa: F401
-                cfg = config.tvm_oscaminfo
+            cfg = settings_of(self.namebin)
             if cfg.userdatafromconf.value:
                 return None
             port = str(cfg.port.value)
@@ -191,7 +187,8 @@ class CamApi(object):
     def call(self, part="status", reader=None, fmt="json", extra=""):
         settings = self.manual_settings()
         if settings is None:
-            settings, err = camwebif.get_webif_settings(self.namebin)
+            settings, err = camwebif.get_webif_settings(
+                self.namebin, self.confdir)
             if err:
                 return False, err
         self.settings = settings
@@ -387,6 +384,40 @@ class CamApi(object):
         except Exception as e:
             return False, "log parse error: %s" % e
 
+    # ---- statistics ---------------------------------------------------
+    def statistics(self):
+        """channels of every reader, the most asked first"""
+        ok, data = self.call("status", fmt="html")
+        if not ok:
+            return False, data
+        rows = []
+        try:
+            clients = XML(data).find("status").findall("client")
+        except Exception as e:
+            return False, "invalid answer from webif: %s" % e
+        for reader in sorted(set(
+                c.get("name") for c in clients
+                if c.get("type") in ("p", "r") and c.get("name"))):
+            ok, data = self.call("readerstats", reader=reader, fmt="html")
+            if not ok:
+                continue
+            try:
+                for ecm in XML(data).iter("ecm"):
+                    count = (ecm.text or "").strip()
+                    rows.append((
+                        int(count) if count.isdigit() else 0, reader,
+                        ecm.get("caid", ""), ecm.get("channelname", ""),
+                        ecm.get("avgtime", ""), ecm.get("rcs", "")))
+            except Exception as e:
+                print("[OScamStatus] statistics of %s: %s" % (reader, e))
+        rows.sort(key=lambda r: (-r[0], r[1:]))
+        lines = [
+            "%5d   %s   %s   %s   %s   %s" % (
+                count, reader, caid, channel,
+                avg + " ms" if avg and result == "found" else "-", result)
+            for count, reader, caid, channel, avg, result in rows[:300]]
+        return True, "\n".join(lines) or _("No statistics yet")
+
     # ---- entitlements -------------------------------------------------
     def entitlements(self, reader):
         lines = []
@@ -441,6 +472,26 @@ class CamApi(object):
             "No entitlements for '%s'") % reader
 
 
+def read_ecm_text():
+    """the ECM file as it is, without the control words"""
+    try:
+        with open(current_ecm_file()) as f:
+            rows = [x.rstrip() for x in f if not x.strip().lower().startswith("cw")]
+    except (IOError, OSError):
+        rows = []
+    return True, "\n".join(rows) or _("No ECM info is currently available.")
+
+
+def all_fields(namebin):
+    """also the ones that are used only when the address is written by hand"""
+    item = settings_of(namebin).userdatafromconf
+    before = item.value
+    item.value = False
+    found = fields(namebin, _)
+    item.value = before
+    return found
+
+
 class TextScreen(Screen):
     """Full screen scrollable text (log, capabilities, entitlements)."""
 
@@ -482,7 +533,7 @@ class TextScreen(Screen):
         self["text"].setText(text if ok else _("Error") + ":\n" + text)
         if ok and self.refresh:
             scroll_bottom(self["text"])
-            self.timer.start(REFRESH_MS, True)
+            self.timer.start(5000, True)
 
     def exit(self):
         self.closed = True
@@ -724,7 +775,8 @@ class OSCamStatus(Screen):
             self["mem"].setText("")
             self["logtext"].setText("")
         self.update_keys()
-        self.timer.start(REFRESH_MS, True)
+        self.timer.start(
+            settings_of(self.NAMEBIN).intervall.value * 1000, True)
 
     def update_keys(self):
         cam = current_cam()
@@ -827,32 +879,26 @@ class OSCamStatus(Screen):
     def menu_done(self, choice):
         if not choice:
             return
-        try:
-            if self.NAMEBIN == "ncam":
-                from . import NcamInfo as mod
-                setup = mod.NcamInfoConfigScreen
-            else:
-                from . import OScamInfo as mod
-                setup = mod.OscamInfoConfigScreen
-            if choice[1] == "ecm":
-                if exists("/tmp/ecm.info"):
-                    self.session.open(mod.oscECMInfo)
-                else:
-                    self.session.open(
-                        MessageBox,
-                        _("No ECM info is currently available."),
-                        MessageBox.TYPE_INFO,
-                        timeout=5)
-            elif choice[1] == "stats":
-                self.session.open(mod.oscReaderStats, "all")
-            elif choice[1] == "setup":
-                self.session.open(setup)
-        except Exception as e:
+        if choice[1] == "ecm":
+            self.session.open(TextScreen, _("ECM info"), read_ecm_text, refresh=True)
+        elif choice[1] == "stats":
             self.session.open(
-                MessageBox,
-                str(e),
-                MessageBox.TYPE_ERROR,
-                timeout=8)
+                TextScreen, _("Reader statistics"), self.api.statistics)
+        elif choice[1] == "setup":
+            from .CCcamInfo import SimpleConfigScreen
+            entries = fields(self.NAMEBIN, _)
+            shown = entries[:-1] + [
+                (text, item) for text, item in all_fields(self.NAMEBIN)
+                if item not in [x[1] for x in entries]] + entries[-1:]
+
+            def closed(save=None):
+                for unused, item in shown:
+                    if save:
+                        item.save()
+                    else:
+                        item.cancel()
+            self.session.openWithCallback(
+                closed, SimpleConfigScreen, "%s Info" % self.CAMNAME, shown)
 
     def cleanup(self):
         self.closed = True

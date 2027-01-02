@@ -64,7 +64,7 @@ class OrganizerMenu(Screen):
             ["SetupActions"], {"ok": self.go, "cancel": self.cancel}, -2)
 
     def go(self):
-        sel = self["myMenu"].l.getCurrentSelection()
+        sel = self["myMenu"].getCurrent()
         mode = sel and sel[1]
         if mode == "exit" or not fileExists(self.cfg):
             self.close(None)
@@ -124,7 +124,7 @@ class OrganizerNewmenu(Screen):
                 "ok": action, "cancel": self.close}, -2)
 
     def selected(self):
-        sel = self["Newmenu"].l.getCurrentSelection()
+        sel = self["Newmenu"].getCurrent()
         return sel[1] if sel else None
 
     def _edit(self, func, done_text):
