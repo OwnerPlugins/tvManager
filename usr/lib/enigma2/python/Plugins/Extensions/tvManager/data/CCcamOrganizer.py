@@ -16,18 +16,36 @@ from . import _
 
 DEFAULT_CFG = "/etc/CCcam.cfg"
 ACTIVE = ("C:", "C :")
-DELETED = ("#!C:", "#!C :")
+DELETED = ("#!C:", "#!C :", "#C:")  # "#C:": disabled in the line editor
 FAKE = ("#FC:", "#FC :")
 
 
+def readConfigFile(cfg):
+    """text and encoding: old configuration files are often not UTF-8"""
+    with open(cfg, "rb") as f:
+        content = f.read()
+    try:
+        content, encoding = content.decode("UTF-8"), "UTF-8"
+    except UnicodeDecodeError:
+        content, encoding = content.decode("ISO-8859-1"), "ISO-8859-1"
+    return content.replace("\r\n", "\n").replace("\r", "\n"), encoding
+
+
+def writeConfigFile(cfg, content, encoding="UTF-8"):
+    try:
+        content = content.encode(encoding)
+    except UnicodeEncodeError:
+        content = content.encode("UTF-8")
+    with open(cfg, "wb") as f:
+        f.write(content)
+
+
 def _read(cfg):
-    with open(cfg, "r") as f:
-        return f.readlines()
+    return readConfigFile(cfg)[0].splitlines(True)
 
 
 def _write(cfg, lines):
-    with open(cfg, "w") as f:
-        f.writelines(lines)
+    writeConfigFile(cfg, "".join(lines), readConfigFile(cfg)[1])
 
 
 def _swap_prefix(line, old_prefixes, new_prefix):

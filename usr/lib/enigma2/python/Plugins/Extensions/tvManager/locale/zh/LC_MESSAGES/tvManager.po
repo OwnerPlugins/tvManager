@@ -1,32 +1,86 @@
-msgid ""
-msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-11-20 20:50+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Chinese\nLanguage: zh\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
-
 # tvManager translations
-# Copyright (C) 2026 Lululla Team
-#
-msgid "%s ( %s Cards )"
-msgstr "%s（%s 卡）"
+msgid ""
+msgstr ""
+"Project-Id-Version: tvManager\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 
-msgid "%s Info - Configuration"
-msgstr "%s 信息 - 配置"
+msgid "\tProvid:"
+msgstr "\t提供："
 
-msgid "%s Info - Main Menu"
-msgstr "%s 信息 - 主菜单"
+msgid "\n All Caid:"
+msgstr ""
+
+msgid "\nSTOPPED FINDING FAKES \n\nREVERTED BACK TO INITIAL STATUS"
+msgstr ""
+
+msgid " and"
+msgstr ""
+
+msgid "%s\n\n%s\n%s\n\nPrio entry\n%s"
+msgstr ""
+
+msgid "%s did not start: look at its script and its configuration"
+msgstr ""
+
+msgid "%s does not exist"
+msgstr ""
+
+msgid "%s is as new, the old one is in .bak"
+msgstr ""
+
+msgid "%s is running"
+msgstr ""
+
+msgid "%s is still running"
+msgstr ""
+
+msgid "%s is stopped"
+msgstr ""
+
+msgid "%s not available:\n%s"
+msgstr ""
 
 msgid "%s restarted successfully!"
 msgstr "%s 重新启动成功！"
 
+msgid "%s: IP address"
+msgstr ""
+
+msgid "%s: address from its own configuration"
+msgstr ""
+
+msgid "%s: password"
+msgstr ""
+
+msgid "%s: port"
+msgstr ""
+
+msgid "%s: refresh (seconds)"
+msgstr ""
+
+msgid "%s: user"
+msgstr ""
+
 msgid "(Active)"
 msgstr "（积极的）"
-
-msgid "(All readers)"
-msgstr "（全体读者）"
 
 msgid "(Not running)"
 msgstr "（未运行）"
 
-msgid "(Show only reader) (%s)"
-msgstr "（仅显示读者）(%s)"
+msgid "0-9, CH+ / CH-: hops    OK: servers"
+msgstr ""
+
+msgid "0: softcam keys\n1: CCcam info\n2: OSCam info\n3: NCam info\n4: create a backup\n5: restore a backup\n6: cleanup\n7: OSCam Tivusat codes\n8: this guide\n9: restart the GUI"
+msgstr ""
+
+msgid "<no capabilities found>"
+msgstr ""
+
+msgid "<no log found>"
+msgstr ""
 
 msgid "About"
 msgstr "关于"
@@ -36,6 +90,15 @@ msgstr "激活"
 
 msgid "Activate Insert line in Config File:"
 msgstr "激活配置文件中的插入行："
+
+msgid "Active"
+msgstr ""
+
+msgid "Active (image)"
+msgstr ""
+
+msgid "Active (other)"
+msgstr ""
 
 msgid "Active clients"
 msgstr "活跃客户"
@@ -49,11 +112,26 @@ msgstr "添加新的 CCcam 线"
 msgid "Add new NewCamd line"
 msgstr "添加新的 NewCamd 行"
 
+msgid "Added to %s: restart the cam"
+msgstr ""
+
 msgid "Address"
 msgstr "地址"
 
+msgid "Address, port and password are read from the configuration of the cam. In the settings you can write them by hand, for a cam on another receiver too."
+msgstr ""
+
+msgid "Adds your server to the file of the cam"
+msgstr ""
+
+msgid "After a restore, restart the cam to use the files."
+msgstr ""
+
 msgid "All"
 msgstr "全部"
+
+msgid "An error about libssl or libcrypto means that the cam wants another version of OpenSSL than the one of the image."
+msgstr ""
 
 msgid "An error occurred in the green function."
 msgstr "绿色函数发生错误。"
@@ -61,14 +139,14 @@ msgstr "绿色函数发生错误。"
 msgid "An unexpected error occurred: %s"
 msgstr "发生意外错误：%s"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask all caid"
 msgstr "询问所有 caid"
 
 msgid "Ask for the selection caid"
 msgstr "询问选型caid"
-
-msgid "Automatically update Client/Server View?"
-msgstr "自动更新客户端/服务器视图？"
 
 msgid "Available shares:"
 msgstr "可用股票："
@@ -76,11 +154,17 @@ msgstr "可用股票："
 msgid "Back"
 msgstr "后退"
 
+msgid "Backup"
+msgstr ""
+
 msgid "Backup failed!"
 msgstr "备份失败！"
 
 msgid "Backup restoration failed!"
 msgstr "备份恢复失败！"
+
+msgid "Backup restored successfully!\nRestored files:\n- %s"
+msgstr ""
 
 msgid "CCPrioMaker Settings"
 msgstr "CCPrioMaker 设置"
@@ -105,6 +189,9 @@ msgstr "CCcam信息"
 
 msgid "CCcam Info %s"
 msgstr "CCcam 信息 %s"
+
+msgid "CCcam Info %s\nby AliAbdul %s\n\nrecoded from Lululla\n\nThis screen shows you the status of CCcam."
+msgstr ""
 
 msgid "CCcam Info Config"
 msgstr "CCcam信息配置"
@@ -136,20 +223,17 @@ msgstr "CCcam 分享信息"
 msgid "CCcam Shares Info"
 msgstr "CCcam 股票信息"
 
+msgid "CCcam lines"
+msgstr ""
+
 msgid "CCcam.cfg Basic Line Editor"
 msgstr "CCcam.cfg 基本行编辑器"
 
-msgid "CaID:"
-msgstr "钙ID："
-
-msgid "Caid"
-msgstr "凯德"
+msgid "CaID: "
+msgstr ""
 
 msgid "Caid:"
 msgstr "凯德："
-
-msgid "Caid:Srvid"
-msgstr "凯德：斯维德"
 
 msgid "Cam Download"
 msgstr "凸轮下载"
@@ -157,11 +241,11 @@ msgstr "凸轮下载"
 msgid "Cancel"
 msgstr "取消"
 
-msgid "Card info (CCcam-Reader)"
-msgstr "卡信息（CCcam-Reader）"
+msgid "Capabilities"
+msgstr ""
 
-msgid "Cards:"
-msgstr "牌："
+msgid "Cards: "
+msgstr ""
 
 msgid "Cards: 0"
 msgstr "卡牌：0"
@@ -172,29 +256,23 @@ msgstr "卡系列"
 msgid "Channel"
 msgstr "渠道"
 
-msgid "Channel Name"
-msgstr "频道名称"
-
 msgid "Check Emm Send"
 msgstr "检查 Emm 发送"
 
-msgid "Choose CCcam-Reader"
-msgstr "选择CCcam-Reader"
-
-msgid "Choose reader"
-msgstr "选择读者"
+msgid "Chosen cam"
+msgstr ""
 
 msgid "Cleanup error: %s"
 msgstr "清理错误：%s"
 
-msgid "Client %s-%s"
-msgstr "客户端 %s-%s"
+msgid "Cleanup system"
+msgstr ""
 
 msgid "Clients"
 msgstr "客户"
 
-msgid "Close"
-msgstr "关闭"
+msgid "Colours of the list"
+msgstr ""
 
 msgid "Configfile %s saved."
 msgstr "配置文件 %s 已保存。"
@@ -202,8 +280,11 @@ msgstr "配置文件 %s 已保存。"
 msgid "Connected clients"
 msgstr "已连接的客户端"
 
-msgid "Connected:"
-msgstr "已连接："
+msgid "Connected: "
+msgstr ""
+
+msgid "Connecting..."
+msgstr ""
 
 msgid "Content"
 msgstr "内容"
@@ -219,6 +300,9 @@ msgstr "无法保存配置文件 %s！错误：%s"
 
 msgid "Could not save the config file! Error: %s"
 msgstr "无法保存配置文件！错误：%s"
+
+msgid "Create backup"
+msgstr ""
 
 msgid "Current time"
 msgstr "当前时间"
@@ -241,6 +325,15 @@ msgstr "删除失败！"
 msgid "Deleted %s!"
 msgstr "已删除%s！"
 
+msgid "Disable"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Distance from the edge"
+msgstr ""
+
 msgid "Do you install this plugin ?"
 msgstr "你安装这个插件了吗？"
 
@@ -250,26 +343,26 @@ msgstr "您想删除吗？"
 msgid "Do you want to restart Gui Interface?"
 msgstr "是否要重新启动 GUI 界面？"
 
+msgid "Done"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid "ECM / load balancing"
+msgstr ""
+
 msgid "ECM file empty"
 msgstr "ECM 文件为空"
+
+msgid "ECM info"
+msgstr ""
 
 msgid "ECM read error"
 msgstr "ECM读取错误"
 
-msgid "Ecm Info"
-msgstr "ECM信息"
-
-msgid "Ecm Statistics"
-msgstr "细胞外基质统计"
-
-msgid "Ecm Time"
-msgstr "ECM时间"
-
-msgid "Ecm avg"
-msgstr "平均ECM"
-
-msgid "Ecm last"
-msgstr "最后的ECM"
+msgid "ECM time"
+msgstr ""
 
 msgid "Edit"
 msgstr "编辑"
@@ -280,23 +373,20 @@ msgstr "编辑一个 caid"
 msgid "Emm Info"
 msgstr "紧急信息"
 
+msgid "Enable"
+msgstr ""
+
 msgid "Entitlements"
 msgstr "权利"
+
+msgid "Entitlements for '%s'"
+msgstr ""
 
 msgid "Error"
 msgstr "错误"
 
 msgid "Error getting resource information"
 msgstr "获取资源信息时出错"
-
-msgid "Error loading system info:"
-msgstr "加载系统信息时出错："
-
-msgid "Error loading system information:"
-msgstr "加载系统信息时出错："
-
-msgid "Error opening cam info: %s"
-msgstr "打开凸轮信息时出错：%s"
 
 msgid "Error processing HTML!"
 msgstr "处理 HTML 时出错！"
@@ -313,6 +403,9 @@ msgstr "停止 %s 时出错！"
 msgid "Error while editing configuration: %s"
 msgstr "编辑配置时出错：%s"
 
+msgid "Error: read the text"
+msgstr ""
+
 msgid "Exit"
 msgstr "出口"
 
@@ -322,8 +415,20 @@ msgstr "扩展股份"
 msgid "Failed to revert file: %s"
 msgstr "无法恢复文件：%s"
 
+msgid "File of"
+msgstr ""
+
+msgid "Fill in all the fields, without spaces"
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
 msgid "Find Fakes"
 msgstr "查找假货"
+
+msgid "First steps"
+msgstr ""
 
 msgid "Force Update"
 msgstr "强制更新"
@@ -334,8 +439,14 @@ msgstr "空闲内存"
 msgid "Free memory:"
 msgstr "空闲内存："
 
+msgid "Free space"
+msgstr ""
+
 msgid "Free:"
 msgstr "自由的："
+
+msgid "GREEN: start %s"
+msgstr ""
 
 msgid "General"
 msgstr "一般的"
@@ -346,32 +457,62 @@ msgstr "获取链接"
 msgid "Getting the list, please wait ..."
 msgstr "正在获取列表，请稍等..."
 
+msgid "GitHub cannot be reached"
+msgstr ""
+
+msgid "Green: started by tvManager and running."
+msgstr ""
+
+msgid "Grey: installed, not running."
+msgstr ""
+
+msgid "Guide"
+msgstr ""
+
 msgid "Help"
 msgstr "帮助"
 
-msgid "Hops"
-msgstr "酒花"
+msgid "Hide"
+msgstr ""
 
 msgid "Hops:"
 msgstr "酒花："
 
-msgid "Hostname:"
-msgstr "主机名："
-
-msgid "IP Address"
-msgstr "IP地址"
-
-msgid "IP address"
-msgstr "IP地址"
+msgid "Hostname: "
+msgstr ""
 
 msgid "IP address / host"
 msgstr "IP地址/主机"
 
-msgid "Idle Time:"
-msgstr "空闲时间："
+msgid "Idle Time: "
+msgstr ""
 
 msgid "If Active: Download/Reset Server Config"
 msgstr "如果处于活动状态：下载/重置服务器配置"
+
+msgid "If a cam does not start"
+msgstr ""
+
+msgid "If it does not connect: check that [webif] has httpport, and 127.0.0.1 in httpallowed."
+msgstr ""
+
+msgid "If there is no cam, press YELLOW to download one."
+msgstr ""
+
+msgid "If you need only one, switch off the one of the image in its softcam manager."
+msgstr ""
+
+msgid "Image"
+msgstr ""
+
+msgid "Information"
+msgstr ""
+
+msgid "Information and updates"
+msgstr ""
+
+msgid "Install %s?"
+msgstr ""
 
 msgid "Install Cam first!!!"
 msgstr "首先安装摄像头！！！"
@@ -379,17 +520,32 @@ msgstr "首先安装摄像头！！！"
 msgid "Install developer update (%s)?"
 msgstr "安装开发者更新（%s）？"
 
+msgid "Install the version of GitHub (%s) again?"
+msgstr ""
+
+msgid "Installing %s\nPlease Wait..."
+msgstr ""
+
+msgid "Installing Softcam Keys\nPlease Wait..."
+msgstr ""
+
 msgid "Invalid HTML content!"
 msgstr "HTML 内容无效！"
 
 msgid "Invalid URL!"
 msgstr "无效网址！"
 
-msgid "Last Req."
-msgstr "最后的要求。"
+msgid "Invalid download URL:\n%s"
+msgstr ""
 
-msgid "Last used share:"
-msgstr "最后使用的分享："
+msgid "It saves the configuration of CCcam, OSCam and NCam, SoftCam.Key and the chosen cam in /etc/tvManager/backup. The last 10 are kept."
+msgstr ""
+
+msgid "Keys"
+msgstr ""
+
+msgid "Last used share: "
+msgstr ""
 
 msgid "Load"
 msgstr "加载"
@@ -397,14 +553,29 @@ msgstr "加载"
 msgid "Local box"
 msgstr "本地盒子"
 
+msgid "Local list"
+msgstr ""
+
 msgid "Location"
 msgstr "地点"
 
 msgid "Log"
 msgstr "日志"
 
-msgid "Log %s-%s"
-msgstr "记录 %s-%s"
+msgid "Log of %s"
+msgstr ""
+
+msgid "Login / idle"
+msgstr ""
+
+msgid "Look at the version: the cam must be built for the processor of this receiver. INFO shows the architecture."
+msgstr ""
+
+msgid "Look for updates when it opens"
+msgstr ""
+
+msgid "Looking for updates..."
+msgstr ""
 
 msgid "MENU EMM / SERVER CLINE"
 msgstr "菜单 EMM / 服务器线路"
@@ -415,26 +586,35 @@ msgstr "最大下降 +"
 msgid "Maxdown -"
 msgstr "最大下降 -"
 
-msgid "Maxdown:"
-msgstr "最大下降："
+msgid "Maxdown: "
+msgstr ""
 
 msgid "Menu config"
 msgstr "菜单配置"
 
+msgid "My server and EMM"
+msgstr ""
+
 msgid "Name"
 msgstr "姓名"
-
-msgid "Ncam not running - start Cam to obtain information."
-msgstr "Ncam 未运行 - 启动 Cam 以获取信息。"
 
 msgid "New"
 msgstr "新的"
 
-msgid "New profile:"
-msgstr "新个人资料："
+msgid "New profile: "
+msgstr ""
+
+msgid "New version %s available"
+msgstr ""
 
 msgid "New version %s available - press INFO to update"
 msgstr "新版本 %s 可用 - 按 INFO 进行更新"
+
+msgid "New version %s is available\n\nChangelog: %s\n\nPress yellow button to update."
+msgstr ""
+
+msgid "New version %s is available.\n\nChangelog: %s \n\nInstall now?"
+msgstr ""
 
 msgid "NewCamd"
 msgstr "新相机"
@@ -445,8 +625,8 @@ msgstr "无 ECM（清除通道或凸轮未解码）"
 msgid "No ECM data"
 msgstr "无 ECM 数据"
 
-msgid "No ECM info is currently available. This is only available while decrypting."
-msgstr "目前没有可用的 ECM 信息。这仅在解密时可用。"
+msgid "No ECM info is currently available."
+msgstr ""
 
 msgid "No active cam to restart!"
 msgstr "没有活动摄像头，无法重新启动！"
@@ -454,14 +634,29 @@ msgstr "没有活动摄像头，无法重新启动！"
 msgid "No backups available!"
 msgstr "没有可用的备份！"
 
+msgid "No cam installed: press YELLOW to download one"
+msgstr ""
+
 msgid "No card inserted!"
 msgstr "没有插卡！"
 
 msgid "No default file for %s"
 msgstr "%s 没有默认文件"
 
+msgid "No ecm.info file found. The softcam only creates it while an encrypted channel is decoded."
+msgstr ""
+
+msgid "No entitlements for '%s'"
+msgstr ""
+
 msgid "No softcams available!"
 msgstr "没有可用的软摄像头！"
+
+msgid "No statistics yet"
+msgstr ""
+
+msgid "No tvManager camscript for the current cam."
+msgstr ""
 
 msgid "No valid backups found!"
 msgstr "找不到有效的备份！"
@@ -469,29 +664,56 @@ msgstr "找不到有效的备份！"
 msgid "NodeID"
 msgstr "节点ID"
 
-msgid "NodeID:"
-msgstr "节点ID："
+msgid "NodeID: "
+msgstr ""
+
+msgid "Not running"
+msgstr ""
 
 msgid "Nothing to show"
 msgstr "没有什么可显示的"
 
+msgid "Number Key Shortcuts:\n            0 - Update Softcam Keys\n            1 - CCcam Info\n            2 - OSCam Info\n            3 - NCam Info\n            4 - Create Backup\n            5 - Restore Backup\n            6 - Cleanup System\n            7 - Update OSCam Codes\n            8 - This Help\n            Press OK to close"
+msgstr ""
+
 msgid "OK"
 msgstr "好的"
 
-msgid "Oscam not running - start Cam to obtain information."
-msgstr "Oscam 未运行 - 启动 Cam 以获取信息。"
+msgid "OK or GREEN starts the cam under the cursor. If another cam of tvManager is running it is stopped first. If the cam is already running it is restarted."
+msgstr ""
+
+msgid "OK: Entitlements   MENU: more"
+msgstr ""
+
+msgid "OK: cards of the server"
+msgstr ""
+
+msgid "OK: details"
+msgstr ""
+
+msgid "OK: details    MENU: ECM, statistics, settings"
+msgstr ""
+
+msgid "OK: download and install"
+msgstr ""
+
+msgid "OK: start    MENU: backup, keys, settings    INFO"
+msgstr ""
+
+msgid "OK: start or restart\nRED: stop\nGREEN: start or restart\nYELLOW: download\nBLUE: information about the running cam\nMENU: all the commands\nINFO: this receiver and updates"
+msgstr ""
+
+msgid "OSCam and NCam information"
+msgstr ""
 
 msgid "Password"
 msgstr "密码"
 
-msgid "Password (httpwd)"
-msgstr "密码（httpwd）"
+msgid "Pause"
+msgstr ""
 
 msgid "Peak load (max queued requests per workerthread)"
 msgstr "峰值负载（每个工作线程的最大排队请求）"
-
-msgid "Pid"
-msgstr "PID"
 
 msgid "Please Reset - No File CFG"
 msgstr "请重置 - 无文件 CFG"
@@ -501,6 +723,21 @@ msgstr "请选择..."
 
 msgid "Please select a line to edit or select add to create new line."
 msgstr "请选择要编辑的行或选择“添加”以创建新行。"
+
+msgid "Please wait..\nRESTART CAM"
+msgstr ""
+
+msgid "Please wait..\nSTART UP CAM"
+msgstr ""
+
+msgid "Please wait..\nSTOP & RESTART CAM"
+msgstr ""
+
+msgid "Please wait..\nSTOP CAM"
+msgstr ""
+
+msgid "Please wait..."
+msgstr ""
 
 msgid "Port"
 msgstr "港口"
@@ -517,11 +754,11 @@ msgstr "协议"
 msgid "Provider"
 msgstr "提供者"
 
-msgid "Provider Name:"
-msgstr "提供商名称："
+msgid "Provider Name: "
+msgstr ""
 
-msgid "Provider:"
-msgstr "提供商："
+msgid "Provider: "
+msgstr ""
 
 msgid "Providers"
 msgstr "供应商"
@@ -529,23 +766,32 @@ msgstr "供应商"
 msgid "Providers:"
 msgstr "提供商："
 
+msgid "QUICK HELP - SOFTCOM MANAGER\n            SHORTCUT KEYS:\n            0-Keys Update  1-CCcam Info\n            2-OSCam Info   3-NCam Info\n            4-Create Bkp   5-Restore Bkp\n            6-Cleanup      7-Update OSCam Codes\n            8-This Help    9-Restart GUI\n\n            CONFIG PATHS:\n            CCcam: /etc/CCcam.cfg\n            OScam: /etc/tuxbox/config/oscam.server\n            NCam: /etc/tuxbox/config/ncam.server\n            Keys: /usr/keys/SoftCam.Key\n\n            BLUE BUTTON: Opens active cam info\n            GREEN: Start/Restart cam\n            RED: Stop cam\n            YELLOW: Download cams"
+msgstr ""
+
 msgid "Quick restart %s?"
 msgstr "快速重启%s？"
 
-msgid "Read Userdata from %s.conf"
-msgstr "从 %s.conf 读取用户数据"
+msgid "RED stops it. The cam you chose is started again when the receiver starts."
+msgstr ""
 
-msgid "Reader"
-msgstr "读者"
+msgid "Reader statistics"
+msgstr ""
 
-msgid "Reader Statistics"
-msgstr "读者统计"
+msgid "Reading..."
+msgstr ""
 
-msgid "Reader/User"
-msgstr "读者/用户"
+msgid "Receiver"
+msgstr ""
 
 msgid "Recover Peer"
 msgstr "恢复对等"
+
+msgid "Red: it is the chosen cam, but it is not running. Look at its script and at its configuration."
+msgstr ""
+
+msgid "Reinstall"
+msgstr ""
 
 msgid "Remote box"
 msgstr "遥控盒"
@@ -568,11 +814,11 @@ msgstr "重命名为："
 msgid "Renamed %s!"
 msgstr "已重命名%s！"
 
+msgid "Replace %s with the default file?\nThe servers written in it are lost."
+msgstr ""
+
 msgid "Reset"
 msgstr "重置"
-
-msgid "Reshare"
-msgstr "转发"
 
 msgid "Reshare:"
 msgstr "分享："
@@ -583,6 +829,15 @@ msgstr "资源"
 msgid "Restart"
 msgstr "重新启动"
 
+msgid "Restart %s"
+msgstr ""
+
+msgid "Restart %s?"
+msgstr ""
+
+msgid "Restart GUI"
+msgstr ""
+
 msgid "Restart GUI?"
 msgstr "重新启动图形界面？"
 
@@ -592,8 +847,26 @@ msgstr "重新启动错误：%s"
 msgid "Restart softcam to apply restored configuration?"
 msgstr "重新启动 Softcam 以应用恢复的配置？"
 
+msgid "Restarting %s..."
+msgstr ""
+
+msgid "Restore backup"
+msgstr ""
+
+msgid "Restore backup '%s'?\nThis will overwrite current configurations."
+msgstr ""
+
+msgid "Resume"
+msgstr ""
+
 msgid "Running cams"
 msgstr "跑步摄像头"
+
+msgid "SYSTEM INFORMATION\n                CPU Arch: %s\n                Platform: %s\n                Python: %s\n                LibSSL: %s\n                Image: %s"
+msgstr ""
+
+msgid "SYSTEM RESOURCES\n                Architecture: %s\n                Python: %s\n                Memory: %s\n                Disk: %s\n                ACTIVE CAM: %s"
+msgstr ""
 
 msgid "Save"
 msgstr "节省"
@@ -628,17 +901,17 @@ msgstr "选择要恢复的备份："
 msgid "Send EMM to Tivusat card"
 msgstr "将 EMM 发送到 Tivusat 卡"
 
+msgid "Send the Tivusat EMM to your card through OSCam?\n(OSCam with webif must be running)"
+msgstr ""
+
 msgid "Server"
 msgstr "服务器"
-
-msgid "Server %s-%s"
-msgstr "服务器 %s-%s"
 
 msgid "Server Config"
 msgstr "服务器配置"
 
-msgid "Server Copy in"
-msgstr "服务器复制入"
+msgid "Server Copy in "
+msgstr ""
 
 msgid "Server Link"
 msgstr "服务器链接"
@@ -658,9 +931,6 @@ msgstr "服务器网址，即 012.345.678.900"
 msgid "Server Username"
 msgstr "服务器用户名"
 
-msgid "Server:"
-msgstr "服务器："
-
 msgid "Servers"
 msgstr "服务器"
 
@@ -673,8 +943,11 @@ msgstr "服务"
 msgid "Set as UNIQUE PEER"
 msgstr "设置为唯一同行"
 
-msgid "Setup"
-msgstr "设置"
+msgid "Settings"
+msgstr ""
+
+msgid "Setup (manual IP / user)"
+msgstr ""
 
 msgid "Share View"
 msgstr "分享视图"
@@ -682,20 +955,26 @@ msgstr "分享视图"
 msgid "Shares"
 msgstr "股份"
 
-msgid "Show Clients"
-msgstr "展示客户"
-
-msgid "Show Ecm info"
-msgstr "显示 ECM 信息"
+msgid "Show %s"
+msgstr ""
 
 msgid "Show Log"
 msgstr "显示日志"
 
-msgid "Show Readers/Proxies"
-msgstr "显示读者/代理"
+msgid "Show all"
+msgstr ""
+
+msgid "Show only the lines with this text"
+msgstr ""
+
+msgid "Side of the panel"
+msgstr ""
 
 msgid "Softcam Manager"
 msgstr "软摄像机管理器"
+
+msgid "Softcam Manager by Lululla\nV.%s\nInstall Cam Software\nForum Support www.corvoboys.org\n"
+msgstr ""
 
 msgid "Softcam restarted with new configuration!"
 msgstr "Softcam 以新配置重新启动！"
@@ -703,14 +982,35 @@ msgstr "Softcam 以新配置重新启动！"
 msgid "Start"
 msgstr "开始"
 
+msgid "Start %s"
+msgstr ""
+
+msgid "Start its script from telnet to read the error, for example:\n/usr/camscript/NAME.sh cam_up"
+msgstr ""
+
+msgid "Starting %s..."
+msgstr ""
+
+msgid "Statistics"
+msgstr ""
+
 msgid "Status"
 msgstr "地位"
 
 msgid "Stop"
 msgstr "停止"
 
+msgid "Stop %s"
+msgstr ""
+
+msgid "Stop %s?"
+msgstr ""
+
 msgid "Stop Finding Fakes"
 msgstr "停止寻找假货"
+
+msgid "Stopping %s..."
+msgstr ""
 
 msgid "Switch config"
 msgstr "开关配置"
@@ -718,11 +1018,14 @@ msgstr "开关配置"
 msgid "System"
 msgstr "系统"
 
+msgid "System Resources:\n                Memory Used: %s\n                CPU Load: %s\n                Disk: %s\n                Cam Resources: %s\n                Press OK to close"
+msgstr ""
+
 msgid "System cleanup completed!"
 msgstr "系统清理完成！"
 
-msgid "System:"
-msgstr "系统："
+msgid "System: "
+msgstr ""
 
 msgid "Temporarily DELETED"
 msgstr "暂时删除"
@@ -730,11 +1033,23 @@ msgstr "暂时删除"
 msgid "The DES key must have 28 hex digits."
 msgstr "DES 密钥必须有 28 个十六进制数字。"
 
+msgid "The image and tvManager can each start a cam. Two OSCam work together only if they have different folders and different ports: httpport, and the ports of the protocols."
+msgstr ""
+
+msgid "The list shows the cams found in /usr/camscript, one script for each cam."
+msgstr ""
+
+msgid "The numbers work also in the main screen"
+msgstr ""
+
+msgid "The same screen for both: readers, clients, log and memory. OK on a reader shows its entitlements, BLUE the whole log, MENU the ECM, the statistics and the settings."
+msgstr ""
+
+msgid "This cam is managed by the image, not by tvManager"
+msgstr ""
+
 msgid "This plugin shows you the status of your CCcam"
 msgstr "该插件会显示 CCcam 的状态"
-
-msgid "Total"
-msgstr "全部的"
 
 msgid "Total cards:"
 msgstr "卡片总数："
@@ -748,17 +1063,26 @@ msgstr "处理的客户总数 emm"
 msgid "Total:"
 msgstr "全部的："
 
+msgid "Try again"
+msgstr ""
+
 msgid "Try again later ..."
 msgstr "稍后再试..."
 
-msgid "Type:"
-msgstr "类型："
+msgid "Two cams together"
+msgstr ""
+
+msgid "Type: "
+msgstr ""
 
 msgid "UNDELETED"
 msgstr "未删除"
 
 msgid "Unknow Image!"
 msgstr "不知道图片！"
+
+msgid "Unknown package type:\n%s"
+msgstr ""
 
 msgid "Update"
 msgstr "更新"
@@ -769,8 +1093,11 @@ msgstr "更新中止！"
 msgid "Update OSCam Tivusat codes"
 msgstr "更新 OSCam Tivusat 代码"
 
-msgid "Update interval (in seconds)"
-msgstr "更新间隔（以秒为单位）"
+msgid "Update Softcam Keys"
+msgstr ""
+
+msgid "Update script not found!\nPath: %s"
+msgstr ""
 
 msgid "Upgrading..."
 msgstr "正在升级..."
@@ -781,8 +1108,8 @@ msgstr "上跳+"
 msgid "Uphops -"
 msgstr "乌普普斯 -"
 
-msgid "Uphops:"
-msgstr "上跳："
+msgid "Uphops: "
+msgstr ""
 
 msgid "Uptime"
 msgstr "正常运行时间"
@@ -790,17 +1117,17 @@ msgstr "正常运行时间"
 msgid "Used:"
 msgstr "用过的："
 
+msgid "User"
+msgstr ""
+
 msgid "Username"
 msgstr "用户名"
 
-msgid "Username (httpuser)"
-msgstr "用户名（http用户）"
+msgid "Using old profile: "
+msgstr ""
 
-msgid "Using old profile:"
-msgstr "使用旧配置文件："
-
-msgid "Version:"
-msgstr "版本："
+msgid "Version: "
+msgstr ""
 
 msgid "Wait please..."
 msgstr "请稍等..."
@@ -811,26 +1138,32 @@ msgstr "写"
 msgid "Write-Debug"
 msgstr "写调试"
 
+msgid "Yellow: running, but started by the softcam manager of the image. tvManager shows it and does not touch it."
+msgstr ""
+
 msgid "You have the latest version!"
 msgstr "你已经是最新版本了！"
-
-msgid "\tProvid:"
-msgstr "\t提供："
 
 msgid "address:"
 msgstr "地址："
 
-msgid "and"
-msgstr "和"
+msgid "blue"
+msgstr ""
 
 msgid "caid:"
 msgstr "蔡德："
+
+msgid "camscript exit code %s"
+msgstr ""
 
 msgid "card"
 msgstr "卡片"
 
 msgid "card reader"
 msgstr "读卡器"
+
+msgid "clients"
+msgstr ""
 
 msgid "close share view"
 msgstr "关闭共享视图"
@@ -850,8 +1183,14 @@ msgstr "找不到 emm_sender.sh"
 msgid "get the cards' server"
 msgstr "获取卡的服务器"
 
+msgid "green"
+msgstr ""
+
 msgid "handled"
 msgstr "处理过"
+
+msgid "hidden"
+msgstr ""
 
 msgid "hops:"
 msgstr "酒花："
@@ -862,17 +1201,65 @@ msgstr "将 uphop 增加 1"
 msgid "info"
 msgstr "信息"
 
+msgid "left"
+msgstr ""
+
+msgid "left / right: change    OK: keyboard"
+msgstr ""
+
+msgid "left / right: page   up / down: topic"
+msgstr ""
+
+msgid "memory"
+msgstr ""
+
+msgid "no card"
+msgstr ""
+
 msgid "no or unknown card inserted"
 msgstr "未插入或未知卡插入"
 
+msgid "none"
+msgstr ""
+
+msgid "offline"
+msgstr ""
+
+msgid "online"
+msgstr ""
+
 msgid "pid:"
 msgstr "进程号："
+
+msgid "please wait"
+msgstr ""
 
 msgid "provid:"
 msgstr "提供："
 
 msgid "provider:"
 msgstr "提供者："
+
+msgid "readers"
+msgstr ""
+
+msgid "red"
+msgstr ""
+
+msgid "reshare %s"
+msgstr ""
+
+msgid "right"
+msgstr ""
+
+msgid "running"
+msgstr ""
+
+msgid "running cams"
+msgstr ""
+
+msgid "running for"
+msgstr ""
 
 msgid "share:"
 msgstr "分享："
@@ -910,11 +1297,30 @@ msgstr "使用 uphop 8 显示卡片"
 msgid "show cards with uphop 9"
 msgstr "使用 uphop 9 显示卡片"
 
+msgid "shown"
+msgstr ""
+
+msgid "stopped"
+msgstr ""
+
 msgid "system:"
 msgstr "系统："
+
+msgid "tvManager %s is available (installed: %s).\n\n%s\n\nInstall now?"
+msgstr ""
+
+msgid "tvManager by Lululla. First skin by MMark. Cams of the online list by Levi45."
+msgstr ""
+
+msgid "up / down: topic"
+msgstr ""
 
 msgid "using:"
 msgstr "使用："
 
 msgid "xLine"
 msgstr "线"
+
+msgid "yellow"
+msgstr ""
+

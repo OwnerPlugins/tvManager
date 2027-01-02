@@ -1,32 +1,80 @@
-msgid ""
-msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-11-20 20:30+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Indonesian <tp-id@googlegroups.com>\nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
-
 # tvManager translations
-# Copyright (C) 2026 Lululla Team
-#
-msgid "%s ( %s Cards )"
-msgstr "%s ( %s Kartu )"
+msgid ""
+msgstr ""
+"Project-Id-Version: tvManager\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 
-msgid "%s Info - Configuration"
-msgstr "%s Info - Konfigurasi"
+msgid "\tProvid:"
+msgstr ""
 
-msgid "%s Info - Main Menu"
-msgstr "%s Info - Menu Utama"
+msgid "\n All Caid:"
+msgstr ""
+
+msgid "\nSTOPPED FINDING FAKES \n\nREVERTED BACK TO INITIAL STATUS"
+msgstr ""
+
+msgid " and"
+msgstr ""
+
+msgid "%s\n\n%s\n%s\n\nPrio entry\n%s"
+msgstr ""
+
+msgid "%s did not start: look at its script and its configuration"
+msgstr ""
+
+msgid "%s does not exist"
+msgstr ""
+
+msgid "%s is as new, the old one is in .bak"
+msgstr ""
+
+msgid "%s is running"
+msgstr ""
+
+msgid "%s is still running"
+msgstr ""
+
+msgid "%s is stopped"
+msgstr ""
+
+msgid "%s not available:\n%s"
+msgstr ""
 
 msgid "%s restarted successfully!"
 msgstr "%s berhasil dimulai ulang!"
 
+msgid "%s: IP address"
+msgstr ""
+
+msgid "%s: address from its own configuration"
+msgstr ""
+
+msgid "%s: password"
+msgstr ""
+
+msgid "%s: port"
+msgstr ""
+
+msgid "%s: refresh (seconds)"
+msgstr ""
+
+msgid "%s: user"
+msgstr ""
+
 msgid "(Active)"
 msgstr "(Aktif)"
-
-msgid "(All readers)"
-msgstr "(Semua pembaca)"
 
 msgid "(Not running)"
 msgstr "(Tidak berjalan)"
 
-msgid "(Show only reader) (%s)"
-msgstr "(Tampilkan pembaca saja) (%s)"
+msgid "0-9, CH+ / CH-: hops    OK: servers"
+msgstr ""
+
+msgid "0: softcam keys\n1: CCcam info\n2: OSCam info\n3: NCam info\n4: create a backup\n5: restore a backup\n6: cleanup\n7: OSCam Tivusat codes\n8: this guide\n9: restart the GUI"
+msgstr ""
 
 msgid "<no capabilities found>"
 msgstr ""
@@ -43,6 +91,15 @@ msgstr "Mengaktifkan"
 msgid "Activate Insert line in Config File:"
 msgstr "Aktifkan Sisipkan baris di File Konfigurasi:"
 
+msgid "Active"
+msgstr ""
+
+msgid "Active (image)"
+msgstr ""
+
+msgid "Active (other)"
+msgstr ""
+
 msgid "Active clients"
 msgstr "Klien aktif"
 
@@ -55,11 +112,26 @@ msgstr "Tambahkan baris CCcam baru"
 msgid "Add new NewCamd line"
 msgstr "Tambahkan baris NewCamd baru"
 
+msgid "Added to %s: restart the cam"
+msgstr ""
+
 msgid "Address"
 msgstr "Alamat"
 
+msgid "Address, port and password are read from the configuration of the cam. In the settings you can write them by hand, for a cam on another receiver too."
+msgstr ""
+
+msgid "Adds your server to the file of the cam"
+msgstr ""
+
+msgid "After a restore, restart the cam to use the files."
+msgstr ""
+
 msgid "All"
 msgstr "Semua"
+
+msgid "An error about libssl or libcrypto means that the cam wants another version of OpenSSL than the one of the image."
+msgstr ""
 
 msgid "An error occurred in the green function."
 msgstr "Terjadi kesalahan pada fungsi hijau."
@@ -67,14 +139,14 @@ msgstr "Terjadi kesalahan pada fungsi hijau."
 msgid "An unexpected error occurred: %s"
 msgstr "Terjadi kesalahan tak terduga: %s"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask all caid"
 msgstr "Tanya semua caid"
 
 msgid "Ask for the selection caid"
 msgstr "Mintalah caid seleksi"
-
-msgid "Automatically update Client/Server View?"
-msgstr "Perbarui Tampilan Klien/Server secara otomatis?"
 
 msgid "Available shares:"
 msgstr "Saham yang tersedia:"
@@ -82,11 +154,17 @@ msgstr "Saham yang tersedia:"
 msgid "Back"
 msgstr "Kembali"
 
+msgid "Backup"
+msgstr ""
+
 msgid "Backup failed!"
 msgstr "Pencadangan gagal!"
 
 msgid "Backup restoration failed!"
 msgstr "Pemulihan cadangan gagal!"
+
+msgid "Backup restored successfully!\nRestored files:\n- %s"
+msgstr ""
 
 msgid "CCPrioMaker Settings"
 msgstr "Pengaturan CCPrioMaker"
@@ -111,6 +189,9 @@ msgstr "Info kamera CC"
 
 msgid "CCcam Info %s"
 msgstr "Info Kamera CC %s"
+
+msgid "CCcam Info %s\nby AliAbdul %s\n\nrecoded from Lululla\n\nThis screen shows you the status of CCcam."
+msgstr ""
 
 msgid "CCcam Info Config"
 msgstr "Konfigurasi Info CCcam"
@@ -142,20 +223,17 @@ msgstr "CCcam Bagikan Info"
 msgid "CCcam Shares Info"
 msgstr "CCcam Berbagi Info"
 
+msgid "CCcam lines"
+msgstr ""
+
 msgid "CCcam.cfg Basic Line Editor"
 msgstr "CCcam.cfg Editor Garis Dasar"
 
-msgid "CaID:"
-msgstr ""
-
-msgid "Caid"
+msgid "CaID: "
 msgstr ""
 
 msgid "Caid:"
 msgstr ""
-
-msgid "Caid:Srvid"
-msgstr "Caid: Tuan"
 
 msgid "Cam Download"
 msgstr "Unduh Kamera"
@@ -166,11 +244,8 @@ msgstr "Membatalkan"
 msgid "Capabilities"
 msgstr ""
 
-msgid "Card info (CCcam-Reader)"
-msgstr "Info kartu (Pembaca CCcam)"
-
-msgid "Cards:"
-msgstr "Kartu:"
+msgid "Cards: "
+msgstr ""
 
 msgid "Cards: 0"
 msgstr "Kartu: 0"
@@ -181,29 +256,23 @@ msgstr "Serial kartu"
 msgid "Channel"
 msgstr "Saluran"
 
-msgid "Channel Name"
-msgstr "Nama Saluran"
-
 msgid "Check Emm Send"
 msgstr "Periksa Emm Kirim"
 
-msgid "Choose CCcam-Reader"
-msgstr "Pilih Pembaca CCcam"
-
-msgid "Choose reader"
-msgstr "Pilih pembaca"
+msgid "Chosen cam"
+msgstr ""
 
 msgid "Cleanup error: %s"
 msgstr "Kesalahan pembersihan: %s"
 
-msgid "Client %s-%s"
-msgstr "Klien %s-%s"
+msgid "Cleanup system"
+msgstr ""
 
 msgid "Clients"
 msgstr "Klien"
 
-msgid "Close"
-msgstr "Menutup"
+msgid "Colours of the list"
+msgstr ""
 
 msgid "Configfile %s saved."
 msgstr "File konfigurasi %s disimpan."
@@ -211,12 +280,11 @@ msgstr "File konfigurasi %s disimpan."
 msgid "Connected clients"
 msgstr "Klien yang terhubung"
 
-msgid "Connected:"
-msgstr "Terhubung:"
+msgid "Connected: "
+msgstr ""
 
-#, fuzzy
 msgid "Connecting..."
-msgstr "Terhubung:"
+msgstr ""
 
 msgid "Content"
 msgstr "Isi"
@@ -232,6 +300,9 @@ msgstr "Tidak dapat menyimpan file konfigurasi %s! Kesalahan: %s"
 
 msgid "Could not save the config file! Error: %s"
 msgstr "Tidak dapat menyimpan file konfigurasi! Kesalahan: %s"
+
+msgid "Create backup"
+msgstr ""
 
 msgid "Current time"
 msgstr "Waktu saat ini"
@@ -254,6 +325,15 @@ msgstr "Penghapusan gagal!"
 msgid "Deleted %s!"
 msgstr "%s dihapus!"
 
+msgid "Disable"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Distance from the edge"
+msgstr ""
+
 msgid "Do you install this plugin ?"
 msgstr "Apakah Anda menginstal plugin ini?"
 
@@ -263,30 +343,26 @@ msgstr "Apakah Anda ingin menghapus?"
 msgid "Do you want to restart Gui Interface?"
 msgstr "Apakah Anda ingin memulai ulang Antarmuka Gui?"
 
+msgid "Done"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid "ECM / load balancing"
+msgstr ""
+
 msgid "ECM file empty"
 msgstr "File ECM kosong"
 
-#, fuzzy
 msgid "ECM info"
-msgstr "Info ECM CCcam"
+msgstr ""
 
 msgid "ECM read error"
 msgstr "Kesalahan pembacaan ECM"
 
-msgid "Ecm Info"
-msgstr "Info Ecm"
-
-msgid "Ecm Statistics"
-msgstr "Statistik Ecm"
-
-msgid "Ecm Time"
-msgstr "Waktu Ecm"
-
-msgid "Ecm avg"
-msgstr "Rata-rata Ecm"
-
-msgid "Ecm last"
-msgstr "Ecm terakhir"
+msgid "ECM time"
+msgstr ""
 
 msgid "Edit"
 msgstr "Sunting"
@@ -297,27 +373,20 @@ msgstr "Mengedit satu caid"
 msgid "Emm Info"
 msgstr ""
 
+msgid "Enable"
+msgstr ""
+
 msgid "Entitlements"
 msgstr "Hak"
 
-#, fuzzy
 msgid "Entitlements for '%s'"
-msgstr "Hak"
+msgstr ""
 
 msgid "Error"
 msgstr "Kesalahan"
 
 msgid "Error getting resource information"
 msgstr "Terjadi kesalahan saat mendapatkan informasi sumber daya"
-
-msgid "Error loading system info:"
-msgstr "Kesalahan saat memuat info sistem:"
-
-msgid "Error loading system information:"
-msgstr "Kesalahan saat memuat informasi sistem:"
-
-msgid "Error opening cam info: %s"
-msgstr "Kesalahan saat membuka info kamera: %s"
 
 msgid "Error processing HTML!"
 msgstr "Terjadi kesalahan saat memproses HTML!"
@@ -334,6 +403,9 @@ msgstr "Terjadi kesalahan saat menghentikan %s!"
 msgid "Error while editing configuration: %s"
 msgstr "Kesalahan saat mengedit konfigurasi: %s"
 
+msgid "Error: read the text"
+msgstr ""
+
 msgid "Exit"
 msgstr "KELUAR"
 
@@ -343,8 +415,20 @@ msgstr "Saham yang Diperluas"
 msgid "Failed to revert file: %s"
 msgstr "Gagal mengembalikan berkas: %s"
 
+msgid "File of"
+msgstr ""
+
+msgid "Fill in all the fields, without spaces"
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
 msgid "Find Fakes"
 msgstr "Temukan yang Palsu"
+
+msgid "First steps"
+msgstr ""
 
 msgid "Force Update"
 msgstr "Pembaruan Paksa"
@@ -354,6 +438,9 @@ msgstr "Memori bebas"
 
 msgid "Free memory:"
 msgstr "Memori bebas:"
+
+msgid "Free space"
+msgstr ""
 
 msgid "Free:"
 msgstr "Bebas:"
@@ -370,32 +457,62 @@ msgstr "Dapatkan Tautan"
 msgid "Getting the list, please wait ..."
 msgstr "Mendapatkan daftarnya, harap tunggu ..."
 
+msgid "GitHub cannot be reached"
+msgstr ""
+
+msgid "Green: started by tvManager and running."
+msgstr ""
+
+msgid "Grey: installed, not running."
+msgstr ""
+
+msgid "Guide"
+msgstr ""
+
 msgid "Help"
 msgstr "Membantu"
 
-msgid "Hops"
-msgstr "melompat"
+msgid "Hide"
+msgstr ""
 
 msgid "Hops:"
 msgstr "Hop:"
 
-msgid "Hostname:"
-msgstr "Nama host:"
-
-msgid "IP Address"
-msgstr "Alamat IP"
-
-msgid "IP address"
-msgstr "alamat IP"
+msgid "Hostname: "
+msgstr ""
 
 msgid "IP address / host"
 msgstr "Alamat IP/host"
 
-msgid "Idle Time:"
-msgstr "Waktu Menganggur:"
+msgid "Idle Time: "
+msgstr ""
 
 msgid "If Active: Download/Reset Server Config"
 msgstr "Jika Aktif: Unduh/Reset Konfigurasi Server"
+
+msgid "If a cam does not start"
+msgstr ""
+
+msgid "If it does not connect: check that [webif] has httpport, and 127.0.0.1 in httpallowed."
+msgstr ""
+
+msgid "If there is no cam, press YELLOW to download one."
+msgstr ""
+
+msgid "If you need only one, switch off the one of the image in its softcam manager."
+msgstr ""
+
+msgid "Image"
+msgstr ""
+
+msgid "Information"
+msgstr ""
+
+msgid "Information and updates"
+msgstr ""
+
+msgid "Install %s?"
+msgstr ""
 
 msgid "Install Cam first!!!"
 msgstr "Instal Kamera terlebih dahulu!!!"
@@ -403,17 +520,32 @@ msgstr "Instal Kamera terlebih dahulu!!!"
 msgid "Install developer update (%s)?"
 msgstr "Instal pembaruan pengembang (%s)?"
 
+msgid "Install the version of GitHub (%s) again?"
+msgstr ""
+
+msgid "Installing %s\nPlease Wait..."
+msgstr ""
+
+msgid "Installing Softcam Keys\nPlease Wait..."
+msgstr ""
+
 msgid "Invalid HTML content!"
 msgstr "Konten HTML tidak valid!"
 
 msgid "Invalid URL!"
 msgstr "URL tidak valid!"
 
-msgid "Last Req."
-msgstr "Persyaratan Terakhir."
+msgid "Invalid download URL:\n%s"
+msgstr ""
 
-msgid "Last used share:"
-msgstr "Bagian yang terakhir digunakan:"
+msgid "It saves the configuration of CCcam, OSCam and NCam, SoftCam.Key and the chosen cam in /etc/tvManager/backup. The last 10 are kept."
+msgstr ""
+
+msgid "Keys"
+msgstr ""
+
+msgid "Last used share: "
+msgstr ""
 
 msgid "Load"
 msgstr "Memuat"
@@ -421,14 +553,29 @@ msgstr "Memuat"
 msgid "Local box"
 msgstr "Kotak lokal"
 
+msgid "Local list"
+msgstr ""
+
 msgid "Location"
 msgstr "Lokasi"
 
 msgid "Log"
 msgstr "Catatan"
 
-msgid "Log %s-%s"
-msgstr "Catat %s-%s"
+msgid "Log of %s"
+msgstr ""
+
+msgid "Login / idle"
+msgstr ""
+
+msgid "Look at the version: the cam must be built for the processor of this receiver. INFO shows the architecture."
+msgstr ""
+
+msgid "Look for updates when it opens"
+msgstr ""
+
+msgid "Looking for updates..."
+msgstr ""
 
 msgid "MENU EMM / SERVER CLINE"
 msgstr ""
@@ -439,26 +586,35 @@ msgstr "Maksimum +"
 msgid "Maxdown -"
 msgstr "Maksimal -"
 
-msgid "Maxdown:"
-msgstr "Maksimum:"
+msgid "Maxdown: "
+msgstr ""
 
 msgid "Menu config"
 msgstr "Konfigurasi menu"
 
+msgid "My server and EMM"
+msgstr ""
+
 msgid "Name"
 msgstr "Nama"
-
-msgid "Ncam not running - start Cam to obtain information."
-msgstr "Ncam tidak berjalan - mulai Cam untuk mendapatkan informasi."
 
 msgid "New"
 msgstr "Baru"
 
-msgid "New profile:"
-msgstr "Profil baru:"
+msgid "New profile: "
+msgstr ""
+
+msgid "New version %s available"
+msgstr ""
 
 msgid "New version %s available - press INFO to update"
 msgstr "Versi baru %s tersedia - tekan INFO untuk memperbarui"
+
+msgid "New version %s is available\n\nChangelog: %s\n\nPress yellow button to update."
+msgstr ""
+
+msgid "New version %s is available.\n\nChangelog: %s \n\nInstall now?"
+msgstr ""
 
 msgid "NewCamd"
 msgstr "Camd Baru"
@@ -469,12 +625,8 @@ msgstr "Tidak ada ECM (saluran jernih atau cam tidak decoding)"
 msgid "No ECM data"
 msgstr "Tidak ada data ECM"
 
-#, fuzzy
 msgid "No ECM info is currently available."
-msgstr "Tidak ada info ECM yang tersedia saat ini. Ini hanya tersedia saat mendekripsi."
-
-msgid "No ECM info is currently available. This is only available while decrypting."
-msgstr "Tidak ada info ECM yang tersedia saat ini. Ini hanya tersedia saat mendekripsi."
+msgstr ""
 
 msgid "No active cam to restart!"
 msgstr "Tidak ada kamera aktif untuk memulai ulang!"
@@ -482,18 +634,26 @@ msgstr "Tidak ada kamera aktif untuk memulai ulang!"
 msgid "No backups available!"
 msgstr "Tidak ada cadangan yang tersedia!"
 
+msgid "No cam installed: press YELLOW to download one"
+msgstr ""
+
 msgid "No card inserted!"
 msgstr "Tidak ada kartu yang dimasukkan!"
 
 msgid "No default file for %s"
 msgstr "Tidak ada berkas bawaan untuk %s"
 
-#, fuzzy
+msgid "No ecm.info file found. The softcam only creates it while an encrypted channel is decoded."
+msgstr ""
+
 msgid "No entitlements for '%s'"
-msgstr "Tidak ada berkas bawaan untuk %s"
+msgstr ""
 
 msgid "No softcams available!"
 msgstr "Tidak ada softcam yang tersedia!"
+
+msgid "No statistics yet"
+msgstr ""
 
 msgid "No tvManager camscript for the current cam."
 msgstr ""
@@ -504,32 +664,56 @@ msgstr "Tidak ditemukan cadangan valid!"
 msgid "NodeID"
 msgstr ""
 
-msgid "NodeID:"
-msgstr "ID Node:"
+msgid "NodeID: "
+msgstr ""
+
+msgid "Not running"
+msgstr ""
 
 msgid "Nothing to show"
 msgstr "Tidak ada yang perlu ditunjukkan"
 
+msgid "Number Key Shortcuts:\n            0 - Update Softcam Keys\n            1 - CCcam Info\n            2 - OSCam Info\n            3 - NCam Info\n            4 - Create Backup\n            5 - Restore Backup\n            6 - Cleanup System\n            7 - Update OSCam Codes\n            8 - This Help\n            Press OK to close"
+msgstr ""
+
 msgid "OK"
 msgstr "OKE"
+
+msgid "OK or GREEN starts the cam under the cursor. If another cam of tvManager is running it is stopped first. If the cam is already running it is restarted."
+msgstr ""
 
 msgid "OK: Entitlements   MENU: more"
 msgstr ""
 
-msgid "Oscam not running - start Cam to obtain information."
-msgstr "Oscam tidak berjalan - mulai Cam untuk mendapatkan informasi."
+msgid "OK: cards of the server"
+msgstr ""
+
+msgid "OK: details"
+msgstr ""
+
+msgid "OK: details    MENU: ECM, statistics, settings"
+msgstr ""
+
+msgid "OK: download and install"
+msgstr ""
+
+msgid "OK: start    MENU: backup, keys, settings    INFO"
+msgstr ""
+
+msgid "OK: start or restart\nRED: stop\nGREEN: start or restart\nYELLOW: download\nBLUE: information about the running cam\nMENU: all the commands\nINFO: this receiver and updates"
+msgstr ""
+
+msgid "OSCam and NCam information"
+msgstr ""
 
 msgid "Password"
 msgstr "Kata sandi"
 
-msgid "Password (httpwd)"
-msgstr "Kata sandi (httpwd)"
+msgid "Pause"
+msgstr ""
 
 msgid "Peak load (max queued requests per workerthread)"
 msgstr "Beban puncak (permintaan antrian maksimum per thread pekerja)"
-
-msgid "Pid"
-msgstr ""
 
 msgid "Please Reset - No File CFG"
 msgstr "Silakan Reset - Tidak Ada File CFG"
@@ -540,9 +724,20 @@ msgstr "Silakan pilih..."
 msgid "Please select a line to edit or select add to create new line."
 msgstr "Silakan pilih baris yang akan diedit atau pilih tambahkan untuk membuat baris baru."
 
-#, fuzzy
+msgid "Please wait..\nRESTART CAM"
+msgstr ""
+
+msgid "Please wait..\nSTART UP CAM"
+msgstr ""
+
+msgid "Please wait..\nSTOP & RESTART CAM"
+msgstr ""
+
+msgid "Please wait..\nSTOP CAM"
+msgstr ""
+
 msgid "Please wait..."
-msgstr "Silakan pilih..."
+msgstr ""
 
 msgid "Port"
 msgstr "Pelabuhan"
@@ -559,11 +754,11 @@ msgstr "Protokol"
 msgid "Provider"
 msgstr "Penyedia"
 
-msgid "Provider Name:"
-msgstr "Nama Penyedia:"
+msgid "Provider Name: "
+msgstr ""
 
-msgid "Provider:"
-msgstr "Penyedia:"
+msgid "Provider: "
+msgstr ""
 
 msgid "Providers"
 msgstr "Penyedia"
@@ -571,27 +766,32 @@ msgstr "Penyedia"
 msgid "Providers:"
 msgstr "Penyedia:"
 
+msgid "QUICK HELP - SOFTCOM MANAGER\n            SHORTCUT KEYS:\n            0-Keys Update  1-CCcam Info\n            2-OSCam Info   3-NCam Info\n            4-Create Bkp   5-Restore Bkp\n            6-Cleanup      7-Update OSCam Codes\n            8-This Help    9-Restart GUI\n\n            CONFIG PATHS:\n            CCcam: /etc/CCcam.cfg\n            OScam: /etc/tuxbox/config/oscam.server\n            NCam: /etc/tuxbox/config/ncam.server\n            Keys: /usr/keys/SoftCam.Key\n\n            BLUE BUTTON: Opens active cam info\n            GREEN: Start/Restart cam\n            RED: Stop cam\n            YELLOW: Download cams"
+msgstr ""
+
 msgid "Quick restart %s?"
 msgstr "Mulai ulang cepat %s?"
 
-msgid "Read Userdata from %s.conf"
-msgstr "Baca Data Pengguna dari %s.conf"
+msgid "RED stops it. The cam you chose is started again when the receiver starts."
+msgstr ""
 
-msgid "Reader"
-msgstr "Pembaca"
-
-msgid "Reader Statistics"
-msgstr "Statistik Pembaca"
-
-#, fuzzy
 msgid "Reader statistics"
-msgstr "Statistik Pembaca"
+msgstr ""
 
-msgid "Reader/User"
-msgstr "Pembaca/Pengguna"
+msgid "Reading..."
+msgstr ""
+
+msgid "Receiver"
+msgstr ""
 
 msgid "Recover Peer"
 msgstr "Pulihkan Rekan"
+
+msgid "Red: it is the chosen cam, but it is not running. Look at its script and at its configuration."
+msgstr ""
+
+msgid "Reinstall"
+msgstr ""
 
 msgid "Remote box"
 msgstr "Kotak jarak jauh"
@@ -614,11 +814,11 @@ msgstr "Ganti nama menjadi:"
 msgid "Renamed %s!"
 msgstr "Berganti nama menjadi %s!"
 
+msgid "Replace %s with the default file?\nThe servers written in it are lost."
+msgstr ""
+
 msgid "Reset"
 msgstr "Mengatur ulang"
-
-msgid "Reshare"
-msgstr "Bagikan ulang"
 
 msgid "Reshare:"
 msgstr "Membagikan:"
@@ -629,13 +829,14 @@ msgstr "Sumber daya"
 msgid "Restart"
 msgstr "Mulai ulang"
 
-#, fuzzy
 msgid "Restart %s"
-msgstr "Mulai ulang"
+msgstr ""
 
-#, fuzzy
 msgid "Restart %s?"
-msgstr "Mulai ulang GUI?"
+msgstr ""
+
+msgid "Restart GUI"
+msgstr ""
 
 msgid "Restart GUI?"
 msgstr "Mulai ulang GUI?"
@@ -646,8 +847,26 @@ msgstr "Kesalahan saat memulai ulang: %s"
 msgid "Restart softcam to apply restored configuration?"
 msgstr "Mulai ulang softcam untuk menerapkan konfigurasi yang dipulihkan?"
 
+msgid "Restarting %s..."
+msgstr ""
+
+msgid "Restore backup"
+msgstr ""
+
+msgid "Restore backup '%s'?\nThis will overwrite current configurations."
+msgstr ""
+
+msgid "Resume"
+msgstr ""
+
 msgid "Running cams"
 msgstr "Menjalankan kamera"
+
+msgid "SYSTEM INFORMATION\n                CPU Arch: %s\n                Platform: %s\n                Python: %s\n                LibSSL: %s\n                Image: %s"
+msgstr ""
+
+msgid "SYSTEM RESOURCES\n                Architecture: %s\n                Python: %s\n                Memory: %s\n                Disk: %s\n                ACTIVE CAM: %s"
+msgstr ""
 
 msgid "Save"
 msgstr "Menyimpan"
@@ -682,17 +901,17 @@ msgstr "Pilih cadangan untuk dipulihkan:"
 msgid "Send EMM to Tivusat card"
 msgstr "Kirim EMM ke kartu Tivusat"
 
+msgid "Send the Tivusat EMM to your card through OSCam?\n(OSCam with webif must be running)"
+msgstr ""
+
 msgid "Server"
 msgstr "pelayan"
-
-msgid "Server %s-%s"
-msgstr ""
 
 msgid "Server Config"
 msgstr "Konfigurasi Server"
 
-msgid "Server Copy in"
-msgstr "Server Salin masuk"
+msgid "Server Copy in "
+msgstr ""
 
 msgid "Server Link"
 msgstr "Tautan Server"
@@ -712,9 +931,6 @@ msgstr "Url Server yaitu 012.345.678.900"
 msgid "Server Username"
 msgstr "Nama Pengguna Server"
 
-msgid "Server:"
-msgstr "pelayan:"
-
 msgid "Servers"
 msgstr "Server"
 
@@ -727,8 +943,8 @@ msgstr "Melayani"
 msgid "Set as UNIQUE PEER"
 msgstr "Tetapkan sebagai PEER UNIK"
 
-msgid "Setup"
-msgstr "Pengaturan"
+msgid "Settings"
+msgstr ""
 
 msgid "Setup (manual IP / user)"
 msgstr ""
@@ -739,20 +955,26 @@ msgstr "Bagikan Tampilan"
 msgid "Shares"
 msgstr "Bagikan"
 
-msgid "Show Clients"
-msgstr "Tunjukkan Klien"
-
-msgid "Show Ecm info"
-msgstr "Tampilkan info Ecm"
+msgid "Show %s"
+msgstr ""
 
 msgid "Show Log"
 msgstr "Tampilkan Log"
 
-msgid "Show Readers/Proxies"
-msgstr "Tampilkan Pembaca/Proxy"
+msgid "Show all"
+msgstr ""
+
+msgid "Show only the lines with this text"
+msgstr ""
+
+msgid "Side of the panel"
+msgstr ""
 
 msgid "Softcam Manager"
 msgstr "Manajer Kamera Lunak"
+
+msgid "Softcam Manager by Lululla\nV.%s\nInstall Cam Software\nForum Support www.corvoboys.org\n"
+msgstr ""
 
 msgid "Softcam restarted with new configuration!"
 msgstr "Softcam dimulai ulang dengan konfigurasi baru!"
@@ -760,9 +982,17 @@ msgstr "Softcam dimulai ulang dengan konfigurasi baru!"
 msgid "Start"
 msgstr "Awal"
 
-#, fuzzy
 msgid "Start %s"
-msgstr "Awal"
+msgstr ""
+
+msgid "Start its script from telnet to read the error, for example:\n/usr/camscript/NAME.sh cam_up"
+msgstr ""
+
+msgid "Starting %s..."
+msgstr ""
+
+msgid "Statistics"
+msgstr ""
 
 msgid "Status"
 msgstr ""
@@ -770,16 +1000,17 @@ msgstr ""
 msgid "Stop"
 msgstr "Berhenti"
 
-#, fuzzy
 msgid "Stop %s"
-msgstr "Berhenti"
+msgstr ""
 
-#, fuzzy
 msgid "Stop %s?"
-msgstr "Berhenti"
+msgstr ""
 
 msgid "Stop Finding Fakes"
 msgstr "Berhenti Menemukan Barang Palsu"
+
+msgid "Stopping %s..."
+msgstr ""
 
 msgid "Switch config"
 msgstr "Ganti konfigurasi"
@@ -787,11 +1018,14 @@ msgstr "Ganti konfigurasi"
 msgid "System"
 msgstr "Sistem"
 
+msgid "System Resources:\n                Memory Used: %s\n                CPU Load: %s\n                Disk: %s\n                Cam Resources: %s\n                Press OK to close"
+msgstr ""
+
 msgid "System cleanup completed!"
 msgstr "Pembersihan sistem selesai!"
 
-msgid "System:"
-msgstr "Sistem:"
+msgid "System: "
+msgstr ""
 
 msgid "Temporarily DELETED"
 msgstr "DIHAPUS Sementara"
@@ -799,11 +1033,23 @@ msgstr "DIHAPUS Sementara"
 msgid "The DES key must have 28 hex digits."
 msgstr "Kunci DES harus memiliki 28 digit hex."
 
+msgid "The image and tvManager can each start a cam. Two OSCam work together only if they have different folders and different ports: httpport, and the ports of the protocols."
+msgstr ""
+
+msgid "The list shows the cams found in /usr/camscript, one script for each cam."
+msgstr ""
+
+msgid "The numbers work also in the main screen"
+msgstr ""
+
+msgid "The same screen for both: readers, clients, log and memory. OK on a reader shows its entitlements, BLUE the whole log, MENU the ECM, the statistics and the settings."
+msgstr ""
+
+msgid "This cam is managed by the image, not by tvManager"
+msgstr ""
+
 msgid "This plugin shows you the status of your CCcam"
 msgstr "Plugin ini menunjukkan status CCcam Anda"
-
-msgid "Total"
-msgstr ""
 
 msgid "Total cards:"
 msgstr "Jumlah kartu:"
@@ -817,17 +1063,26 @@ msgstr "Total klien yang ditangani emm"
 msgid "Total:"
 msgstr ""
 
+msgid "Try again"
+msgstr ""
+
 msgid "Try again later ..."
 msgstr "Coba lagi nanti..."
 
-msgid "Type:"
-msgstr "Jenis:"
+msgid "Two cams together"
+msgstr ""
+
+msgid "Type: "
+msgstr ""
 
 msgid "UNDELETED"
 msgstr "TIDAK DIHAPUS"
 
 msgid "Unknow Image!"
 msgstr "Gambar Tidak Diketahui!"
+
+msgid "Unknown package type:\n%s"
+msgstr ""
 
 msgid "Update"
 msgstr "Memperbarui"
@@ -838,8 +1093,11 @@ msgstr "Pembaruan Dibatalkan!"
 msgid "Update OSCam Tivusat codes"
 msgstr "Perbarui kode OSCam Tivusat"
 
-msgid "Update interval (in seconds)"
-msgstr "Interval pembaruan (dalam detik)"
+msgid "Update Softcam Keys"
+msgstr ""
+
+msgid "Update script not found!\nPath: %s"
+msgstr ""
 
 msgid "Upgrading..."
 msgstr "Perbaikan..."
@@ -850,8 +1108,8 @@ msgstr "Uphop +"
 msgid "Uphops -"
 msgstr "uphops -"
 
-msgid "Uphops:"
-msgstr "Uphop:"
+msgid "Uphops: "
+msgstr ""
 
 msgid "Uptime"
 msgstr "Waktu aktif"
@@ -859,17 +1117,17 @@ msgstr "Waktu aktif"
 msgid "Used:"
 msgstr "Digunakan:"
 
+msgid "User"
+msgstr ""
+
 msgid "Username"
 msgstr "Nama belakang"
 
-msgid "Username (httpuser)"
-msgstr "Nama pengguna (pengguna http)"
+msgid "Using old profile: "
+msgstr ""
 
-msgid "Using old profile:"
-msgstr "Menggunakan profil lama:"
-
-msgid "Version:"
-msgstr "Versi:"
+msgid "Version: "
+msgstr ""
 
 msgid "Wait please..."
 msgstr "Tolong tunggu..."
@@ -880,18 +1138,17 @@ msgstr "Menulis"
 msgid "Write-Debug"
 msgstr "Tulis-Debug"
 
+msgid "Yellow: running, but started by the softcam manager of the image. tvManager shows it and does not touch it."
+msgstr ""
+
 msgid "You have the latest version!"
 msgstr "Anda memiliki versi terbaru!"
-
-#, fuzzy
-msgid "\tProvid:"
-msgstr "Penyedia:"
 
 msgid "address:"
 msgstr "alamat:"
 
-msgid "and"
-msgstr "Dan"
+msgid "blue"
+msgstr ""
 
 msgid "caid:"
 msgstr "kata:"
@@ -904,6 +1161,9 @@ msgstr "kartu"
 
 msgid "card reader"
 msgstr "pembaca kartu"
+
+msgid "clients"
+msgstr ""
 
 msgid "close share view"
 msgstr "tutup tampilan berbagi"
@@ -923,8 +1183,14 @@ msgstr "emm_sender.sh tidak ditemukan"
 msgid "get the cards' server"
 msgstr "dapatkan server kartu"
 
+msgid "green"
+msgstr ""
+
 msgid "handled"
 msgstr "ditangani"
+
+msgid "hidden"
+msgstr ""
 
 msgid "hops:"
 msgstr "melompat:"
@@ -935,10 +1201,37 @@ msgstr "meningkatkan uphop sebesar 1"
 msgid "info"
 msgstr ""
 
+msgid "left"
+msgstr ""
+
+msgid "left / right: change    OK: keyboard"
+msgstr ""
+
+msgid "left / right: page   up / down: topic"
+msgstr ""
+
+msgid "memory"
+msgstr ""
+
+msgid "no card"
+msgstr ""
+
 msgid "no or unknown card inserted"
 msgstr "tidak ada atau kartu tidak dikenal dimasukkan"
 
+msgid "none"
+msgstr ""
+
+msgid "offline"
+msgstr ""
+
+msgid "online"
+msgstr ""
+
 msgid "pid:"
+msgstr ""
+
+msgid "please wait"
 msgstr ""
 
 msgid "provid:"
@@ -946,6 +1239,27 @@ msgstr "menyediakan:"
 
 msgid "provider:"
 msgstr "penyedia:"
+
+msgid "readers"
+msgstr ""
+
+msgid "red"
+msgstr ""
+
+msgid "reshare %s"
+msgstr ""
+
+msgid "right"
+msgstr ""
+
+msgid "running"
+msgstr ""
+
+msgid "running cams"
+msgstr ""
+
+msgid "running for"
+msgstr ""
 
 msgid "share:"
 msgstr "membagikan:"
@@ -983,11 +1297,30 @@ msgstr "tunjukkan kartu dengan uphop 8"
 msgid "show cards with uphop 9"
 msgstr "tunjukkan kartu dengan uphop 9"
 
+msgid "shown"
+msgstr ""
+
+msgid "stopped"
+msgstr ""
+
 msgid "system:"
 msgstr "sistem:"
+
+msgid "tvManager %s is available (installed: %s).\n\n%s\n\nInstall now?"
+msgstr ""
+
+msgid "tvManager by Lululla. First skin by MMark. Cams of the online list by Levi45."
+msgstr ""
+
+msgid "up / down: topic"
+msgstr ""
 
 msgid "using:"
 msgstr "menggunakan:"
 
 msgid "xLine"
 msgstr "xGaris"
+
+msgid "yellow"
+msgstr ""
+

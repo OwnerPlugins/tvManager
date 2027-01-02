@@ -1,32 +1,86 @@
-msgid ""
-msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-11-20 20:32+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Italian <tp@lists.linux.it>\nLanguage: it\nPlural-Forms: nplurals=2; plural=(n != 1);\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
-
 # tvManager translations
-# Copyright (C) 2026 Lululla Team
-#
-msgid "%s ( %s Cards )"
-msgstr "%s ( %s carte )"
+msgid ""
+msgstr ""
+"Project-Id-Version: tvManager\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 
-msgid "%s Info - Configuration"
-msgstr "%s Informazioni - Configurazione"
+msgid "\tProvid:"
+msgstr "\tFornire:"
 
-msgid "%s Info - Main Menu"
-msgstr "%s Informazioni - Menu principale"
+msgid "\n All Caid:"
+msgstr ""
+
+msgid "\nSTOPPED FINDING FAKES \n\nREVERTED BACK TO INITIAL STATUS"
+msgstr ""
+
+msgid " and"
+msgstr ""
+
+msgid "%s\n\n%s\n%s\n\nPrio entry\n%s"
+msgstr ""
+
+msgid "%s did not start: look at its script and its configuration"
+msgstr "%s non è partita: controlla script e configurazione"
+
+msgid "%s does not exist"
+msgstr "%s non esiste"
+
+msgid "%s is as new, the old one is in .bak"
+msgstr "%s ripristinato, il vecchio è in .bak"
+
+msgid "%s is running"
+msgstr "%s è in funzione"
+
+msgid "%s is still running"
+msgstr "%s è ancora in funzione"
+
+msgid "%s is stopped"
+msgstr "%s è ferma"
+
+msgid "%s not available:\n%s"
+msgstr ""
 
 msgid "%s restarted successfully!"
 msgstr "%s è stato riavviato con successo!"
 
+msgid "%s: IP address"
+msgstr "%s: indirizzo IP"
+
+msgid "%s: address from its own configuration"
+msgstr "%s: indirizzo dalla sua configurazione"
+
+msgid "%s: password"
+msgstr "%s: password"
+
+msgid "%s: port"
+msgstr "%s: porta"
+
+msgid "%s: refresh (seconds)"
+msgstr "%s: aggiornamento (secondi)"
+
+msgid "%s: user"
+msgstr "%s: utente"
+
 msgid "(Active)"
 msgstr "(Attivo)"
-
-msgid "(All readers)"
-msgstr "(Tutti i lettori)"
 
 msgid "(Not running)"
 msgstr "(Non in esecuzione)"
 
-msgid "(Show only reader) (%s)"
-msgstr "(Mostra solo lettore) (%s)"
+msgid "0-9, CH+ / CH-: hops    OK: servers"
+msgstr "0-9, CH+ / CH-: hop    OK: server"
+
+msgid "0: softcam keys\n1: CCcam info\n2: OSCam info\n3: NCam info\n4: create a backup\n5: restore a backup\n6: cleanup\n7: OSCam Tivusat codes\n8: this guide\n9: restart the GUI"
+msgstr "0: chiavi softcam\n1: info CCcam\n2: info OSCam\n3: info NCam\n4: crea un backup\n5: ripristina un backup\n6: pulizia\n7: codici OSCam Tivùsat\n8: questa guida\n9: riavvia la GUI"
+
+msgid "<no capabilities found>"
+msgstr ""
+
+msgid "<no log found>"
+msgstr ""
 
 msgid "About"
 msgstr "Informazioni sul plugin"
@@ -36,6 +90,15 @@ msgstr "Attiva"
 
 msgid "Activate Insert line in Config File:"
 msgstr "Inserimento linee nel file:"
+
+msgid "Active"
+msgstr "Attiva"
+
+msgid "Active (image)"
+msgstr "Attiva (immagine)"
+
+msgid "Active (other)"
+msgstr "Attiva (altro)"
 
 msgid "Active clients"
 msgstr "Client attivi"
@@ -49,11 +112,26 @@ msgstr "Aggiungi una nuova linea CCcam"
 msgid "Add new NewCamd line"
 msgstr "Aggiungi una nuova linea NewCamd"
 
+msgid "Added to %s: restart the cam"
+msgstr "Aggiunto a %s: riavvia la cam"
+
 msgid "Address"
 msgstr "Indirizzo"
 
+msgid "Address, port and password are read from the configuration of the cam. In the settings you can write them by hand, for a cam on another receiver too."
+msgstr "Indirizzo, porta e password sono letti dalla configurazione della cam. Nelle impostazioni puoi scriverli a mano, anche per una cam su un altro decoder."
+
+msgid "Adds your server to the file of the cam"
+msgstr "Aggiunge il tuo server al file della cam"
+
+msgid "After a restore, restart the cam to use the files."
+msgstr "Dopo un ripristino riavvia la cam, così usa i file."
+
 msgid "All"
 msgstr "Tutti"
+
+msgid "An error about libssl or libcrypto means that the cam wants another version of OpenSSL than the one of the image."
+msgstr "Un errore su libssl o libcrypto vuol dire che la cam vuole una versione di OpenSSL diversa da quella dell'immagine."
 
 msgid "An error occurred in the green function."
 msgstr "Si è verificato un errore nella funzione verde."
@@ -61,14 +139,14 @@ msgstr "Si è verificato un errore nella funzione verde."
 msgid "An unexpected error occurred: %s"
 msgstr "Si è verificato un errore imprevisto: %s"
 
+msgid "Architecture"
+msgstr "Architettura"
+
 msgid "Ask all caid"
 msgstr "Chiedi per tutti i CAID"
 
 msgid "Ask for the selection caid"
 msgstr "Chiedi quale CAID usare"
-
-msgid "Automatically update Client/Server View?"
-msgstr "Aggiornare automaticamente la vista client/server?"
 
 msgid "Available shares:"
 msgstr "Schede disponibili:"
@@ -76,11 +154,17 @@ msgstr "Schede disponibili:"
 msgid "Back"
 msgstr "Indietro"
 
+msgid "Backup"
+msgstr "Backup"
+
 msgid "Backup failed!"
 msgstr "Backup fallito!"
 
 msgid "Backup restoration failed!"
 msgstr "Ripristino del backup fallito!"
+
+msgid "Backup restored successfully!\nRestored files:\n- %s"
+msgstr ""
 
 msgid "CCPrioMaker Settings"
 msgstr "Impostazioni CCPrioMaker"
@@ -105,6 +189,9 @@ msgstr "Informazioni su CCcam"
 
 msgid "CCcam Info %s"
 msgstr "Informazioni sulla CCcam %s"
+
+msgid "CCcam Info %s\nby AliAbdul %s\n\nrecoded from Lululla\n\nThis screen shows you the status of CCcam."
+msgstr ""
 
 msgid "CCcam Info Config"
 msgstr "Configurazione informazioni CCcam"
@@ -136,20 +223,17 @@ msgstr "Schede CCcam"
 msgid "CCcam Shares Info"
 msgstr "Schede CCcam"
 
+msgid "CCcam lines"
+msgstr "Linee CCcam"
+
 msgid "CCcam.cfg Basic Line Editor"
 msgstr "Modifica linee CCcam.cfg"
 
-msgid "CaID:"
-msgstr ""
-
-msgid "Caid"
+msgid "CaID: "
 msgstr ""
 
 msgid "Caid:"
 msgstr ""
-
-msgid "Caid:Srvid"
-msgstr "Caid: Srvid"
 
 msgid "Cam Download"
 msgstr "Scarica cam"
@@ -157,11 +241,11 @@ msgstr "Scarica cam"
 msgid "Cancel"
 msgstr "Annulla"
 
-msgid "Card info (CCcam-Reader)"
-msgstr "Informazioni sulla carta (lettore CCcam)"
+msgid "Capabilities"
+msgstr "Funzioni della cam"
 
-msgid "Cards:"
-msgstr "Carte:"
+msgid "Cards: "
+msgstr "Schede: "
 
 msgid "Cards: 0"
 msgstr "Schede: 0"
@@ -172,29 +256,23 @@ msgstr "Scheda seriale"
 msgid "Channel"
 msgstr "Canale"
 
-msgid "Channel Name"
-msgstr ""
-
 msgid "Check Emm Send"
 msgstr "Invia EMM"
 
-msgid "Choose CCcam-Reader"
-msgstr "Scegli CCcam-Reader"
-
-msgid "Choose reader"
-msgstr "Scegli lettore"
+msgid "Chosen cam"
+msgstr "Cam scelta"
 
 msgid "Cleanup error: %s"
 msgstr "Errore di pulizia: %s"
 
-msgid "Client %s-%s"
-msgstr "Cliente %s-%s"
+msgid "Cleanup system"
+msgstr "Pulizia sistema"
 
 msgid "Clients"
 msgstr "Client"
 
-msgid "Close"
-msgstr "Chiudi"
+msgid "Colours of the list"
+msgstr "I colori dell'elenco"
 
 msgid "Configfile %s saved."
 msgstr "File di configurazione %s salvato."
@@ -202,8 +280,11 @@ msgstr "File di configurazione %s salvato."
 msgid "Connected clients"
 msgstr "Clienti connessi"
 
-msgid "Connected:"
-msgstr "Collegato:"
+msgid "Connected: "
+msgstr ""
+
+msgid "Connecting..."
+msgstr "Connessione..."
 
 msgid "Content"
 msgstr "Contenuto"
@@ -219,6 +300,9 @@ msgstr "Impossibile salvare il file di configurazione %s! Errore: %s"
 
 msgid "Could not save the config file! Error: %s"
 msgstr "Impossibile salvare il file di configurazione! Errore: %s"
+
+msgid "Create backup"
+msgstr "Crea backup"
 
 msgid "Current time"
 msgstr "Ora corrente"
@@ -241,6 +325,15 @@ msgstr "Eliminazione non riuscita!"
 msgid "Deleted %s!"
 msgstr "Eliminato %s!"
 
+msgid "Disable"
+msgstr "Disattiva"
+
+msgid "Disabled"
+msgstr "Disattivata"
+
+msgid "Distance from the edge"
+msgstr "Distanza dal bordo"
+
 msgid "Do you install this plugin ?"
 msgstr "Installi questo plugin?"
 
@@ -250,26 +343,26 @@ msgstr "Vuoi rimuovere?"
 msgid "Do you want to restart Gui Interface?"
 msgstr "Vuoi riavviare l'interfaccia Gui?"
 
+msgid "Done"
+msgstr "Fatto"
+
+msgid "Download"
+msgstr "Scarica"
+
+msgid "ECM / load balancing"
+msgstr "ECM / bilanciamento"
+
 msgid "ECM file empty"
 msgstr "File ECM vuoto"
+
+msgid "ECM info"
+msgstr "Info ECM"
 
 msgid "ECM read error"
 msgstr "Errore di lettura dell'ECM"
 
-msgid "Ecm Info"
-msgstr "Informazioni Ecm"
-
-msgid "Ecm Statistics"
-msgstr "Statistiche Ecm"
-
-msgid "Ecm Time"
-msgstr "Tempo Ecm"
-
-msgid "Ecm avg"
-msgstr "Ecm media"
-
-msgid "Ecm last"
-msgstr "Ecm ultimo"
+msgid "ECM time"
+msgstr "tempo ECM"
 
 msgid "Edit"
 msgstr "Modifica"
@@ -280,23 +373,20 @@ msgstr "Modifica un solo CAID"
 msgid "Emm Info"
 msgstr "Info EMM"
 
+msgid "Enable"
+msgstr "Attiva"
+
 msgid "Entitlements"
 msgstr "Diritti"
+
+msgid "Entitlements for '%s'"
+msgstr ""
 
 msgid "Error"
 msgstr "Errore"
 
 msgid "Error getting resource information"
 msgstr "Errore durante il recupero delle informazioni sulle risorse"
-
-msgid "Error loading system info:"
-msgstr "Errore durante il caricamento delle informazioni di sistema:"
-
-msgid "Error loading system information:"
-msgstr "Errore durante il caricamento delle informazioni di sistema:"
-
-msgid "Error opening cam info: %s"
-msgstr "Errore durante l'apertura delle informazioni sulla cam: %s"
 
 msgid "Error processing HTML!"
 msgstr "Errore durante l'elaborazione dell'HTML!"
@@ -313,6 +403,9 @@ msgstr "Errore durante l'arresto di %s!"
 msgid "Error while editing configuration: %s"
 msgstr "Errore durante la modifica della configurazione: %s"
 
+msgid "Error: read the text"
+msgstr "Errore: leggi il testo"
+
 msgid "Exit"
 msgstr "Esci"
 
@@ -322,8 +415,20 @@ msgstr "Schede con filtri"
 msgid "Failed to revert file: %s"
 msgstr "Impossibile ripristinare il file: %s"
 
+msgid "File of"
+msgstr "File di"
+
+msgid "Fill in all the fields, without spaces"
+msgstr "Compila tutti i campi, senza spazi"
+
+msgid "Filter"
+msgstr "Filtro"
+
 msgid "Find Fakes"
 msgstr "Trova i falsi"
+
+msgid "First steps"
+msgstr "Primi passi"
 
 msgid "Force Update"
 msgstr "Forza aggiornamento"
@@ -334,8 +439,14 @@ msgstr "Memoria libera"
 msgid "Free memory:"
 msgstr "Memoria libera:"
 
+msgid "Free space"
+msgstr "Spazio libero"
+
 msgid "Free:"
 msgstr "Gratuito:"
+
+msgid "GREEN: start %s"
+msgstr ""
 
 msgid "General"
 msgstr "Generale"
@@ -346,32 +457,62 @@ msgstr "Prendi link"
 msgid "Getting the list, please wait ..."
 msgstr "Ricevo l'elenco, attendi..."
 
+msgid "GitHub cannot be reached"
+msgstr "GitHub non raggiungibile"
+
+msgid "Green: started by tvManager and running."
+msgstr "Verde: avviata da tvManager e in funzione."
+
+msgid "Grey: installed, not running."
+msgstr "Grigio: installata, non in funzione."
+
+msgid "Guide"
+msgstr "Guida"
+
 msgid "Help"
 msgstr "Aiuto"
 
-msgid "Hops"
-msgstr "Hop"
+msgid "Hide"
+msgstr "Nascondi"
 
 msgid "Hops:"
 msgstr "Hop:"
 
-msgid "Hostname:"
-msgstr "Nome host:"
-
-msgid "IP Address"
-msgstr "Indirizzo IP"
-
-msgid "IP address"
-msgstr "Indirizzo IP"
+msgid "Hostname: "
+msgstr "Host: "
 
 msgid "IP address / host"
 msgstr "Indirizzo IP/host"
 
-msgid "Idle Time:"
-msgstr "Tempo di inattività:"
+msgid "Idle Time: "
+msgstr "Inattivo: "
 
 msgid "If Active: Download/Reset Server Config"
 msgstr "Se attivo: Scarica/Ripristina configurazione server"
+
+msgid "If a cam does not start"
+msgstr "Se una cam non parte"
+
+msgid "If it does not connect: check that [webif] has httpport, and 127.0.0.1 in httpallowed."
+msgstr "Se non si collega: controlla che in [webif] ci siano httpport e, in httpallowed, 127.0.0.1."
+
+msgid "If there is no cam, press YELLOW to download one."
+msgstr "Se non c'è nessuna cam, premi GIALLO per scaricarne una."
+
+msgid "If you need only one, switch off the one of the image in its softcam manager."
+msgstr "Se te ne serve una sola, disattiva quella dell'immagine nel suo gestore softcam."
+
+msgid "Image"
+msgstr "Immagine"
+
+msgid "Information"
+msgstr "Informazioni"
+
+msgid "Information and updates"
+msgstr "Informazioni e aggiornamenti"
+
+msgid "Install %s?"
+msgstr "Installare %s?"
 
 msgid "Install Cam first!!!"
 msgstr "Installa prima Cam!!!"
@@ -379,17 +520,32 @@ msgstr "Installa prima Cam!!!"
 msgid "Install developer update (%s)?"
 msgstr "Installare l'aggiornamento per sviluppatori (%s)?"
 
+msgid "Install the version of GitHub (%s) again?"
+msgstr "Installare di nuovo la versione di GitHub (%s)?"
+
+msgid "Installing %s\nPlease Wait..."
+msgstr "Installazione di %s\nAttendere..."
+
+msgid "Installing Softcam Keys\nPlease Wait..."
+msgstr ""
+
 msgid "Invalid HTML content!"
 msgstr "Contenuto HTML non valido!"
 
 msgid "Invalid URL!"
 msgstr "URL non valido!"
 
-msgid "Last Req."
-msgstr "Ultima richiesta"
+msgid "Invalid download URL:\n%s"
+msgstr ""
 
-msgid "Last used share:"
-msgstr "Ultima condivisione utilizzata:"
+msgid "It saves the configuration of CCcam, OSCam and NCam, SoftCam.Key and the chosen cam in /etc/tvManager/backup. The last 10 are kept."
+msgstr "Salva la configurazione di CCcam, OSCam e NCam, SoftCam.Key e la cam scelta in /etc/tvManager/backup. Restano gli ultimi 10."
+
+msgid "Keys"
+msgstr "Tasti"
+
+msgid "Last used share: "
+msgstr ""
 
 msgid "Load"
 msgstr "Carico"
@@ -397,14 +553,29 @@ msgstr "Carico"
 msgid "Local box"
 msgstr "Decoder locale"
 
+msgid "Local list"
+msgstr "Lista locale"
+
 msgid "Location"
 msgstr "Cartella"
 
 msgid "Log"
 msgstr "Log"
 
-msgid "Log %s-%s"
-msgstr "Registro %s-%s"
+msgid "Log of %s"
+msgstr "Log di %s"
+
+msgid "Login / idle"
+msgstr "Accesso / inattivo"
+
+msgid "Look at the version: the cam must be built for the processor of this receiver. INFO shows the architecture."
+msgstr "Controlla la versione: la cam deve essere fatta per il processore di questo decoder. INFO mostra l'architettura."
+
+msgid "Look for updates when it opens"
+msgstr "Cerca aggiornamenti all'apertura"
+
+msgid "Looking for updates..."
+msgstr "Cerco aggiornamenti..."
 
 msgid "MENU EMM / SERVER CLINE"
 msgstr "Linee server ed EMM"
@@ -415,26 +586,35 @@ msgstr ""
 msgid "Maxdown -"
 msgstr ""
 
-msgid "Maxdown:"
+msgid "Maxdown: "
 msgstr ""
 
 msgid "Menu config"
 msgstr "Voci del menu"
 
+msgid "My server and EMM"
+msgstr "Mio server ed EMM"
+
 msgid "Name"
 msgstr "Nome"
-
-msgid "Ncam not running - start Cam to obtain information."
-msgstr "Ncam non in esecuzione: avviare Cam per ottenere informazioni."
 
 msgid "New"
 msgstr "Nuovo"
 
-msgid "New profile:"
-msgstr "Nuovo profilo:"
+msgid "New profile: "
+msgstr ""
+
+msgid "New version %s available"
+msgstr "Nuova versione %s disponibile"
 
 msgid "New version %s available - press INFO to update"
 msgstr "Nuova versione %s disponibile: premi INFO per aggiornare"
+
+msgid "New version %s is available\n\nChangelog: %s\n\nPress yellow button to update."
+msgstr ""
+
+msgid "New version %s is available.\n\nChangelog: %s \n\nInstall now?"
+msgstr "È disponibile la versione %s.\n\nNovità: %s \n\nInstallare adesso?"
 
 msgid "NewCamd"
 msgstr "NewCamd"
@@ -445,8 +625,8 @@ msgstr "Nessun ECM (canale in chiaro o cam che non decodifica)"
 msgid "No ECM data"
 msgstr "Nessun dato ECM"
 
-msgid "No ECM info is currently available. This is only available while decrypting."
-msgstr "Nessuna informazione ECM è attualmente disponibile. Questo è disponibile solo durante la decrittografia."
+msgid "No ECM info is currently available."
+msgstr "Nessuna informazione ECM disponibile."
 
 msgid "No active cam to restart!"
 msgstr "Nessuna cam attiva da riavviare!"
@@ -454,14 +634,29 @@ msgstr "Nessuna cam attiva da riavviare!"
 msgid "No backups available!"
 msgstr "Nessun backup disponibile!"
 
+msgid "No cam installed: press YELLOW to download one"
+msgstr "Nessuna cam installata: GIALLO per scaricarne una"
+
 msgid "No card inserted!"
 msgstr "Nessuna carta inserita!"
 
 msgid "No default file for %s"
 msgstr "Nessun file predefinito per %s"
 
+msgid "No ecm.info file found. The softcam only creates it while an encrypted channel is decoded."
+msgstr "Nessun file ecm.info. La softcam lo crea solo mentre apre un canale criptato."
+
+msgid "No entitlements for '%s'"
+msgstr ""
+
 msgid "No softcams available!"
 msgstr "Nessuna softcam disponibile!"
+
+msgid "No statistics yet"
+msgstr "Ancora nessuna statistica"
+
+msgid "No tvManager camscript for the current cam."
+msgstr ""
 
 msgid "No valid backups found!"
 msgstr "Nessun backup valido trovato!"
@@ -469,29 +664,56 @@ msgstr "Nessun backup valido trovato!"
 msgid "NodeID"
 msgstr "ID nodo"
 
-msgid "NodeID:"
-msgstr "ID nodo:"
+msgid "NodeID: "
+msgstr ""
+
+msgid "Not running"
+msgstr "Non attiva"
 
 msgid "Nothing to show"
 msgstr "Niente da mostrare"
 
+msgid "Number Key Shortcuts:\n            0 - Update Softcam Keys\n            1 - CCcam Info\n            2 - OSCam Info\n            3 - NCam Info\n            4 - Create Backup\n            5 - Restore Backup\n            6 - Cleanup System\n            7 - Update OSCam Codes\n            8 - This Help\n            Press OK to close"
+msgstr ""
+
 msgid "OK"
 msgstr ""
 
-msgid "Oscam not running - start Cam to obtain information."
-msgstr "Oscam non in esecuzione: avviare Cam per ottenere informazioni."
+msgid "OK or GREEN starts the cam under the cursor. If another cam of tvManager is running it is stopped first. If the cam is already running it is restarted."
+msgstr "OK o VERDE avvia la cam selezionata. Se è in funzione un'altra cam di tvManager, prima viene fermata. Se la cam è già in funzione, viene riavviata."
+
+msgid "OK: Entitlements   MENU: more"
+msgstr ""
+
+msgid "OK: cards of the server"
+msgstr "OK: schede del server"
+
+msgid "OK: details"
+msgstr "OK: dettagli"
+
+msgid "OK: details    MENU: ECM, statistics, settings"
+msgstr "OK: dettagli    MENU: ECM, statistiche, impostazioni"
+
+msgid "OK: download and install"
+msgstr "OK: scarica e installa"
+
+msgid "OK: start    MENU: backup, keys, settings    INFO"
+msgstr "OK: avvia    MENU: backup, chiavi, impostazioni    INFO"
+
+msgid "OK: start or restart\nRED: stop\nGREEN: start or restart\nYELLOW: download\nBLUE: information about the running cam\nMENU: all the commands\nINFO: this receiver and updates"
+msgstr "OK: avvia o riavvia\nROSSO: ferma\nVERDE: avvia o riavvia\nGIALLO: scarica\nBLU: informazioni sulla cam in funzione\nMENU: tutti i comandi\nINFO: questo decoder e aggiornamenti"
+
+msgid "OSCam and NCam information"
+msgstr "Informazioni OSCam e NCam"
 
 msgid "Password"
 msgstr "Password"
 
-msgid "Password (httpwd)"
-msgstr ""
+msgid "Pause"
+msgstr "Pausa"
 
 msgid "Peak load (max queued requests per workerthread)"
 msgstr "Carico di punta (numero massimo di richieste in coda per thread di lavoro)"
-
-msgid "Pid"
-msgstr ""
 
 msgid "Please Reset - No File CFG"
 msgstr "Si prega di reimpostare: nessun file CFG"
@@ -501,6 +723,21 @@ msgstr "Seleziona..."
 
 msgid "Please select a line to edit or select add to create new line."
 msgstr "Seleziona una riga da modificare o seleziona Aggiungi per creare una nuova riga."
+
+msgid "Please wait..\nRESTART CAM"
+msgstr ""
+
+msgid "Please wait..\nSTART UP CAM"
+msgstr ""
+
+msgid "Please wait..\nSTOP & RESTART CAM"
+msgstr ""
+
+msgid "Please wait..\nSTOP CAM"
+msgstr ""
+
+msgid "Please wait..."
+msgstr "Attendere..."
 
 msgid "Port"
 msgstr "Porta"
@@ -517,11 +754,11 @@ msgstr "Protocollo"
 msgid "Provider"
 msgstr "Fornitore"
 
-msgid "Provider Name:"
-msgstr "Nome del fornitore:"
+msgid "Provider Name: "
+msgstr ""
 
-msgid "Provider:"
-msgstr "Fornitore:"
+msgid "Provider: "
+msgstr ""
 
 msgid "Providers"
 msgstr "Provider"
@@ -529,23 +766,32 @@ msgstr "Provider"
 msgid "Providers:"
 msgstr "Fornitori:"
 
+msgid "QUICK HELP - SOFTCOM MANAGER\n            SHORTCUT KEYS:\n            0-Keys Update  1-CCcam Info\n            2-OSCam Info   3-NCam Info\n            4-Create Bkp   5-Restore Bkp\n            6-Cleanup      7-Update OSCam Codes\n            8-This Help    9-Restart GUI\n\n            CONFIG PATHS:\n            CCcam: /etc/CCcam.cfg\n            OScam: /etc/tuxbox/config/oscam.server\n            NCam: /etc/tuxbox/config/ncam.server\n            Keys: /usr/keys/SoftCam.Key\n\n            BLUE BUTTON: Opens active cam info\n            GREEN: Start/Restart cam\n            RED: Stop cam\n            YELLOW: Download cams"
+msgstr ""
+
 msgid "Quick restart %s?"
 msgstr "Riavvio rapido %s?"
 
-msgid "Read Userdata from %s.conf"
-msgstr "Leggi i dati utente da %s.conf"
+msgid "RED stops it. The cam you chose is started again when the receiver starts."
+msgstr "ROSSO la ferma. La cam scelta riparte da sola all'avvio del decoder."
 
-msgid "Reader"
-msgstr "Lettore"
-
-msgid "Reader Statistics"
+msgid "Reader statistics"
 msgstr "Statistiche dei lettori"
 
-msgid "Reader/User"
-msgstr "Lettore/Utente"
+msgid "Reading..."
+msgstr "Lettura..."
+
+msgid "Receiver"
+msgstr "Decoder"
 
 msgid "Recover Peer"
 msgstr "Recupera peer"
+
+msgid "Red: it is the chosen cam, but it is not running. Look at its script and at its configuration."
+msgstr "Rosso: è la cam scelta, ma non è in funzione. Controlla il suo script e la sua configurazione."
+
+msgid "Reinstall"
+msgstr "Reinstalla"
 
 msgid "Remote box"
 msgstr "Decoder remoto"
@@ -568,11 +814,11 @@ msgstr "Rinomina in:"
 msgid "Renamed %s!"
 msgstr "Rinominato %s!"
 
+msgid "Replace %s with the default file?\nThe servers written in it are lost."
+msgstr "Sostituire %s con il file predefinito?\nI server scritti dentro si perdono."
+
 msgid "Reset"
 msgstr "Reset"
-
-msgid "Reshare"
-msgstr "Ricondividi"
 
 msgid "Reshare:"
 msgstr "Condividere:"
@@ -583,6 +829,15 @@ msgstr "Risorse"
 msgid "Restart"
 msgstr "Riavvia"
 
+msgid "Restart %s"
+msgstr ""
+
+msgid "Restart %s?"
+msgstr "Riavviare %s?"
+
+msgid "Restart GUI"
+msgstr "Riavvia GUI"
+
 msgid "Restart GUI?"
 msgstr "Riavviare la GUI?"
 
@@ -592,8 +847,26 @@ msgstr "Errore di riavvio: %s"
 msgid "Restart softcam to apply restored configuration?"
 msgstr "Riavviare softcam per applicare la configurazione ripristinata?"
 
+msgid "Restarting %s..."
+msgstr "Riavvio di %s..."
+
+msgid "Restore backup"
+msgstr "Ripristina backup"
+
+msgid "Restore backup '%s'?\nThis will overwrite current configurations."
+msgstr ""
+
+msgid "Resume"
+msgstr "Riprendi"
+
 msgid "Running cams"
 msgstr "Cam in esecuzione"
+
+msgid "SYSTEM INFORMATION\n                CPU Arch: %s\n                Platform: %s\n                Python: %s\n                LibSSL: %s\n                Image: %s"
+msgstr ""
+
+msgid "SYSTEM RESOURCES\n                Architecture: %s\n                Python: %s\n                Memory: %s\n                Disk: %s\n                ACTIVE CAM: %s"
+msgstr ""
 
 msgid "Save"
 msgstr "Salva"
@@ -628,17 +901,17 @@ msgstr "Seleziona il backup da ripristinare:"
 msgid "Send EMM to Tivusat card"
 msgstr "Invia gli EMM alla scheda Tivùsat"
 
-msgid "Server"
-msgstr ""
+msgid "Send the Tivusat EMM to your card through OSCam?\n(OSCam with webif must be running)"
+msgstr "Inviare gli EMM Tivùsat alla tua scheda con OSCam?\n(OSCam deve essere in funzione, con la webif)"
 
-msgid "Server %s-%s"
+msgid "Server"
 msgstr ""
 
 msgid "Server Config"
 msgstr "File del server"
 
-msgid "Server Copy in"
-msgstr "Copia sul server"
+msgid "Server Copy in "
+msgstr ""
 
 msgid "Server Link"
 msgstr "Sito"
@@ -658,9 +931,6 @@ msgstr "URL del server, ad esempio 012.345.678.900"
 msgid "Server Username"
 msgstr "Utente"
 
-msgid "Server:"
-msgstr ""
-
 msgid "Servers"
 msgstr "Server"
 
@@ -673,8 +943,11 @@ msgstr "Servizio"
 msgid "Set as UNIQUE PEER"
 msgstr "Impostato come PEER UNICO"
 
-msgid "Setup"
+msgid "Settings"
 msgstr "Impostazioni"
+
+msgid "Setup (manual IP / user)"
+msgstr ""
 
 msgid "Share View"
 msgstr "Vista delle schede"
@@ -682,20 +955,26 @@ msgstr "Vista delle schede"
 msgid "Shares"
 msgstr "Schede"
 
-msgid "Show Clients"
-msgstr "Mostra client"
-
-msgid "Show Ecm info"
-msgstr "Mostra informazioni Ecm"
+msgid "Show %s"
+msgstr "Mostra %s"
 
 msgid "Show Log"
 msgstr "Mostra registro"
 
-msgid "Show Readers/Proxies"
-msgstr "Mostra lettori/proxy"
+msgid "Show all"
+msgstr "Mostra tutto"
+
+msgid "Show only the lines with this text"
+msgstr "Mostra solo le righe con questo testo"
+
+msgid "Side of the panel"
+msgstr "Lato del pannello"
 
 msgid "Softcam Manager"
 msgstr "Gestore Softcam"
+
+msgid "Softcam Manager by Lululla\nV.%s\nInstall Cam Software\nForum Support www.corvoboys.org\n"
+msgstr ""
 
 msgid "Softcam restarted with new configuration!"
 msgstr "Softcam riavviato con una nuova configurazione!"
@@ -703,14 +982,35 @@ msgstr "Softcam riavviato con una nuova configurazione!"
 msgid "Start"
 msgstr "Avvia"
 
+msgid "Start %s"
+msgstr ""
+
+msgid "Start its script from telnet to read the error, for example:\n/usr/camscript/NAME.sh cam_up"
+msgstr "Avvia il suo script da telnet per leggere l'errore, per esempio:\n/usr/camscript/NOME.sh cam_up"
+
+msgid "Starting %s..."
+msgstr "Avvio di %s..."
+
+msgid "Statistics"
+msgstr "Statistiche"
+
 msgid "Status"
 msgstr "Stato"
 
 msgid "Stop"
 msgstr "Ferma"
 
+msgid "Stop %s"
+msgstr ""
+
+msgid "Stop %s?"
+msgstr "Fermare %s?"
+
 msgid "Stop Finding Fakes"
 msgstr "Ferma la ricerca dei falsi"
+
+msgid "Stopping %s..."
+msgstr "Arresto di %s..."
 
 msgid "Switch config"
 msgstr "Cambia configurazione"
@@ -718,11 +1018,14 @@ msgstr "Cambia configurazione"
 msgid "System"
 msgstr "Sistema"
 
+msgid "System Resources:\n                Memory Used: %s\n                CPU Load: %s\n                Disk: %s\n                Cam Resources: %s\n                Press OK to close"
+msgstr ""
+
 msgid "System cleanup completed!"
 msgstr "Pulizia del sistema completata!"
 
-msgid "System:"
-msgstr "Sistema:"
+msgid "System: "
+msgstr ""
 
 msgid "Temporarily DELETED"
 msgstr "Temporaneamente ELIMINATO"
@@ -730,11 +1033,23 @@ msgstr "Temporaneamente ELIMINATO"
 msgid "The DES key must have 28 hex digits."
 msgstr "La chiave DES deve contenere 28 cifre esadecimali."
 
+msgid "The image and tvManager can each start a cam. Two OSCam work together only if they have different folders and different ports: httpport, and the ports of the protocols."
+msgstr "L'immagine e tvManager possono avviare una cam ciascuno. Due OSCam lavorano insieme solo se hanno cartelle diverse e porte diverse: httpport e le porte dei protocolli."
+
+msgid "The list shows the cams found in /usr/camscript, one script for each cam."
+msgstr "L'elenco mostra le cam trovate in /usr/camscript, uno script per ogni cam."
+
+msgid "The numbers work also in the main screen"
+msgstr "I numeri funzionano anche nella schermata principale"
+
+msgid "The same screen for both: readers, clients, log and memory. OK on a reader shows its entitlements, BLUE the whole log, MENU the ECM, the statistics and the settings."
+msgstr "La stessa schermata per tutte e due: lettori, client, log e memoria. OK su un lettore mostra i suoi diritti, BLU tutto il log, MENU l'ECM, le statistiche e le impostazioni."
+
+msgid "This cam is managed by the image, not by tvManager"
+msgstr "Questa cam è gestita dall'immagine, non da tvManager"
+
 msgid "This plugin shows you the status of your CCcam"
 msgstr "Questo plugin ti mostra lo stato della tua CCcam"
-
-msgid "Total"
-msgstr "Totale"
 
 msgid "Total cards:"
 msgstr "Schede totali:"
@@ -748,17 +1063,26 @@ msgstr "Totale clienti gestiti emm"
 msgid "Total:"
 msgstr "Totale:"
 
+msgid "Try again"
+msgstr "Riprova"
+
 msgid "Try again later ..."
 msgstr "Riprova più tardi..."
 
-msgid "Type:"
-msgstr "Tipo:"
+msgid "Two cams together"
+msgstr "Due cam insieme"
+
+msgid "Type: "
+msgstr "Tipo: "
 
 msgid "UNDELETED"
 msgstr "NON ELIMINATO"
 
 msgid "Unknow Image!"
 msgstr "Immagine sconosciuta!"
+
+msgid "Unknown package type:\n%s"
+msgstr ""
 
 msgid "Update"
 msgstr "Aggiorna"
@@ -769,8 +1093,11 @@ msgstr "Aggiornamento interrotto!"
 msgid "Update OSCam Tivusat codes"
 msgstr "Aggiorna i codici OSCam Tivùsat"
 
-msgid "Update interval (in seconds)"
-msgstr "Intervallo di aggiornamento (in secondi)"
+msgid "Update Softcam Keys"
+msgstr "Aggiorna le chiavi softcam"
+
+msgid "Update script not found!\nPath: %s"
+msgstr ""
 
 msgid "Upgrading..."
 msgstr "Aggiornamento..."
@@ -781,7 +1108,7 @@ msgstr "Uphop +"
 msgid "Uphops -"
 msgstr ""
 
-msgid "Uphops:"
+msgid "Uphops: "
 msgstr ""
 
 msgid "Uptime"
@@ -790,17 +1117,17 @@ msgstr "Tempo di attività"
 msgid "Used:"
 msgstr "Usato:"
 
+msgid "User"
+msgstr "Utente"
+
 msgid "Username"
 msgstr "Nome utente"
 
-msgid "Username (httpuser)"
-msgstr "Nome utente (httputente)"
+msgid "Using old profile: "
+msgstr ""
 
-msgid "Using old profile:"
-msgstr "Utilizzando il vecchio profilo:"
-
-msgid "Version:"
-msgstr "Versione:"
+msgid "Version: "
+msgstr "Versione: "
 
 msgid "Wait please..."
 msgstr "Aspetta, per favore..."
@@ -811,26 +1138,32 @@ msgstr "Scrivi"
 msgid "Write-Debug"
 msgstr "Scrivi il debug"
 
+msgid "Yellow: running, but started by the softcam manager of the image. tvManager shows it and does not touch it."
+msgstr "Giallo: in funzione, ma avviata dal gestore softcam dell'immagine. tvManager la mostra e non la tocca."
+
 msgid "You have the latest version!"
 msgstr "Hai l'ultima versione!"
-
-msgid "\tProvid:"
-msgstr "\tFornire:"
 
 msgid "address:"
 msgstr "indirizzo:"
 
-msgid "and"
-msgstr "E"
+msgid "blue"
+msgstr "blu"
 
 msgid "caid:"
 msgstr "Caid:"
+
+msgid "camscript exit code %s"
+msgstr ""
 
 msgid "card"
 msgstr "carta"
 
 msgid "card reader"
 msgstr "lettore di carte"
+
+msgid "clients"
+msgstr "client"
 
 msgid "close share view"
 msgstr "chiudi la visualizzazione della condivisione"
@@ -850,8 +1183,14 @@ msgstr "emm_sender.sh non trovato"
 msgid "get the cards' server"
 msgstr "ottieni il server delle carte"
 
+msgid "green"
+msgstr "verde"
+
 msgid "handled"
 msgstr "gestito"
+
+msgid "hidden"
+msgstr "nascosta"
 
 msgid "hops:"
 msgstr "hop:"
@@ -862,17 +1201,65 @@ msgstr "aumenta la salita di 1"
 msgid "info"
 msgstr "informazioni"
 
+msgid "left"
+msgstr "sinistra"
+
+msgid "left / right: change    OK: keyboard"
+msgstr "sinistra / destra: cambia    OK: tastiera"
+
+msgid "left / right: page   up / down: topic"
+msgstr "sinistra / destra: pagina   su / giù: argomento"
+
+msgid "memory"
+msgstr "memoria"
+
+msgid "no card"
+msgstr "senza schede"
+
 msgid "no or unknown card inserted"
 msgstr "nessuna carta inserita o sconosciuta"
 
+msgid "none"
+msgstr "nessuna"
+
+msgid "offline"
+msgstr "non in linea"
+
+msgid "online"
+msgstr "in linea"
+
 msgid "pid:"
 msgstr ""
+
+msgid "please wait"
+msgstr "attendere"
 
 msgid "provid:"
 msgstr "provid:"
 
 msgid "provider:"
 msgstr "fornitore:"
+
+msgid "readers"
+msgstr "lettori"
+
+msgid "red"
+msgstr "rosso"
+
+msgid "reshare %s"
+msgstr "ricondivise %s"
+
+msgid "right"
+msgstr "destra"
+
+msgid "running"
+msgstr "in funzione"
+
+msgid "running cams"
+msgstr "cam attive"
+
+msgid "running for"
+msgstr "in funzione da"
 
 msgid "share:"
 msgstr "condividere:"
@@ -910,8 +1297,23 @@ msgstr "mostra le carte con uphop 8"
 msgid "show cards with uphop 9"
 msgstr "mostrare le carte con uphop 9"
 
+msgid "shown"
+msgstr "visibile"
+
+msgid "stopped"
+msgstr "ferma"
+
 msgid "system:"
 msgstr "sistema:"
+
+msgid "tvManager %s is available (installed: %s).\n\n%s\n\nInstall now?"
+msgstr ""
+
+msgid "tvManager by Lululla. First skin by MMark. Cams of the online list by Levi45."
+msgstr "tvManager di Lululla. Prima skin di MMark. Cam dell'elenco online di Levi45."
+
+msgid "up / down: topic"
+msgstr "su / giù: argomento"
 
 msgid "using:"
 msgstr "utilizzando:"
@@ -919,443 +1321,5 @@ msgstr "utilizzando:"
 msgid "xLine"
 msgstr ""
 
-msgid "ECM time"
-msgstr "tempo ECM"
-
-msgid "running cams"
-msgstr "cam attive"
-
-msgid "Download"
-msgstr "Scarica"
-
-msgid "Active"
-msgstr "Attiva"
-
-msgid "Not running"
-msgstr "Non attiva"
-
-msgid "Active (image)"
-msgstr "Attiva (immagine)"
-
-msgid "Active (other)"
-msgstr "Attiva (altro)"
-
-msgid "running"
-msgstr "in funzione"
-
-msgid "stopped"
-msgstr "ferma"
-
-msgid "please wait"
-msgstr "attendere"
-
-msgid "OK: start    MENU: backup, keys, settings    INFO"
-msgstr "OK: avvia    MENU: backup, chiavi, impostazioni    INFO"
-
-msgid "No cam installed: press YELLOW to download one"
-msgstr "Nessuna cam installata: GIALLO per scaricarne una"
-
-msgid "This cam is managed by the image, not by tvManager"
-msgstr "Questa cam è gestita dall'immagine, non da tvManager"
-
-msgid "Restarting %s..."
-msgstr "Riavvio di %s..."
-
-msgid "Starting %s..."
-msgstr "Avvio di %s..."
-
-msgid "Stopping %s..."
-msgstr "Arresto di %s..."
-
-msgid "%s is running"
-msgstr "%s è in funzione"
-
-msgid "%s is stopped"
-msgstr "%s è ferma"
-
-msgid "%s is still running"
-msgstr "%s è ancora in funzione"
-
-msgid "%s did not start: look at its script and its configuration"
-msgstr "%s non è partita: controlla script e configurazione"
-
-msgid "Create backup"
-msgstr "Crea backup"
-
-msgid "Restore backup"
-msgstr "Ripristina backup"
-
-msgid "Update Softcam Keys"
-msgstr "Aggiorna le chiavi softcam"
-
-msgid "Cleanup system"
-msgstr "Pulizia sistema"
-
-msgid "Restart GUI"
-msgstr "Riavvia GUI"
-
-msgid "Settings"
-msgstr "Impostazioni"
-
-msgid "Information and updates"
-msgstr "Informazioni e aggiornamenti"
-
-msgid "The numbers work also in the main screen"
-msgstr "I numeri funzionano anche nella schermata principale"
-
-msgid "Local list"
-msgstr "Lista locale"
-
-msgid "Try again"
-msgstr "Riprova"
-
-msgid "OK: download and install"
-msgstr "OK: scarica e installa"
-
-msgid "Install %s?"
-msgstr "Installare %s?"
-
-msgid "Information"
-msgstr "Informazioni"
-
-msgid "Looking for updates..."
-msgstr "Cerco aggiornamenti..."
-
-msgid "Reinstall"
-msgstr "Reinstalla"
-
-msgid "Chosen cam"
-msgstr "Cam scelta"
-
-msgid "none"
-msgstr "nessuna"
-
-msgid "Image"
-msgstr "Immagine"
-
-msgid "Receiver"
-msgstr "Decoder"
-
-msgid "Architecture"
-msgstr "Architettura"
-
-msgid "Free space"
-msgstr "Spazio libero"
-
-msgid "GitHub cannot be reached"
-msgstr "GitHub non raggiungibile"
-
-msgid "New version %s available"
-msgstr "Nuova versione %s disponibile"
-
-msgid "Install the version of GitHub (%s) again?"
-msgstr "Installare di nuovo la versione di GitHub (%s)?"
-
-msgid "right"
-msgstr "destra"
-
-msgid "left"
-msgstr "sinistra"
-
-msgid "Guide"
-msgstr "Guida"
-
-msgid "ECM info"
-msgstr "Info ECM"
-
-msgid "Reader statistics"
-msgstr "Statistiche dei lettori"
-
-msgid "No statistics yet"
-msgstr "Ancora nessuna statistica"
-
-msgid "No ECM info is currently available."
-msgstr "Nessuna informazione ECM disponibile."
-
-msgid "%s: address from its own configuration"
-msgstr "%s: indirizzo dalla sua configurazione"
-
-msgid "%s: IP address"
-msgstr "%s: indirizzo IP"
-
-msgid "%s: port"
-msgstr "%s: porta"
-
-msgid "%s: user"
-msgstr "%s: utente"
-
-msgid "%s: password"
-msgstr "%s: password"
-
-msgid "%s: refresh (seconds)"
-msgstr "%s: aggiornamento (secondi)"
-
-msgid "Side of the panel"
-msgstr "Lato del pannello"
-
-msgid "Distance from the edge"
-msgstr "Distanza dal bordo"
-
-msgid "Look for updates when it opens"
-msgstr "Cerca aggiornamenti all'apertura"
-
-msgid "left / right: change    OK: keyboard"
-msgstr "sinistra / destra: cambia    OK: tastiera"
-
-msgid "Server lines and EMM"
-msgstr "Linee server ed EMM"
-
-msgid "up / down: topic"
-msgstr "su / giù: argomento"
-
-msgid "left / right: page   up / down: topic"
-msgstr "sinistra / destra: pagina   su / giù: argomento"
-
-msgid "First steps"
-msgstr "Primi passi"
-
-msgid "Colours of the list"
-msgstr "I colori dell'elenco"
-
-msgid "Two cams together"
-msgstr "Due cam insieme"
-
-msgid "Keys"
-msgstr "Tasti"
-
-msgid "OSCam and NCam information"
-msgstr "Informazioni OSCam e NCam"
-
-msgid "Backup"
-msgstr "Backup"
-
-msgid "If a cam does not start"
-msgstr "Se una cam non parte"
-
-msgid "The list shows the cams found in /usr/camscript, one script for each cam."
-msgstr "L'elenco mostra le cam trovate in /usr/camscript, uno script per ogni cam."
-
-msgid "OK or GREEN starts the cam under the cursor. If another cam of tvManager is running it is stopped first. If the cam is already running it is restarted."
-msgstr "OK o VERDE avvia la cam selezionata. Se è in funzione un'altra cam di tvManager, prima viene fermata. Se la cam è già in funzione, viene riavviata."
-
-msgid "RED stops it. The cam you chose is started again when the receiver starts."
-msgstr "ROSSO la ferma. La cam scelta riparte da sola all'avvio del decoder."
-
-msgid "If there is no cam, press YELLOW to download one."
-msgstr "Se non c'è nessuna cam, premi GIALLO per scaricarne una."
-
-msgid "Green: started by tvManager and running."
-msgstr "Verde: avviata da tvManager e in funzione."
-
-msgid "Yellow: running, but started by the softcam manager of the image. tvManager shows it and does not touch it."
-msgstr "Giallo: in funzione, ma avviata dal gestore softcam dell'immagine. tvManager la mostra e non la tocca."
-
-msgid "Red: it is the chosen cam, but it is not running. Look at its script and at its configuration."
-msgstr "Rosso: è la cam scelta, ma non è in funzione. Controlla il suo script e la sua configurazione."
-
-msgid "Grey: installed, not running."
-msgstr "Grigio: installata, non in funzione."
-
-msgid "The image and tvManager can each start a cam. Two OSCam work together only if they have different folders and different ports: httpport, and the ports of the protocols."
-msgstr "L'immagine e tvManager possono avviare una cam ciascuno. Due OSCam lavorano insieme solo se hanno cartelle diverse e porte diverse: httpport e le porte dei protocolli."
-
-msgid "If you need only one, switch off the one of the image in its softcam manager."
-msgstr "Se te ne serve una sola, disattiva quella dell'immagine nel suo gestore softcam."
-
-msgid "OK: start or restart\nRED: stop\nGREEN: start or restart\nYELLOW: download\nBLUE: information about the running cam\nMENU: all the commands\nINFO: this receiver and updates"
-msgstr "OK: avvia o riavvia\nROSSO: ferma\nVERDE: avvia o riavvia\nGIALLO: scarica\nBLU: informazioni sulla cam in funzione\nMENU: tutti i comandi\nINFO: questo decoder e aggiornamenti"
-
-msgid "0: softcam keys\n1: CCcam info\n2: OSCam info\n3: NCam info\n4: create a backup\n5: restore a backup\n6: cleanup\n7: OSCam Tivusat codes\n8: this guide\n9: restart the GUI"
-msgstr "0: chiavi softcam\n1: info CCcam\n2: info OSCam\n3: info NCam\n4: crea un backup\n5: ripristina un backup\n6: pulizia\n7: codici OSCam Tivùsat\n8: questa guida\n9: riavvia la GUI"
-
-msgid "The same screen for both: readers, clients, log and memory. OK on a reader shows its entitlements, BLUE the whole log, MENU the ECM, the statistics and the settings."
-msgstr "La stessa schermata per tutte e due: lettori, client, log e memoria. OK su un lettore mostra i suoi diritti, BLU tutto il log, MENU l'ECM, le statistiche e le impostazioni."
-
-msgid "Address, port and password are read from the configuration of the cam. In the settings you can write them by hand, for a cam on another receiver too."
-msgstr "Indirizzo, porta e password sono letti dalla configurazione della cam. Nelle impostazioni puoi scriverli a mano, anche per una cam su un altro decoder."
-
-msgid "If it does not connect: check that [webif] has httpport, and 127.0.0.1 in httpallowed."
-msgstr "Se non si collega: controlla che in [webif] ci siano httpport e, in httpallowed, 127.0.0.1."
-
-msgid "It saves the configuration of CCcam, OSCam and NCam, SoftCam.Key and the chosen cam in /etc/tvManager/backup. The last 10 are kept."
-msgstr "Salva la configurazione di CCcam, OSCam e NCam, SoftCam.Key e la cam scelta in /etc/tvManager/backup. Restano gli ultimi 10."
-
-msgid "After a restore, restart the cam to use the files."
-msgstr "Dopo un ripristino riavvia la cam, così usa i file."
-
-msgid "Look at the version: the cam must be built for the processor of this receiver. INFO shows the architecture."
-msgstr "Controlla la versione: la cam deve essere fatta per il processore di questo decoder. INFO mostra l'architettura."
-
-msgid "Start its script from telnet to read the error, for example:\n/usr/camscript/NAME.sh cam_up"
-msgstr "Avvia il suo script da telnet per leggere l'errore, per esempio:\n/usr/camscript/NOME.sh cam_up"
-
-msgid "An error about libssl or libcrypto means that the cam wants another version of OpenSSL than the one of the image."
-msgstr "Un errore su libssl o libcrypto vuol dire che la cam vuole una versione di OpenSSL diversa da quella dell'immagine."
-
-msgid "tvManager by Lululla. First skin by MMark. Cams of the online list by Levi45."
-msgstr "tvManager di Lululla. Prima skin di MMark. Cam dell'elenco online di Levi45."
-
-msgid "Reading..."
-msgstr "Lettura..."
-
-msgid "Resume"
-msgstr "Riprendi"
-
-msgid "Pause"
-msgstr "Pausa"
-
-msgid "Show all"
-msgstr "Mostra tutto"
-
-msgid "Filter"
-msgstr "Filtro"
-
-msgid "Show only the lines with this text"
-msgstr "Mostra solo le righe con questo testo"
-
-msgid "Hide"
-msgstr "Nascondi"
-
-msgid "Please wait..."
-msgstr "Attendere..."
-
-msgid "Error: read the text"
-msgstr "Errore: leggi il testo"
-
-msgid "Done"
-msgstr "Fatto"
-
-msgid "Connecting..."
-msgstr "Connessione..."
-
-msgid "readers"
-msgstr "lettori"
-
-msgid "clients"
-msgstr "client"
-
-msgid "memory"
-msgstr "memoria"
-
-msgid "running for"
-msgstr "in funzione da"
-
-msgid "offline"
-msgstr "non in linea"
-
-msgid "online"
-msgstr "in linea"
-
-msgid "OK: details    MENU: ECM, statistics, settings"
-msgstr "OK: dettagli    MENU: ECM, statistiche, impostazioni"
-
-msgid "Stop %s?"
-msgstr "Fermare %s?"
-
-msgid "Restart %s?"
-msgstr "Riavviare %s?"
-
-msgid "Statistics"
-msgstr "Statistiche"
-
-msgid "ECM / load balancing"
-msgstr "ECM / bilanciamento"
-
-msgid "Login / idle"
-msgstr "Accesso / inattivo"
-
-msgid "Log of %s"
-msgstr "Log di %s"
-
-msgid "Capabilities"
-msgstr "Funzioni della cam"
-
-msgid "Show %s"
-msgstr "Mostra %s"
-
-msgid "My server and EMM"
-msgstr "Mio server ed EMM"
-
-msgid "Adds your server to the file of the cam"
-msgstr "Aggiunge il tuo server al file della cam"
-
-msgid "File of"
-msgstr "File di"
-
-msgid "User"
-msgstr "Utente"
-
-msgid "Fill in all the fields, without spaces"
-msgstr "Compila tutti i campi, senza spazi"
-
-msgid "%s does not exist"
-msgstr "%s non esiste"
-
-msgid "Added to %s: restart the cam"
-msgstr "Aggiunto a %s: riavvia la cam"
-
-msgid "red"
-msgstr "rosso"
-
-msgid "green"
-msgstr "verde"
-
 msgid "yellow"
 msgstr "giallo"
-
-msgid "blue"
-msgstr "blu"
-
-msgid "no card"
-msgstr "senza schede"
-
-msgid "reshare %s"
-msgstr "ricondivise %s"
-
-msgid "hidden"
-msgstr "nascosta"
-
-msgid "shown"
-msgstr "visibile"
-
-msgid "OK: details"
-msgstr "OK: dettagli"
-
-msgid "OK: cards of the server"
-msgstr "OK: schede del server"
-
-msgid "0-9, CH+ / CH-: hops    OK: servers"
-msgstr "0-9, CH+ / CH-: hop    OK: server"
-
-msgid "Send the Tivusat EMM to your card through OSCam?\n(OSCam with webif must be running)"
-msgstr "Inviare gli EMM Tivùsat alla tua scheda con OSCam?\n(OSCam deve essere in funzione, con la webif)"
-
-msgid "CCcam lines"
-msgstr "Linee CCcam"
-
-msgid "%s is as new, the old one is in .bak"
-msgstr "%s ripristinato, il vecchio è in .bak"
-
-msgid "Replace %s with the default file?\nThe servers written in it are lost."
-msgstr "Sostituire %s con il file predefinito?\nI server scritti dentro si perdono."
-
-msgid "Installing %s\nPlease Wait..."
-msgstr "Installazione di %s\nAttendere..."
-
-msgid "Cards: "
-msgstr "Schede: "
-
-msgid "Type: "
-msgstr "Tipo: "
-
-msgid "Version: "
-msgstr "Versione: "
-
-msgid "Hostname: "
-msgstr "Host: "
-
-msgid "Idle Time: "
-msgstr "Inattivo: "
-
-msgid "New version %s is available.\n\nChangelog: %s \n\nInstall now?"
-msgstr "È disponibile la versione %s.\n\nNovità: %s \n\nInstallare adesso?"

@@ -190,8 +190,7 @@ def shareViewEntry(caidprovider, name, cards, reshare):
 def configEntry(path):
     name, content = old.getConfigNameAndContent(path)
     try:
-        with open(old.CFG, "r") as f:
-            active = f.read().replace("\r", "\n") == content
+        active = old.readConfigFile(old.CFG)[0] == content
     except (IOError, OSError):
         active = False
     return Entry(
